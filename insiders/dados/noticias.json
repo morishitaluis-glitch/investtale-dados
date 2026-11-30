@@ -1,6 +1,24 @@
 {
- "gerado": "2026-11-30T13:14-03:00",
+ "gerado": "2026-11-30T16:16-03:00",
  "noticias": [
+  {
+   "titulo": "Dívida Pública sobe 1,25% em outubro e chega a R$ 9,5 trilhões",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/divida-publica-sobe-125-em-outubro-e-chega-r-95-trilhoes",
+   "fonte": "Agência Brasil",
+   "data": "2026-11-30T16:00-03:00"
+  },
+  {
+   "titulo": "Caged: Brasil cria 3,2 mil empregos de carteira assinada em outubro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
+   "fonte": "Agência Brasil",
+   "data": "2026-11-30T15:30-03:00"
+  },
+  {
+   "titulo": "Inflação vai apurar preço de vacina, acessório de celular e energético",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/inflacao-vai-apurar-preco-de-vacina-acessorio-de-celular-e-energetico",
+   "fonte": "Agência Brasil",
+   "data": "2026-11-30T14:50-03:00"
+  },
   {
    "titulo": "Setor público tem superávit primário de R$ 49,1 bilhões em outubro",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/setor-publico-tem-superavit-primario-de-r-491-bilhoes-em-outubro",
@@ -54,24 +72,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco",
    "fonte": "Agência Brasil",
    "data": "2026-11-28T15:01-03:00"
-  },
-  {
-   "titulo": "Dólar cai quase 4% e fecha em R$ 5,51, após anúncio de Trabuco",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco",
-   "fonte": "Agência Brasil",
-   "data": "2026-11-27T19:47-03:00"
-  },
-  {
-   "titulo": "Distribuidoras de energia oferecem descontos para renegociar dívidas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas",
-   "fonte": "Agência Brasil",
-   "data": "2026-11-27T19:40-03:00"
-  },
-  {
-   "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro",
-   "fonte": "Agência Brasil",
-   "data": "2026-11-27T19:29-03:00"
   },
   {
    "titulo": "Famílias de maior renda recebem, em média, 34 vezes mais que as de menor renda",
