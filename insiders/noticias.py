@@ -43,6 +43,24 @@ FERIADOS_EN = {
     'Nossa Senhora Aparecida': 'Our Lady of Aparecida', 'Finados': "All Souls' Day",
     'Proclamação da República': 'Republic Day',
 }
+# Bolsas dos EUA (calendário oficial da NYSE; mesma lista de horarios-b3.js). meio=True: fecha às 13h de NY.
+FERIADOS_EUA = {
+    '2026-11-26': ('Ação de Graças', 'Thanksgiving', False),
+    '2026-11-27': ('Black Friday', 'Black Friday', True),
+    '2026-12-24': ('Véspera de Natal', 'Christmas Eve', True),
+    '2026-12-25': ('Natal', 'Christmas', False),
+    '2027-01-01': ('Ano-Novo', "New Year's Day", False),
+    '2027-01-18': ('Martin Luther King Jr.', 'Martin Luther King Jr. Day', False),
+    '2027-02-15': ('Dia dos Presidentes', "Washington's Birthday", False),
+    '2027-03-26': ('Sexta-feira Santa', 'Good Friday', False),
+    '2027-05-31': ('Memorial Day', 'Memorial Day', False),
+    '2027-06-18': ('Juneteenth', 'Juneteenth', False),
+    '2027-07-05': ('Independência dos EUA', 'Independence Day', False),
+    '2027-09-06': ('Dia do Trabalho', 'Labor Day', False),
+    '2027-11-25': ('Ação de Graças', 'Thanksgiving', False),
+    '2027-11-26': ('Black Friday', 'Black Friday', True),
+    '2027-12-24': ('Natal', 'Christmas', False),
+}
 # Indicadores do IBGE que entram na agenda: trecho do título -> (nome PT, nome EN)
 IBGE_AGENDA = [
     (r'^índice nacional de preços ao consumidor amplo 15$', ('IPCA-15 (prévia da inflação)', 'IPCA-15 (inflation preview)')),
@@ -141,6 +159,14 @@ def agenda_fixa(hoje):
         if hoje.isoformat() <= d <= fim.isoformat():
             yield {'data': d, 'hora': '', 'tipo': 'feriado', 'titulo': f'B3 fechada ({nome})',
                    'titulo_en': f'B3 closed ({FERIADOS_EN.get(nome, nome)})', 'fonte': 'B3'}
+    for d, (pt, en, meio) in FERIADOS_EUA.items():
+        if hoje.isoformat() <= d <= fim.isoformat() and d not in FERIADOS_B3:  # só importa se a B3 abre
+            if meio:
+                yield {'data': d, 'hora': '15:00', 'tipo': 'eua', 'titulo': f'EUA: bolsa fecha mais cedo ({pt})',
+                       'titulo_en': f'US: early close at 1 p.m. ET ({en})', 'fonte': 'NYSE'}
+            else:
+                yield {'data': d, 'hora': '', 'tipo': 'eua', 'titulo': f'EUA: bolsa fechada ({pt}) – menor liquidez',
+                       'titulo_en': f'US markets closed ({en}) – lower liquidity', 'fonte': 'NYSE'}
     for i in range(3):
         m = (hoje.month - 1 + i) % 12 + 1
         a = hoje.year + (hoje.month - 1 + i) // 12
