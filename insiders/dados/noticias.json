@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-01T08:24-03:00",
+ "gerado": "2026-12-01T11:16-03:00",
  "noticias": [
+  {
+   "titulo": "Petrobras reajusta preço médio do querosene de aviação em 0,8%",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/petrobras-reajusta-preco-medio-do-querosene-de-aviacao-em-08",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-01T10:44-03:00"
+  },
   {
    "titulo": "Fim da escala 6x1 exige atualização no eSocial até 15 de janeiro",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro",
@@ -66,12 +72,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
    "fonte": "Agência Brasil",
    "data": "2026-11-30T07:18-03:00"
-  },
-  {
-   "titulo": "Pluxee cancela cartões virtuais após incidente de segurança",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
-   "fonte": "Agência Brasil",
-   "data": "2026-11-29T17:24-03:00"
   },
   {
    "titulo": "Famílias de maior renda recebem, em média, 34 vezes mais que as de menor renda",
