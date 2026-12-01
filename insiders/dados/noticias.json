@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30T22:56-03:00",
+ "gerado": "2026-12-01T02:13-03:00",
  "noticias": [
   {
    "titulo": "Bolsa avança 1% e registra melhor desempenho mensal desde janeiro",
@@ -264,6 +264,14 @@
    "titulo": "Desemprego (PNAD Contínua)",
    "titulo_en": "Unemployment (PNAD)",
    "fonte": "IBGE"
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "",
+   "tipo": "feriado",
+   "titulo": "B3 fechada (Último dia do ano)",
+   "titulo_en": "B3 closed (New Year's Eve)",
+   "fonte": "B3"
   }
  ],
  "erros": []
