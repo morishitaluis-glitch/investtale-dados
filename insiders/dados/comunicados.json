@@ -1,0 +1,2066 @@
+{
+ "gerado": "2026-12-01T18:04-03:00",
+ "ultimo_dia": "2026-11-27",
+ "desde": "2026-11-21",
+ "fonte": "CVM - Dados Abertos (Documentos IPE: fatos relevantes, comunicados e avisos aos acionistas)",
+ "contagem": {
+  "fato": 43,
+  "participacao": 20,
+  "comunicado": 32,
+  "dividendos": 7,
+  "resultado": 8,
+  "apresentacao": 13,
+  "evento": 6,
+  "cvm": 8,
+  "aviso": 4,
+  "recompra": 2
+ },
+ "itens": [
+  {
+   "data": "2026-11-27",
+   "empresa": "TEGMA GESTÃO LOGÍSTICA SA",
+   "ticker": "TGMA3",
+   "tickers": [
+    "TGMA3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Celebração de Contrato de Compra e Venda da ABC Cargas",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594591&numSequencia=1119297&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "MAIS MU COMÉRCIO DE ALIMENTOS E BEBIDAS S/A.",
+   "ticker": "MUUU4",
+   "tickers": [
+    "MUUU4"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Edital de Convocação para Assembleia Geral Extraordinária",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594402&numSequencia=1119108&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "MAIS MU COMÉRCIO DE ALIMENTOS E BEBIDAS S/A.",
+   "ticker": "MUUU4",
+   "tickers": [
+    "MUUU4"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Convocação de Assembleia Geral Extraordinária",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594504&numSequencia=1119210&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "KEPLER WEBER SA",
+   "ticker": "KEPL3",
+   "tickers": [
+    "KEPL3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Participação acionária relevante e oferta pública voluntária parcial de aquisição de ações",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594630&numSequencia=1119336&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "JOAO FORTES ENGENHARIA SA - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "JFEN3",
+   "tickers": [
+    "JFEN3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Aumento de Capital",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594287&numSequencia=1118993&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "GAFISA SA",
+   "ticker": "GFSA3",
+   "tickers": [
+    "GFSA3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Informações Trimestrais 2ITR26 e 3ITR26",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594628&numSequencia=1119334&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "FASA S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "FASA3",
+   "tickers": [
+    "FASA3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Decisão Judicial em Tutela Cautelar",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594525&numSequencia=1119231&numVersao=2",
+   "reapresentacao": true
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO",
+   "ticker": "PCAR3",
+   "tickers": [
+    "PCAR3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Potencial Transação Federal",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594555&numSequencia=1119261&numVersao=2",
+   "reapresentacao": true
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "BRADSAÚDE S.A.",
+   "ticker": "SAUD3",
+   "tickers": [
+    "SAUD3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Indicação para o Cargo de Ministro de Estado da Fazenda",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594314&numSequencia=1119020&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "BRADESPAR S/A",
+   "ticker": "BRAP3",
+   "tickers": [
+    "BRAP3",
+    "BRAP4"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "INDICAÇÃO PARA O CARGO DE MINISTRO DE ESTADO DA FAZENDA",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594312&numSequencia=1119018&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A.",
+   "ticker": "CCTY3",
+   "tickers": [
+    "CCTY3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Renúncia dos Membros do Comitê de Auditoria",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594550&numSequencia=1119256&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "AXIA ENERGIA S.A.",
+   "ticker": "AXIA3",
+   "tickers": [
+    "AXIA3",
+    "AXIA7"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Descruzamento de Participações de Transmissão",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594309&numSequencia=1119015&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "AUTOMOB PARTICIPAÇÕES S.A.",
+   "ticker": "AMOB3",
+   "tickers": [
+    "AMOB3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Modificação de Projeções Divulgadas",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594549&numSequencia=1119255&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "ALUPAR INVESTIMENTO S/A",
+   "ticker": "ALUP11",
+   "tickers": [
+    "ALUP11"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Descruzamento de Ativos (TNE e STN)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594308&numSequencia=1119014&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "VULCABRAS S.A.",
+   "ticker": "VULC3",
+   "tickers": [
+    "VULC3"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594510&numSequencia=1119216&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "TUPY SA",
+   "ticker": "TUPY3",
+   "tickers": [
+    "TUPY3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Alteração na Presidência do Conselho de Administração",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594559&numSequencia=1119265&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "SUZANO S.A.",
+   "ticker": "SUZB3",
+   "tickers": [
+    "SUZB3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Mudança de Auditor (art. 28, Instr. CVM nº308/99)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594517&numSequencia=1119223&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+   "ticker": "SMFT3",
+   "tickers": [
+    "SMFT3"
+   ],
+   "tipo": "dividendos",
+   "rotulo": "Dividendos / JCP",
+   "rotulo_en": "Dividends",
+   "assunto": "Aumento de capital · Dividendos/Juros sobre Capital Próprio",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594522&numSequencia=1119228&numVersao=2",
+   "reapresentacao": true
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "REDE D'OR SÃO LUIZ S.A.",
+   "ticker": "RDOR3",
+   "tickers": [
+    "RDOR3"
+   ],
+   "tipo": "dividendos",
+   "rotulo": "Dividendos / JCP",
+   "rotulo_en": "Dividends",
+   "assunto": "Antecipação Dividendos Intercalares",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594590&numSequencia=1119296&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "PMAM3",
+   "tickers": [
+    "PMAM3"
+   ],
+   "tipo": "resultado",
+   "rotulo": "Resultados",
+   "rotulo_en": "Earnings",
+   "assunto": "Apresentação Call Resultados 3T26",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594506&numSequencia=1119212&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
+   "ticker": "MULT3",
+   "tickers": [
+    "MULT3"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Apresentação Multiplan-Nov/26",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594477&numSequencia=1119183&numVersao=2",
+   "reapresentacao": true
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "MARCOPOLO SA",
+   "ticker": "POMO3",
+   "tickers": [
+    "POMO3",
+    "POMO4"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Apresentação Institucional",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594306&numSequencia=1119012&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "LUPATECH S.A.",
+   "ticker": "LUPA3",
+   "tickers": [
+    "LUPA3"
+   ],
+   "tipo": "resultado",
+   "rotulo": "Resultados",
+   "rotulo_en": "Earnings",
+   "assunto": "Apresentação da videoconferência - 3T26",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594313&numSequencia=1119019&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "JOAO FORTES ENGENHARIA SA - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "JFEN3",
+   "tickers": [
+    "JFEN3"
+   ],
+   "tipo": "evento",
+   "rotulo": "Evento corporativo",
+   "rotulo_en": "Corporate event",
+   "assunto": "Aumento de Capital",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594286&numSequencia=1118992&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "FASA S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "FASA3",
+   "tickers": [
+    "FASA3"
+   ],
+   "tipo": "cvm",
+   "rotulo": "Resposta à CVM/B3",
+   "rotulo_en": "Reply to CVM/B3",
+   "assunto": "Esclarecimentos sobre o Ofício nº 275/2026/CVM/SEP/GEA-2",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594552&numSequencia=1119258&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "ENERGISA SA",
+   "ticker": "ENGI3",
+   "tickers": [
+    "ENGI11",
+    "ENGI3",
+    "ENGI4"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594546&numSequencia=1119252&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "CONSTRUTORA TENDA S/A",
+   "ticker": "TEND3",
+   "tickers": [
+    "TEND3"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594558&numSequencia=1119264&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "CENTRAIS ELETRICAS DE SANTA CATARINA S.A",
+   "ticker": "CLSC3",
+   "tickers": [
+    "CLSC3",
+    "CLSC4"
+   ],
+   "tipo": "resultado",
+   "rotulo": "Resultados",
+   "rotulo_en": "Earnings",
+   "assunto": "Apresentação de Resultados - 3T2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594478&numSequencia=1119184&numVersao=2",
+   "reapresentacao": true
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "CAMIL ALIMENTOS S/A",
+   "ticker": "CAML3",
+   "tickers": [
+    "CAML3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Renúncia de Membro do Conselho de Administração",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594547&numSequencia=1119253&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "BIOMM SA",
+   "ticker": "BIOM3",
+   "tickers": [
+    "BIOM3"
+   ],
+   "tipo": "resultado",
+   "rotulo": "Resultados",
+   "rotulo_en": "Earnings",
+   "assunto": "Resultado das Sobras e Encerramento da Emissão",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594290&numSequencia=1118996&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "BIOMM SA",
+   "ticker": "BIOM3",
+   "tickers": [
+    "BIOM3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Conclusão da liquidação da 1ª emissão de debêntures simples",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594289&numSequencia=1118995&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "BANCO DO NORDESTE DO BRASIL SA",
+   "ticker": "BNBR3",
+   "tickers": [
+    "BNBR3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Destituição do Diretor de Negócios",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594501&numSequencia=1119207&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "BANCO DO NORDESTE DO BRASIL SA",
+   "ticker": "BNBR3",
+   "tickers": [
+    "BNBR3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Renúncia de membro do CSRC",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594505&numSequencia=1119211&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "BANCO DA AMAZÔNIA S.A.",
+   "ticker": "BAZA3",
+   "tickers": [
+    "BAZA3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Estudos sobre soluções em Seguridade",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594593&numSequencia=1119299&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "AXIA ENERGIA S.A.",
+   "ticker": "AXIA3",
+   "tickers": [
+    "AXIA3",
+    "AXIA7"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Alienação de participação minoritária na ISA Energia Brasil",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594553&numSequencia=1119259&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "AUREN ENERGIA S.A",
+   "ticker": "AURE3",
+   "tickers": [
+    "AURE3"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Auren Day 2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594551&numSequencia=1119257&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "FASA S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "FASA3",
+   "tickers": [
+    "FASA3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Mandado de Busca e Apreensão",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594257&numSequencia=1118963&numVersao=2",
+   "reapresentacao": true
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "DEXCO S.A.",
+   "ticker": "DXCO3",
+   "tickers": [
+    "DXCO3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Celebração de Contrato de Venda de Ativos Florestais",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594237&numSequencia=1118943&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "CIA SANEAMENTO BÁSICO ESTADO SÃO PAULO",
+   "ticker": "SBSP3",
+   "tickers": [
+    "SBSP3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Validação BAR 2025",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594223&numSequencia=1118929&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "BRAVA ENERGIA S.A.",
+   "ticker": "BRAV3",
+   "tickers": [
+    "BRAV3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Início da Produção do Poço PPT-53 no Campo de Papa-Terra",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594265&numSequencia=1118971&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "BANCO BRADESCO S.A.",
+   "ticker": "BBDC3",
+   "tickers": [
+    "BBDC3",
+    "BBDC4"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "INDICAÇÃO PARA O CARGO DE MINISTRO DE ESTADO DA FAZENDA",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594285&numSequencia=1118991&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "AXIA ENERGIA S.A.",
+   "ticker": "AXIA3",
+   "tickers": [
+    "AXIA3",
+    "AXIA7"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "7ª operação de resgate ou conversão das ações PNC",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594260&numSequencia=1118966&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
+   "ticker": "USIM3",
+   "tickers": [
+    "USIM3",
+    "USIM6"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Apresentação Pública Anual 2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594009&numSequencia=1118715&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "TUPY SA",
+   "ticker": "TUPY3",
+   "tickers": [
+    "TUPY3"
+   ],
+   "tipo": "aviso",
+   "rotulo": "Aviso aos acionistas",
+   "rotulo_en": "Shareholder notice",
+   "assunto": "AGE 09/12/2026 - Esclarecimento sobre o preenchimento do item 1.1 do boletim de voto a distância",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594241&numSequencia=1118947&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
+   "ticker": "TAEE3",
+   "tickers": [
+    "TAEE11",
+    "TAEE3",
+    "TAEE4"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Eleição de Presidente do Conselho de Administração",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594267&numSequencia=1118973&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "TPI - TRIUNFO PARTICIPACOES E INVESTIMENTOS S.A.",
+   "ticker": "TPIS3",
+   "tickers": [
+    "TPIS3"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594231&numSequencia=1118937&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "TECNISA S/A",
+   "ticker": "TCSA3",
+   "tickers": [
+    "TCSA3"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594280&numSequencia=1118986&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "RSID3",
+   "tickers": [
+    "RSID3"
+   ],
+   "tipo": "resultado",
+   "rotulo": "Resultados",
+   "rotulo_en": "Earnings",
+   "assunto": "Call de Resultados 3T26",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594258&numSequencia=1118964&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "PRINER SERVIÇOS INDUSTRIAIS S.A.",
+   "ticker": "PRNR3",
+   "tickers": [
+    "PRNR3"
+   ],
+   "tipo": "resultado",
+   "rotulo": "Resultados",
+   "rotulo_en": "Earnings",
+   "assunto": "Apresentação Corporativa 3T26",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594017&numSequencia=1118723&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "LOJAS RENNER SA",
+   "ticker": "LREN3",
+   "tickers": [
+    "LREN3"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Apresentação - Engajamento com Stakeholders",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594234&numSequencia=1118940&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "LIGT3",
+   "tickers": [
+    "LIGT3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Mudança de Auditor (art. 28, Instr. CVM nº308/99)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594251&numSequencia=1118957&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "KEPLER WEBER SA",
+   "ticker": "KEPL3",
+   "tickers": [
+    "KEPL3"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Apresentação Kepler Day 2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594000&numSequencia=1118706&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "IRANI PAPEL E EMBALAGEM S.A.",
+   "ticker": "RANI3",
+   "tickers": [
+    "RANI3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Comunicado ao mercado referente participação do CFO André C. de Carvalho em entrevista gravada (disponível às 12h), promovida pela AGF.",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594011&numSequencia=1118717&numVersao=2",
+   "reapresentacao": true
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "INVESTIMENTOS E PARTICIP EM INFRA SA INVEPAR",
+   "ticker": "IVPR3",
+   "tickers": [
+    "IVPR3",
+    "IVPR4"
+   ],
+   "tipo": "aviso",
+   "rotulo": "Aviso aos acionistas",
+   "rotulo_en": "Shareholder notice",
+   "assunto": "Nova data de Assembleia",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594276&numSequencia=1118982&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "FRASLE MOBILITY S.A.",
+   "ticker": "FRAS3",
+   "tickers": [
+    "FRAS3"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594230&numSequencia=1118936&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "BRBI BR PARTNERS S.A",
+   "ticker": "BRBI11",
+   "tickers": [
+    "BRBI11"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594220&numSequencia=1118926&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "BANCO DO BRASIL S.A.",
+   "ticker": "BBAS3",
+   "tickers": [
+    "BBAS3"
+   ],
+   "tipo": "resultado",
+   "rotulo": "Resultados",
+   "rotulo_en": "Earnings",
+   "assunto": "Apresentação Institucional 3T26",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594121&numSequencia=1118827&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "BANCO DO BRASIL S.A.",
+   "ticker": "BBAS3",
+   "tickers": [
+    "BBAS3"
+   ],
+   "tipo": "cvm",
+   "rotulo": "Resposta à CVM/B3",
+   "rotulo_en": "Reply to CVM/B3",
+   "assunto": "Notícia divulgada na Mídia - Ofício 328/2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594275&numSequencia=1118981&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+   "ticker": "AZTE3",
+   "tickers": [
+    "AZTE3"
+   ],
+   "tipo": "evento",
+   "rotulo": "Evento corporativo",
+   "rotulo_en": "Corporate event",
+   "assunto": "Aumento de capital por subscrição privada deliberado em RCA",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594277&numSequencia=1118983&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "AXIA ENERGIA S.A.",
+   "ticker": "AXIA3",
+   "tickers": [
+    "AXIA3",
+    "AXIA7"
+   ],
+   "tipo": "evento",
+   "rotulo": "Evento corporativo",
+   "rotulo_en": "Corporate event",
+   "assunto": "Resgate das Ações Preferenciais Classe C (PNC) - Tratamento tributário",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594264&numSequencia=1118970&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "ALLOS S.A.",
+   "ticker": "ALOS3",
+   "tickers": [
+    "ALOS3"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Allos day 2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594012&numSequencia=1118718&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "YDUQS PARTICIPACOES S.A.",
+   "ticker": "YDUQ3",
+   "tickers": [
+    "YDUQ3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "AGE YDUQS",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593811&numSequencia=1118517&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A.",
+   "ticker": "ONCO3",
+   "tickers": [
+    "ONCO3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Pedido de convocação de AGE",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593980&numSequencia=1118686&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+   "ticker": "MOTV3",
+   "tickers": [
+    "MOTV3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Alteração na Diretoria Executiva",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593933&numSequencia=1118639&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "BRASKEM S.A.",
+   "ticker": "BRKM3",
+   "tickers": [
+    "BRKM3",
+    "BRKM6"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Braskem comunica sobre decisão proferida no âmbito da Recuperação Extrajudicial",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593283&numSequencia=1117989&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "BANESTES SA BANCO DO ESTADO DO ESPIRITO SANTO",
+   "ticker": "BEES3",
+   "tickers": [
+    "BEES3",
+    "BEES4"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Esclarecimento sobre Anúncio do Governador eleito",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593939&numSequencia=1118645&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "BANCO DO NORDESTE DO BRASIL SA",
+   "ticker": "BNBR3",
+   "tickers": [
+    "BNBR3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Pregão Crediamigo",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593967&numSequencia=1118673&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
+   "ticker": "USIM3",
+   "tickers": [
+    "USIM3",
+    "USIM6"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Liquidação do Resgate Antecipado Facultativo Total da 2ª Série da 8ª Emissão de Debêntures",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593870&numSequencia=1118576&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "TIM S.A.",
+   "ticker": "TIMS3",
+   "tickers": [
+    "TIMS3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "TIM e SBA celebram novo contrato de longo prazo para infraestrutura de rede",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593875&numSequencia=1118581&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "TELEC. BRASILEIRAS S.A. - TELEBRÁS",
+   "ticker": "TELB3",
+   "tickers": [
+    "TELB3",
+    "TELB4"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Distribuição de Superávit - Sistel",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593810&numSequencia=1118516&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+   "ticker": "SMFT3",
+   "tickers": [
+    "SMFT3"
+   ],
+   "tipo": "dividendos",
+   "rotulo": "Dividendos / JCP",
+   "rotulo_en": "Dividends",
+   "assunto": "Aumento de capital · Dividendos/Juros sobre Capital Próprio",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593885&numSequencia=1118591&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+   "ticker": "SMFT3",
+   "tickers": [
+    "SMFT3"
+   ],
+   "tipo": "dividendos",
+   "rotulo": "Dividendos / JCP",
+   "rotulo_en": "Dividends",
+   "assunto": "distribuição de juros sobre capital próprio aos acionistas aumento do capital social, dentro do limite do capital autorizado, mediante subscrição privada de novas ações ordinárias",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593883&numSequencia=1118589&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "POSITIVO TECNOLOGIA S.A.",
+   "ticker": "POSI3",
+   "tickers": [
+    "POSI3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Antecipação do horário da entrevista ao vivo para   MSX Invest com executivo da Companhia, para às 18h30 nesta data",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593784&numSequencia=1118490&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "MPM CORPÓREOS S.A.",
+   "ticker": "ESPA3",
+   "tickers": [
+    "ESPA3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Comunicado ao Mercado - Refranqueamento Ceará e Piauí",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593968&numSequencia=1118674&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "MINERVA S/A",
+   "ticker": "BEEF3",
+   "tickers": [
+    "BEEF3"
+   ],
+   "tipo": "recompra",
+   "rotulo": "Recompra",
+   "rotulo_en": "Buyback",
+   "assunto": "Cancelamento de ações em tesouraria e novo programa de recompra.",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593285&numSequencia=1117991&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+   "ticker": "MILS3",
+   "tickers": [
+    "MILS3"
+   ],
+   "tipo": "evento",
+   "rotulo": "Evento corporativo",
+   "rotulo_en": "Corporate event",
+   "assunto": "Aumento de capital por subscrição privada deliberado em RCA",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593806&numSequencia=1118512&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "MARCOPOLO SA",
+   "ticker": "POMO3",
+   "tickers": [
+    "POMO3",
+    "POMO4"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593289&numSequencia=1117995&numVersao=2",
+   "reapresentacao": true
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "KLABIN S.A.",
+   "ticker": "KLBN11",
+   "tickers": [
+    "KLBN11"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Adiamento Klabin Day e atualização ocorrência Otacílio Costa",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593815&numSequencia=1118521&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "INTELBRAS S.A. IND. DE TELECOMUNICAÇÃO ELETRÔNICA BRASILEIRA",
+   "ticker": "INTB3",
+   "tickers": [
+    "INTB3"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Apresentação Investor Day 2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593600&numSequencia=1118306&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.",
+   "ticker": "HAPV3",
+   "tickers": [
+    "HAPV3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Recompra de Debêntures",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593969&numSequencia=1118675&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "GRUPO SBF S.A.",
+   "ticker": "SBFG3",
+   "tickers": [
+    "SBFG3"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593871&numSequencia=1118577&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "ENERGISA SA",
+   "ticker": "ENGI3",
+   "tickers": [
+    "ENGI11",
+    "ENGI3",
+    "ENGI4"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Gás Day",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593887&numSequencia=1118593&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
+   "ticker": "CYRE3",
+   "tickers": [
+    "CYRE3",
+    "CYRE4"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593620&numSequencia=1118326&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO",
+   "ticker": "PCAR3",
+   "tickers": [
+    "PCAR3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Atualização de Cronograma - 21ª Emissão Debentures",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593934&numSequencia=1118640&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "BRBI BR PARTNERS S.A",
+   "ticker": "BRBI11",
+   "tickers": [
+    "BRBI11"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593278&numSequencia=1117984&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "ARANDU INVESTIMENTOS S.A.",
+   "ticker": "ARND3",
+   "tickers": [
+    "ARND3"
+   ],
+   "tipo": "aviso",
+   "rotulo": "Aviso aos acionistas",
+   "rotulo_en": "Shareholder notice",
+   "assunto": "Pagamento Squeeze-out",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593809&numSequencia=1118515&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "HELBOR EMPREENDIMENTOS S/A",
+   "ticker": "HBOR3",
+   "tickers": [
+    "HBOR3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Aditamento Edital OPA",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592878&numSequencia=1117584&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "COMPASS GÁS E ENERGIA S.A.",
+   "ticker": "PASS3",
+   "tickers": [
+    "PASS3",
+    "PASS5"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Mudança de estrutura organizacional da Companhia",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593139&numSequencia=1117845&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS",
+   "ticker": "CGAS3",
+   "tickers": [
+    "CGAS3",
+    "CGAS5"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Alteração CFO",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593140&numSequencia=1117846&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "BRASKEM S.A.",
+   "ticker": "BRKM3",
+   "tickers": [
+    "BRKM3",
+    "BRKM6"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Braskem comunica sobre acordo principiológico no âmbito da Recuperação Extrajudicial",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592839&numSequencia=1117545&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "AUREN OPERAÇÕES S.A.",
+   "ticker": "AESO3",
+   "tickers": [
+    "AESO3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Conversão de Categoria da CESP | Deferimento do Pedido de Conversão",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593230&numSequencia=1117936&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "AUREN ENERGIA S.A",
+   "ticker": "AURE3",
+   "tickers": [
+    "AURE3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Conversão de Categoria da CESP | Deferimento do Pedido de Conversão",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593224&numSequencia=1117930&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "YBYRA CAPITAL S.A",
+   "ticker": "YBRA3",
+   "tickers": [
+    "YBRA3",
+    "YBRA4"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Ajuste de escriturador",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592982&numSequencia=1117688&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "VITTIA S.A.",
+   "ticker": "VITT3",
+   "tickers": [
+    "VITT3"
+   ],
+   "tipo": "recompra",
+   "rotulo": "Recompra",
+   "rotulo_en": "Buyback",
+   "assunto": "Fim do 6° Programa de Recompra de Ações, Cancelamento de Ações e Início do 7º Programa de Recompra de Ações",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593227&numSequencia=1117933&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "VALE S.A.",
+   "ticker": "VALE3",
+   "tickers": [
+    "VALE3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Vale informa sobre o Vale Day 2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593038&numSequencia=1117744&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "TRISUL S/A",
+   "ticker": "TRIS3",
+   "tickers": [
+    "TRIS3"
+   ],
+   "tipo": "cvm",
+   "rotulo": "Resposta à CVM/B3",
+   "rotulo_en": "Reply to CVM/B3",
+   "assunto": "Resposta ao Ofício.",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593138&numSequencia=1117844&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "TRACK & FIELD CO S.A",
+   "ticker": "TFCO4",
+   "tickers": [
+    "TFCO4"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592931&numSequencia=1117637&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "SLC AGRICOLA SA",
+   "ticker": "SLCE3",
+   "tickers": [
+    "SLCE3"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Apresentação em portugues UBS BB Rio Conference 2026 Commodities Financials  Utilities Rio de Janeiro",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593029&numSequencia=1117735&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "SLC AGRICOLA SA",
+   "ticker": "SLCE3",
+   "tickers": [
+    "SLCE3"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Apresentação em ingles UBS BB Rio Conference 2026 Commodities Financials  Utilities Rio de Janeiro",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593030&numSequencia=1117736&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A.",
+   "ticker": "QUAL3",
+   "tickers": [
+    "QUAL3"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Institucional",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592891&numSequencia=1117597&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "POSITIVO TECNOLOGIA S.A.",
+   "ticker": "POSI3",
+   "tickers": [
+    "POSI3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Entrevista ao vivo para MSX Invest com executivos da Companhia",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592877&numSequencia=1117583&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "ENERGISA SA",
+   "ticker": "ENGI3",
+   "tickers": [
+    "ENGI11",
+    "ENGI3",
+    "ENGI4"
+   ],
+   "tipo": "resultado",
+   "rotulo": "Resultados",
+   "rotulo_en": "Earnings",
+   "assunto": "RESULTADO DO LEILÃO DE FRAÇÕES REMANESCENTES DE AÇÕES E UNITS",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593133&numSequencia=1117839&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "ENERGISA SA",
+   "ticker": "ENGI3",
+   "tickers": [
+    "ENGI11",
+    "ENGI3",
+    "ENGI4"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Boletim de Relações com Investidores, base Outubro 2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593248&numSequencia=1117954&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "CPFL ENERGIA SA",
+   "ticker": "CPFE3",
+   "tickers": [
+    "CPFE3"
+   ],
+   "tipo": "dividendos",
+   "rotulo": "Dividendos / JCP",
+   "rotulo_en": "Dividends",
+   "assunto": "Dividendos/Juros sobre Capital Próprio",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592983&numSequencia=1117689&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "CONSTRUTORA TENDA S/A",
+   "ticker": "TEND3",
+   "tickers": [
+    "TEND3"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593129&numSequencia=1117835&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "BRASKEM S.A.",
+   "ticker": "BRKM3",
+   "tickers": [
+    "BRKM3",
+    "BRKM6"
+   ],
+   "tipo": "cvm",
+   "rotulo": "Resposta à CVM/B3",
+   "rotulo_en": "Reply to CVM/B3",
+   "assunto": "Notícia divulgada na mídia",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593222&numSequencia=1117928&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "BANCO DO BRASIL S.A.",
+   "ticker": "BBAS3",
+   "tickers": [
+    "BBAS3"
+   ],
+   "tipo": "cvm",
+   "rotulo": "Resposta à CVM/B3",
+   "rotulo_en": "Reply to CVM/B3",
+   "assunto": "Notícia divulgada na Mídia - Ofício 309/2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593223&numSequencia=1117929&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "BANCO DO BRASIL S.A.",
+   "ticker": "BBAS3",
+   "tickers": [
+    "BBAS3"
+   ],
+   "tipo": "cvm",
+   "rotulo": "Resposta à CVM/B3",
+   "rotulo_en": "Reply to CVM/B3",
+   "assunto": "Notícia divulgada na Mídia - Ofício 319/2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593225&numSequencia=1117931&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "BANCO DO BRASIL S.A.",
+   "ticker": "BBAS3",
+   "tickers": [
+    "BBAS3"
+   ],
+   "tipo": "cvm",
+   "rotulo": "Resposta à CVM/B3",
+   "rotulo_en": "Reply to CVM/B3",
+   "assunto": "Notícia divulgada na Mídia - Ofício 311/2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593229&numSequencia=1117935&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "UNIFIQUE TELECOMUNICAÇÕES S.A.",
+   "ticker": "FIQE3",
+   "tickers": [
+    "FIQE3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Termo de Compromisso e Adesão  à Oferta Pública de Aquisição de Ações",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592315&numSequencia=1117021&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "RAIA DROGASIL S.A.",
+   "ticker": "RADL3",
+   "tickers": [
+    "RADL3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Aquisição de Ações de Emissão da Própria Companhia",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592556&numSequencia=1117262&numVersao=2",
+   "reapresentacao": true
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+   "ticker": "PETR3",
+   "tickers": [
+    "PETR3",
+    "PETR4"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Petrobras informa sobre remuneração extraordinária aos acionistas",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592677&numSequencia=1117383&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+   "ticker": "PETR3",
+   "tickers": [
+    "PETR3",
+    "PETR4"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Petrobras retorna ao setor de etanol com aquisição de participação em produtora no Centro-Oeste",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592757&numSequencia=1117463&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+   "ticker": "PETR3",
+   "tickers": [
+    "PETR3",
+    "PETR4"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Petrobras aprova Plano de Negócios 2027-2031",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592762&numSequencia=1117468&numVersao=2",
+   "reapresentacao": true
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "PMAM3",
+   "tickers": [
+    "PMAM3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Enquadramento free float",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592800&numSequencia=1117506&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+   "ticker": "EZTC3",
+   "tickers": [
+    "EZTC3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Reorganização Societária - Incorporação, Cisão ou Fusão da Companhia",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592317&numSequencia=1117023&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "EMAE - EMPRESA METROP.AGUAS ENERGIA S.A.",
+   "ticker": "EMAE3",
+   "tickers": [
+    "EMAE3",
+    "EMAE4"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "CANCELAMENTO DE REGISTRO E  DISSOLUÇÃO DO CONSELHO FISCAL",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592772&numSequencia=1117478&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "BRB BANCO DE BRASILIA SA",
+   "ticker": "BSLI3",
+   "tickers": [
+    "BSLI3",
+    "BSLI4"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Suspensão do Registro de Companhia Aberta pela CVM",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592700&numSequencia=1117406&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "ARANDU INVESTIMENTOS S.A.",
+   "ticker": "ARND3",
+   "tickers": [
+    "ARND3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "FR Aprovação Squeeze Out",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592667&numSequencia=1117373&numVersao=2",
+   "reapresentacao": true
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A.",
+   "ticker": "AALR3",
+   "tickers": [
+    "AALR3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Mudança calendário corporativo - data divulgação ITR",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592811&numSequencia=1117517&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "VALE S.A.",
+   "ticker": "VALE3",
+   "tickers": [
+    "VALE3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Vale informa sobre retomada parcial de operações na mina de Viga",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592674&numSequencia=1117380&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "UNIPAR CARBOCLORO S.A.",
+   "ticker": "UNIP3",
+   "tickers": [
+    "UNIP3",
+    "UNIP6"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592547&numSequencia=1117253&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "TECNISA S/A",
+   "ticker": "TCSA3",
+   "tickers": [
+    "TCSA3"
+   ],
+   "tipo": "evento",
+   "rotulo": "Evento corporativo",
+   "rotulo_en": "Corporate event",
+   "assunto": "Informações sobre leilão de frações resultantes do grupamento de ações",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592657&numSequencia=1117363&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "RANDONCORP S.A.",
+   "ticker": "RAPT3",
+   "tickers": [
+    "RAPT3",
+    "RAPT4"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Divulgação Receita Out/2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592288&numSequencia=1116994&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+   "ticker": "PETR3",
+   "tickers": [
+    "PETR3",
+    "PETR4"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Plano de Negócios Petrobras 2027- 2031",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592801&numSequencia=1117507&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "PETRORECÔNCAVO S.A.",
+   "ticker": "RECV3",
+   "tickers": [
+    "RECV3"
+   ],
+   "tipo": "dividendos",
+   "rotulo": "Dividendos / JCP",
+   "rotulo_en": "Dividends",
+   "assunto": "Atualização da data de pagamento da 1a parcela dos dividendos anunciados em 18 de dezembro de 2025",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592559&numSequencia=1117265&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "PMAM3",
+   "tickers": [
+    "PMAM3"
+   ],
+   "tipo": "aviso",
+   "rotulo": "Aviso aos acionistas",
+   "rotulo_en": "Shareholder notice",
+   "assunto": "Reapresentação Proposta AGE 07/12/2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592773&numSequencia=1117479&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "PMAM3",
+   "tickers": [
+    "PMAM3"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592799&numSequencia=1117505&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A.",
+   "ticker": "MTRE3",
+   "tickers": [
+    "MTRE3"
+   ],
+   "tipo": "dividendos",
+   "rotulo": "Dividendos / JCP",
+   "rotulo_en": "Dividends",
+   "assunto": "ATUALIZAÇÃO DE VALOR DOS DIVIDENDOS POR AÇÃO",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592766&numSequencia=1117472&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "LOCALIZA RENT A CAR SA",
+   "ticker": "RENT3",
+   "tickers": [
+    "RENT3",
+    "RENT4"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592330&numSequencia=1117036&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "ITAUSA S.A.",
+   "ticker": "ITSA3",
+   "tickers": [
+    "ITSA3",
+    "ITSA4"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Apresentação Institucional",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592312&numSequencia=1117018&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "ISA ENERGIA BRASIL S.A.",
+   "ticker": "ISAE3",
+   "tickers": [
+    "ISAE3",
+    "ISAE4"
+   ],
+   "tipo": "apresentacao",
+   "rotulo": "Apresentação",
+   "rotulo_en": "Presentation",
+   "assunto": "Conferência NY",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592304&numSequencia=1117010&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.",
+   "ticker": "HAPV3",
+   "tickers": [
+    "HAPV3"
+   ],
+   "tipo": "cvm",
+   "rotulo": "Resposta à CVM/B3",
+   "rotulo_en": "Reply to CVM/B3",
+   "assunto": "Esclarecimentos sobre questionamentos da CVM/B3",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592654&numSequencia=1117360&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "FRASLE MOBILITY S.A.",
+   "ticker": "FRAS3",
+   "tickers": [
+    "FRAS3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Comunicado de receita outubro/2026",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592287&numSequencia=1116993&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "EQUATORIAL S.A.",
+   "ticker": "EQTL3",
+   "tickers": [
+    "EQTL3"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592410&numSequencia=1117116&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A.",
+   "ticker": "ECOR3",
+   "tickers": [
+    "ECOR3"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592684&numSequencia=1117390&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
+   "ticker": "CYRE3",
+   "tickers": [
+    "CYRE3",
+    "CYRE4"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592555&numSequencia=1117261&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "CONSTRUTORA TENDA S/A",
+   "ticker": "TEND3",
+   "tickers": [
+    "TEND3"
+   ],
+   "tipo": "participacao",
+   "rotulo": "Participação relevante",
+   "rotulo_en": "Major shareholding",
+   "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592611&numSequencia=1117317&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO",
+   "ticker": "PCAR3",
+   "tickers": [
+    "PCAR3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Atualização de Cronograma - 21ª Emissão Debentures",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592802&numSequencia=1117508&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN",
+   "ticker": "CASN3",
+   "tickers": [
+    "CASN3",
+    "CASN4"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Alteração da Instituição Escrituradora de Ações",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592673&numSequencia=1117379&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "AMERICANAS S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "AMER3",
+   "tickers": [
+    "AMER3"
+   ],
+   "tipo": "evento",
+   "rotulo": "Evento corporativo",
+   "rotulo_en": "Corporate event",
+   "assunto": "Aumento de capital por exercício de bônus de subscrição",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592676&numSequencia=1117382&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "ticker": "AGXY3",
+   "tickers": [
+    "AGXY3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Prorrogação de divulgação das DFs",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592310&numSequencia=1117016&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-11-21",
+   "empresa": "EQUATORIAL S.A.",
+   "ticker": "EQTL3",
+   "tickers": [
+    "EQTL3"
+   ],
+   "tipo": "comunicado",
+   "rotulo": "Comunicado",
+   "rotulo_en": "Announcement",
+   "assunto": "Aquisição de Participação Relevante",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592283&numSequencia=1116989&numVersao=1",
+   "reapresentacao": false
+  }
+ ]
+}
