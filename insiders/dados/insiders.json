@@ -1,10 +1,50 @@
 {
- "gerado": "2026-11-30T09:34-03:00",
- "desde": "2026-11-15",
- "ate": "2026-11-30",
- "dias": 15,
+ "gerado": "2026-12-01T09:04-03:00",
+ "desde": "2026-11-11",
+ "ate": "2026-12-01",
+ "dias": 20,
  "fonte": "CVM - Dados Abertos (Valores Mobiliários Negociados e Detidos, art. 11 da Resolução CVM 44)",
  "empresas": [
+  {
+   "cnpj": "28.195.667/0001-06",
+   "empresa": "BANCO ABC BRASIL S/A",
+   "mes_referencia": "2026-10",
+   "entrega": "2026-11-13",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588984&numSequencia=1113690&numVersao=2",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 21107619.48,
+   "venda_qtd": 732432,
+   "ticker": "ABCB4",
+   "cargos": [
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 20551925.46,
+     "venda_qtd": 713061
+    },
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 469125.42,
+     "venda_qtd": 16298
+    },
+    {
+     "cargo": "Outros órgãos",
+     "cargo_en": "Other bodies",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 86568.6,
+     "venda_qtd": 3073
+    }
+   ],
+   "total_valor": 21107619.48,
+   "total_qtd": 732432
+  },
   {
    "cnpj": "01.599.101/0001-93",
    "empresa": "SEQUOIA LOGÍSTICA E TRANSPORTES S.A.",
@@ -36,6 +76,62 @@
    ],
    "total_valor": 2232489.62,
    "total_qtd": 34723500
+  },
+  {
+   "cnpj": "60.840.055/0001-31",
+   "empresa": "FLEURY SA",
+   "mes_referencia": "2026-10",
+   "entrega": "2026-11-11",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587817&numSequencia=1112523&numVersao=2",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 1371500.0,
+   "venda_qtd": 53000,
+   "ticker": "FLRY3",
+   "cargos": [
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 1371500.0,
+     "venda_qtd": 53000
+    }
+   ],
+   "total_valor": 1371500.0,
+   "total_qtd": 53000
+  },
+  {
+   "cnpj": "89.637.490/0001-45",
+   "empresa": "KLABIN S.A.",
+   "mes_referencia": "2026-10",
+   "entrega": "2026-11-13",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589336&numSequencia=1114042&numVersao=2",
+   "compra_valor": 753099.0,
+   "compra_qtd": 200000,
+   "venda_valor": 308739.0,
+   "venda_qtd": 17000,
+   "ticker": "KLBN11",
+   "cargos": [
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 753099.0,
+     "compra_qtd": 200000,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 308739.0,
+     "venda_qtd": 17000
+    }
+   ],
+   "total_valor": 1061838.0,
+   "total_qtd": 217000
   },
   {
    "cnpj": "09.114.805/0001-30",
@@ -116,30 +212,6 @@
    ],
    "total_valor": 102153.0,
    "total_qtd": 5600
-  },
-  {
-   "cnpj": "92.665.611/0001-77",
-   "empresa": "DIMED SA DISTRIBUIDORA DE MEDICAMENTOS",
-   "mes_referencia": "2026-07",
-   "entrega": "2026-11-26",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594019&numSequencia=1118725&numVersao=2",
-   "compra_valor": 0.0,
-   "compra_qtd": 0,
-   "venda_valor": 60000.0,
-   "venda_qtd": 5000,
-   "ticker": "PNVL3",
-   "cargos": [
-    {
-     "cargo": "Diretoria",
-     "cargo_en": "Executive officers",
-     "compra_valor": 0.0,
-     "compra_qtd": 0,
-     "venda_valor": 60000.0,
-     "venda_qtd": 5000
-    }
-   ],
-   "total_valor": 60000.0,
-   "total_qtd": 5000
   }
  ]
 }
