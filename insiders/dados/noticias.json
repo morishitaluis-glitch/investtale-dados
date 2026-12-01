@@ -1,6 +1,18 @@
 {
- "gerado": "2026-12-01T17:11-03:00",
+ "gerado": "2026-12-01T19:51-03:00",
  "noticias": [
+  {
+   "titulo": "Dólar aproxima-se de R$ 5,60 e interrompe sequência de quedas",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-aproxima-se-de-r-560-e-interrompe-sequencia-de-quedas",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-01T19:40-03:00"
+  },
+  {
+   "titulo": "Sinal 5G supera meta e alcança mais de 160 milhões de brasileiros",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sinal-5g-supera-meta-e-alcanca-mais-de-160-milhoes-de-brasileiros",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-01T17:58-03:00"
+  },
   {
    "titulo": "Trabuco defende parceria entre poderes na condução da economia do país",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-parceria-entre-poderes-na-conducao-da-economia-do-pais",
@@ -50,18 +62,6 @@
    "data": "2026-11-30T16:00-03:00"
   },
   {
-   "titulo": "Caged: Brasil cria 3,2 mil empregos de carteira assinada em outubro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
-   "fonte": "Agência Brasil",
-   "data": "2026-11-30T15:30-03:00"
-  },
-  {
-   "titulo": "Inflação vai apurar preço de vacina, acessório de celular e energético",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/inflacao-vai-apurar-preco-de-vacina-acessorio-de-celular-e-energetico",
-   "fonte": "Agência Brasil",
-   "data": "2026-11-30T14:50-03:00"
-  },
-  {
    "titulo": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48806-com-inclusao-de-nova-area-ipca-e-inpc-atualizam-suas-cestas.html",
    "fonte": "IBGE",
@@ -69,7 +69,7 @@
   },
   {
    "titulo": "BC divulga Estatísticas Fiscais à imprensa",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21339/nota",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21339/nota",
    "fonte": "Banco Central",
    "data": "2026-11-30T08:33-03:00"
   },
@@ -93,7 +93,7 @@
   },
   {
    "titulo": "BC divulga Estatísticas Monetárias e de Crédito à imprensa",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21338/nota",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21338/nota",
    "fonte": "Banco Central",
    "data": "2026-11-27T08:32-03:00"
   },
@@ -123,31 +123,31 @@
   },
   {
    "titulo": "BC divulga Estatísticas do Setor Externo à imprensa",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21331/nota",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21331/nota",
    "fonte": "Banco Central",
    "data": "2026-11-26T08:34-03:00"
   },
   {
    "titulo": "Diretor de Regulação do BC dará entrevista coletiva às 11 horas de quinta-feira (26/11) sobre as medidas que tratam dos riscos associados ao endividamento de famílias e empresas",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21332/nota",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21332/nota",
    "fonte": "Banco Central",
    "data": "2026-11-25T18:55-03:00"
   },
   {
    "titulo": "CMN e BC aprimoram medidas para prevenir riscos associados ao endividamento",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21335/nota",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21335/nota",
    "fonte": "Banco Central",
    "data": "2026-11-25T18:52-03:00"
   },
   {
    "titulo": "O Adicional Contracíclico de Capital Principal relativo ao Brasil segue em 0%",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21333/nota",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21333/nota",
    "fonte": "Banco Central",
    "data": "2026-11-25T18:26-03:00"
   },
   {
    "titulo": "BC divulga IBCR de setembro",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21329/nota",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21329/nota",
    "fonte": "Banco Central",
    "data": "2026-11-25T14:31-03:00"
   },
@@ -159,19 +159,19 @@
   },
   {
    "titulo": "BC aperfeiçoa norma sobre a participação em operações no mercado aberto",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21326/nota",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21326/nota",
    "fonte": "Banco Central",
    "data": "2026-11-19T18:14-03:00"
   },
   {
    "titulo": "BC publica Pesquisa Trimestral de Condições de Crédito (PTC)",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21324/nota",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21324/nota",
    "fonte": "Banco Central",
    "data": "2026-11-19T14:31-03:00"
   },
   {
    "titulo": "BC divulga Fluxo cambial mensal",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21323/nota",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21323/nota",
    "fonte": "Banco Central",
    "data": "2026-11-18T14:31-03:00"
   }
