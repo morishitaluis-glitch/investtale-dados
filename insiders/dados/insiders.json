@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-01T09:04-03:00",
- "desde": "2026-11-11",
- "ate": "2026-12-01",
+ "gerado": "2026-12-02T09:07-03:00",
+ "desde": "2026-11-12",
+ "ate": "2026-12-02",
  "dias": 20,
  "fonte": "CVM - Dados Abertos (Valores Mobiliários Negociados e Detidos, art. 11 da Resolução CVM 44)",
  "empresas": [
@@ -76,30 +76,6 @@
    ],
    "total_valor": 2232489.62,
    "total_qtd": 34723500
-  },
-  {
-   "cnpj": "60.840.055/0001-31",
-   "empresa": "FLEURY SA",
-   "mes_referencia": "2026-10",
-   "entrega": "2026-11-11",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587817&numSequencia=1112523&numVersao=2",
-   "compra_valor": 0.0,
-   "compra_qtd": 0,
-   "venda_valor": 1371500.0,
-   "venda_qtd": 53000,
-   "ticker": "FLRY3",
-   "cargos": [
-    {
-     "cargo": "Diretoria",
-     "cargo_en": "Executive officers",
-     "compra_valor": 0.0,
-     "compra_qtd": 0,
-     "venda_valor": 1371500.0,
-     "venda_qtd": 53000
-    }
-   ],
-   "total_valor": 1371500.0,
-   "total_qtd": 53000
   },
   {
    "cnpj": "89.637.490/0001-45",
