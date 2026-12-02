@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-01T21:12-03:00",
+ "gerado": "2026-12-02T09:44-03:00",
  "ultimo_dia": "2026-11-27",
- "desde": "2026-11-21",
+ "desde": "2026-11-22",
  "fonte": "CVM - Dados Abertos (Documentos IPE: fatos relevantes, comunicados e avisos aos acionistas)",
  "contagem": {
   "fato": 43,
   "participacao": 20,
-  "comunicado": 32,
+  "comunicado": 31,
   "dividendos": 7,
   "resultado": 8,
   "apresentacao": 13,
@@ -2046,20 +2046,6 @@
    "rotulo_en": "Announcement",
    "assunto": "Prorrogação de divulgação das DFs",
    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592310&numSequencia=1117016&numVersao=1",
-   "reapresentacao": false
-  },
-  {
-   "data": "2026-11-21",
-   "empresa": "EQUATORIAL S.A.",
-   "ticker": "EQTL3",
-   "tickers": [
-    "EQTL3"
-   ],
-   "tipo": "comunicado",
-   "rotulo": "Comunicado",
-   "rotulo_en": "Announcement",
-   "assunto": "Aquisição de Participação Relevante",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592283&numSequencia=1116989&numVersao=1",
    "reapresentacao": false
   }
  ]
