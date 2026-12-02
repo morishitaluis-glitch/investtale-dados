@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T23:20-03:00",
+ "gerado": "2026-12-02T02:15-03:00",
  "noticias": [
   {
    "titulo": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
@@ -271,6 +271,14 @@
    "tipo": "feriado",
    "titulo": "B3 fechada (Último dia do ano)",
    "titulo_en": "B3 closed (New Year's Eve)",
+   "fonte": "B3"
+  },
+  {
+   "data": "2027-01-01",
+   "hora": "",
+   "tipo": "feriado",
+   "titulo": "B3 fechada (Confraternização Universal)",
+   "titulo_en": "B3 closed (New Year's Day)",
    "fonte": "B3"
   }
  ],
