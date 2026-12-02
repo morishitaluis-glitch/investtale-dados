@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-02T17:03-03:00",
+ "gerado": "2026-12-02T19:57-03:00",
  "noticias": [
+  {
+   "titulo": "Durigan dividirá com Trabuco decisões sobre nova PEC fiscal",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-02T17:25-03:00"
+  },
   {
    "titulo": "Fazenda mantém previsão de PIB em 1,9%, mas vê risco de queda",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-mantem-previsao-de-pib-em-19-mas-ve-risco-de-queda",
@@ -72,12 +78,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco",
    "fonte": "Agência Brasil",
    "data": "2026-12-02T07:02-03:00"
-  },
-  {
-   "titulo": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-01T19:47-03:00"
   },
   {
    "titulo": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",
