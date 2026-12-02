@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-02T08:22-03:00",
+ "gerado": "2026-12-02T11:21-03:00",
  "noticias": [
+  {
+   "titulo": "MGI autoriza nomeação adicional de 124 aprovados no CPNU 2",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mgi-autoriza-nomeacao-adicional-de-124-aprovados-no-cpnu-2",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-02T09:54-03:00"
+  },
+  {
+   "titulo": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-02T09:04-03:00"
+  },
+  {
+   "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos.html",
+   "fonte": "IBGE",
+   "data": "2026-12-02T09:00-03:00"
+  },
+  {
+   "titulo": "PIB varia -0,4% no terceiro trimestre de 2026",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026.html",
+   "fonte": "IBGE",
+   "data": "2026-12-02T09:00-03:00"
+  },
   {
    "titulo": "BC divulga Ata da 67ª reunião do Comef",
    "link": "https://www.bcb.gov.br//detalhenoticia/21340/nota",
@@ -54,18 +78,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-publica-programacao-orcamentaria-com-liberacao-de-r-343-bi",
    "fonte": "Agência Brasil",
    "data": "2026-12-01T11:23-03:00"
-  },
-  {
-   "titulo": "Petrobras reajusta preço médio do querosene de aviação em 0,8%",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/petrobras-reajusta-preco-medio-do-querosene-de-aviacao-em-08",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-01T10:44-03:00"
-  },
-  {
-   "titulo": "Fim da escala 6x1 exige atualização no eSocial até 15 de janeiro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-01T07:50-03:00"
   },
   {
    "titulo": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",
@@ -168,12 +180,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21326/nota",
    "fonte": "Banco Central",
    "data": "2026-11-19T18:14-03:00"
-  },
-  {
-   "titulo": "BC publica Pesquisa Trimestral de Condições de Crédito (PTC)",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21324/nota",
-   "fonte": "Banco Central",
-   "data": "2026-11-19T14:31-03:00"
   }
  ],
  "agenda": [
