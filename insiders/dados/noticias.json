@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-03T05:41-03:00",
+ "gerado": "2026-12-03T08:31-03:00",
  "noticias": [
+  {
+   "titulo": "Veja quem tem direito ao décimo terceiro salário",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/veja-quem-tem-direito-ao-decimo-terceiro-salario",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-03T08:02-03:00"
+  },
   {
    "titulo": "Saque-aniversário FGTS 2027: veja calendário completo e valores",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saque-aniversario-fgts-2027-veja-calendario-completo-e-valores",
@@ -54,12 +60,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mgi-autoriza-nomeacao-adicional-de-124-aprovados-no-cpnu-2",
    "fonte": "Agência Brasil",
    "data": "2026-12-02T09:54-03:00"
-  },
-  {
-   "titulo": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-02T09:04-03:00"
   },
   {
    "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
