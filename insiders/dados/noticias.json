@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T23:32-03:00",
+ "gerado": "2026-12-03T02:21-03:00",
  "noticias": [
   {
    "titulo": "Saque-aniversário FGTS 2027: veja calendário completo e valores",
@@ -183,14 +183,6 @@
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-02",
-   "hora": "12:00",
-   "tipo": "ibge",
-   "titulo": "PIB trimestral",
-   "titulo_en": "Quarterly GDP",
-   "fonte": "IBGE"
-  },
   {
    "data": "2026-12-03",
    "hora": "12:00",
