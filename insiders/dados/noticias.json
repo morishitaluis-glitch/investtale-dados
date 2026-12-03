@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-03T14:11-03:00",
+ "gerado": "2026-12-03T17:05-03:00",
  "noticias": [
+  {
+   "titulo": "BC publica Pesquisa de Estabilidade Financeira (PEF)",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21341/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-03T15:56-03:00"
+  },
   {
    "titulo": "População pode opinar sobre plano de aeroportos para próximos 30 anos",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/populacao-pode-opinar-sobre-plano-de-aeroportos-para-proximos-30-anos",
@@ -174,12 +180,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21333/nota",
    "fonte": "Banco Central",
    "data": "2026-11-25T18:26-03:00"
-  },
-  {
-   "titulo": "BC divulga IBCR de setembro",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21329/nota",
-   "fonte": "Banco Central",
-   "data": "2026-11-25T14:31-03:00"
   }
  ],
  "agenda": [
