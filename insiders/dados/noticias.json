@@ -1,6 +1,36 @@
 {
- "gerado": "2026-12-03T08:31-03:00",
+ "gerado": "2026-12-03T11:24-03:00",
  "noticias": [
+  {
+   "titulo": "Produção industrial recua 0,2% em outubro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/producao-industrial-recua-02-em-outubro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-03T10:48-03:00"
+  },
+  {
+   "titulo": "Entenda novo programa de incentivo à indústria química sustentável",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-03T09:52-03:00"
+  },
+  {
+   "titulo": "Novo aplicativo da Caixa permite consultar saldos esquecidos",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-03T09:38-03:00"
+  },
+  {
+   "titulo": "Produção industrial varia -0,2% em outubro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html",
+   "fonte": "IBGE",
+   "data": "2026-12-03T09:00-03:00"
+  },
+  {
+   "titulo": "Indústria nacional tem variação negativa de -0,2% em outubro e acumula 0,1% em 2026",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026.html",
+   "fonte": "IBGE",
+   "data": "2026-12-03T09:00-03:00"
+  },
   {
    "titulo": "Veja quem tem direito ao décimo terceiro salário",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/veja-quem-tem-direito-ao-decimo-terceiro-salario",
@@ -42,24 +72,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-wolney",
    "fonte": "Agência Brasil",
    "data": "2026-12-02T12:38-03:00"
-  },
-  {
-   "titulo": "IBGE revisa crescimento da economia em 2025 de 2,3% para 2,5%",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-revisa-crescimento-da-economia-em-2025-de-23-para-25",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-02T11:59-03:00"
-  },
-  {
-   "titulo": "Manual orienta setor de turismo a receber melhor tutores com pets",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/manual-orienta-setor-de-turismo-a-receber-melhor-tutores-com-pets",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-02T11:34-03:00"
-  },
-  {
-   "titulo": "MGI autoriza nomeação adicional de 124 aprovados no CPNU 2",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mgi-autoriza-nomeacao-adicional-de-124-aprovados-no-cpnu-2",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-02T09:54-03:00"
   },
   {
    "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
@@ -168,18 +180,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21329/nota",
    "fonte": "Banco Central",
    "data": "2026-11-25T14:31-03:00"
-  },
-  {
-   "titulo": "Novas cestas do IPCA e do INPC serão apresentadas pelo IBGE em 30 de novembro na Fiesp",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48722-novas-cestas-do-ipca-e-do-inpc-serao-apresentadas-pelo-ibge-em-30-de-novembro-na-fiesp.html",
-   "fonte": "IBGE",
-   "data": "2026-11-24T03:33-03:00"
-  },
-  {
-   "titulo": "BC aperfeiçoa norma sobre a participação em operações no mercado aberto",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21326/nota",
-   "fonte": "Banco Central",
-   "data": "2026-11-19T18:14-03:00"
   }
  ],
  "agenda": [
