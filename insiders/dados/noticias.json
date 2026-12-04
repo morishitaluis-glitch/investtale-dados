@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T23:27-03:00",
+ "gerado": "2026-12-04T01:27-03:00",
  "noticias": [
   {
    "titulo": "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal",
@@ -183,14 +183,6 @@
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-03",
-   "hora": "12:00",
-   "tipo": "ibge",
-   "titulo": "Produção industrial",
-   "titulo_en": "Industrial production",
-   "fonte": "IBGE"
-  },
   {
    "data": "2026-12-08",
    "hora": "12:00",
