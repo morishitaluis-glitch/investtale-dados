@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-04T07:17-03:00",
+ "gerado": "2026-12-04T10:30-03:00",
  "noticias": [
+  {
+   "titulo": "Nível de ocupação de idosos cresce e é o mais alto da série histórica",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nivel-de-ocupacao-de-idosos-cresce-e-o-mais-alto-da-serie-historica",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-04T10:05-03:00"
+  },
+  {
+   "titulo": "Banco Central decreta liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21343/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-04T08:27-03:00"
+  },
+  {
+   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21344/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-04T08:17-03:00"
+  },
+  {
+   "titulo": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-04T08:02-03:00"
+  },
   {
    "titulo": "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal",
@@ -72,18 +96,6 @@
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026.html",
    "fonte": "IBGE",
    "data": "2026-12-03T09:00-03:00"
-  },
-  {
-   "titulo": "Veja quem tem direito ao décimo terceiro salário",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/veja-quem-tem-direito-ao-decimo-terceiro-salario",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-03T08:02-03:00"
-  },
-  {
-   "titulo": "Saque-aniversário FGTS 2027: veja calendário completo e valores",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saque-aniversario-fgts-2027-veja-calendario-completo-e-valores",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-02T21:43-03:00"
   },
   {
    "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
@@ -168,18 +180,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21331/nota",
    "fonte": "Banco Central",
    "data": "2026-11-26T08:34-03:00"
-  },
-  {
-   "titulo": "Diretor de Regulação do BC dará entrevista coletiva às 11 horas de quinta-feira (26/11) sobre as medidas que tratam dos riscos associados ao endividamento de famílias e empresas",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21332/nota",
-   "fonte": "Banco Central",
-   "data": "2026-11-25T18:55-03:00"
-  },
-  {
-   "titulo": "CMN e BC aprimoram medidas para prevenir riscos associados ao endividamento",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21335/nota",
-   "fonte": "Banco Central",
-   "data": "2026-11-25T18:52-03:00"
   }
  ],
  "agenda": [
