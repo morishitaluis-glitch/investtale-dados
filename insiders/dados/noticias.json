@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-04T10:30-03:00",
+ "gerado": "2026-12-04T13:13-03:00",
  "noticias": [
+  {
+   "titulo": "IBGE: pobreza atinge menor valor da série histórica",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-04T10:47-03:00"
+  },
   {
    "titulo": "Nível de ocupação de idosos cresce e é o mais alto da série histórica",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nivel-de-ocupacao-de-idosos-cresce-e-o-mais-alto-da-serie-historica",
@@ -78,12 +84,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel",
    "fonte": "Agência Brasil",
    "data": "2026-12-03T09:52-03:00"
-  },
-  {
-   "titulo": "Novo aplicativo da Caixa permite consultar saldos esquecidos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-03T09:38-03:00"
   },
   {
    "titulo": "Produção industrial varia -0,2% em outubro",
