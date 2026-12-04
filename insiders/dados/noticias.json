@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-04T13:13-03:00",
+ "gerado": "2026-12-04T16:18-03:00",
  "noticias": [
+  {
+   "titulo": "Fim da escala 6x1: governo publica regras para jornadas especiais",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-04T15:50-03:00"
+  },
   {
    "titulo": "IBGE: pobreza atinge menor valor da série histórica",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
@@ -78,12 +84,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/producao-industrial-recua-02-em-outubro",
    "fonte": "Agência Brasil",
    "data": "2026-12-03T10:48-03:00"
-  },
-  {
-   "titulo": "Entenda novo programa de incentivo à indústria química sustentável",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-03T09:52-03:00"
   },
   {
    "titulo": "Produção industrial varia -0,2% em outubro",
