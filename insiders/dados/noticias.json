@@ -1,6 +1,18 @@
 {
- "gerado": "2026-12-04T18:59-03:00",
+ "gerado": "2026-12-04T22:35-03:00",
  "noticias": [
+  {
+   "titulo": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-04T19:56-03:00"
+  },
+  {
+   "titulo": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-04T19:43-03:00"
+  },
   {
    "titulo": "B3 e Fazenda iniciam estudos para mercado regulado de carbono",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/b3-e-fazenda-iniciam-estudos-para-mercado-regulado-de-carbono",
@@ -62,12 +74,6 @@
    "data": "2026-12-03T19:46-03:00"
   },
   {
-   "titulo": "Políticas ampliam participação feminina e transformam instituições",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/politicas-ampliam-participacao-feminina-e-transformam-instituicoes",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-03T19:40-03:00"
-  },
-  {
    "titulo": "BC aprova aperfeiçoamentos nas regras do Sistema de Pagamentos Brasileiro",
    "link": "https://www.bcb.gov.br//detalhenoticia/21342/nota",
    "fonte": "Banco Central",
@@ -78,12 +84,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21341/nota",
    "fonte": "Banco Central",
    "data": "2026-12-03T15:56-03:00"
-  },
-  {
-   "titulo": "População pode opinar sobre plano de aeroportos para próximos 30 anos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/populacao-pode-opinar-sobre-plano-de-aeroportos-para-proximos-30-anos",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-03T13:50-03:00"
   },
   {
    "titulo": "Produção industrial varia -0,2% em outubro",
