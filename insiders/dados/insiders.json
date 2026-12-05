@@ -1,74 +1,10 @@
 {
- "gerado": "2026-12-04T07:54-03:00",
- "desde": "2026-11-09",
- "ate": "2026-12-04",
+ "gerado": "2026-12-05T07:50-03:00",
+ "desde": "2026-11-10",
+ "ate": "2026-12-05",
  "dias": 25,
  "fonte": "CVM - Dados Abertos (Valores Mobiliários Negociados e Detidos, art. 11 da Resolução CVM 44)",
  "empresas": [
-  {
-   "cnpj": "08.170.849/0001-15",
-   "empresa": "DESKTOP S.A",
-   "mes_referencia": "2026-10",
-   "entrega": "2026-11-09",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586400&numSequencia=1111106&numVersao=1",
-   "compra_valor": 1747135751.94,
-   "compra_qtd": 84684273,
-   "venda_valor": 1670205480.5,
-   "venda_qtd": 80955324,
-   "ticker": "DESK3",
-   "cargos": [
-    {
-     "cargo": "Controlador",
-     "cargo_en": "Controlling shareholder",
-     "compra_valor": 1747135751.94,
-     "compra_qtd": 84684273,
-     "venda_valor": 1268667201.94,
-     "venda_qtd": 61492652
-    },
-    {
-     "cargo": "Conselho de Administração",
-     "cargo_en": "Board of directors",
-     "compra_valor": 0.0,
-     "compra_qtd": 0,
-     "venda_valor": 401538278.56,
-     "venda_qtd": 19462672
-    }
-   ],
-   "total_valor": 3417341232.44,
-   "total_qtd": 165639597
-  },
-  {
-   "cnpj": "92.781.335/0001-02",
-   "empresa": "TAURUS ARMAS S.A.",
-   "mes_referencia": "2026-10",
-   "entrega": "2026-11-09",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585946&numSequencia=1110652&numVersao=1",
-   "compra_valor": 178998525.0,
-   "compra_qtd": 15701625,
-   "venda_valor": 180859985.0,
-   "venda_qtd": 15901625,
-   "ticker": "TASA3",
-   "cargos": [
-    {
-     "cargo": "Controlador",
-     "cargo_en": "Controlling shareholder",
-     "compra_valor": 178998525.0,
-     "compra_qtd": 15701625,
-     "venda_valor": 178998525.0,
-     "venda_qtd": 15701625
-    },
-    {
-     "cargo": "Diretoria",
-     "cargo_en": "Executive officers",
-     "compra_valor": 0.0,
-     "compra_qtd": 0,
-     "venda_valor": 1861460.0,
-     "venda_qtd": 200000
-    }
-   ],
-   "total_valor": 359858510.0,
-   "total_qtd": 31603250
-  },
   {
    "cnpj": "84.429.695/0001-11",
    "empresa": "WEG SA",
@@ -190,46 +126,6 @@
    "total_qtd": 677911
   },
   {
-   "cnpj": "60.872.504/0001-23",
-   "empresa": "ITAÚ UNIBANCO HOLDING S.A.",
-   "mes_referencia": "2026-10",
-   "entrega": "2026-11-09",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586329&numSequencia=1111035&numVersao=1",
-   "compra_valor": 17068388.2,
-   "compra_qtd": 407720,
-   "venda_valor": 28767041.38,
-   "venda_qtd": 583589,
-   "ticker": "ITUB4",
-   "cargos": [
-    {
-     "cargo": "Controlador",
-     "cargo_en": "Controlling shareholder",
-     "compra_valor": 17068388.2,
-     "compra_qtd": 407720,
-     "venda_valor": 12741374.9,
-     "venda_qtd": 259590
-    },
-    {
-     "cargo": "Diretoria",
-     "cargo_en": "Executive officers",
-     "compra_valor": 0.0,
-     "compra_qtd": 0,
-     "venda_valor": 15015666.48,
-     "venda_qtd": 303999
-    },
-    {
-     "cargo": "Conselho Fiscal",
-     "cargo_en": "Fiscal council",
-     "compra_valor": 0.0,
-     "compra_qtd": 0,
-     "venda_valor": 1010000.0,
-     "venda_qtd": 20000
-    }
-   ],
-   "total_valor": 45835429.58,
-   "total_qtd": 991309
-  },
-  {
    "cnpj": "09.346.601/0001-25",
    "empresa": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
    "mes_referencia": "2026-10",
@@ -316,6 +212,102 @@
    ],
    "total_valor": 27204541.67,
    "total_qtd": 1663900
+  },
+  {
+   "cnpj": "28.195.667/0001-06",
+   "empresa": "BANCO ABC BRASIL S/A",
+   "mes_referencia": "2026-10",
+   "entrega": "2026-11-13",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588984&numSequencia=1113690&numVersao=2",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 21107619.48,
+   "venda_qtd": 732432,
+   "ticker": "ABCB4",
+   "cargos": [
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 20551925.46,
+     "venda_qtd": 713061
+    },
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 469125.42,
+     "venda_qtd": 16298
+    },
+    {
+     "cargo": "Outros órgãos",
+     "cargo_en": "Other bodies",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 86568.6,
+     "venda_qtd": 3073
+    }
+   ],
+   "total_valor": 21107619.48,
+   "total_qtd": 732432
+  },
+  {
+   "cnpj": "09.041.168/0001-10",
+   "empresa": "LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES",
+   "mes_referencia": "2026-10",
+   "entrega": "2026-11-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587252&numSequencia=1111958&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 20166647.81,
+   "venda_qtd": 669946,
+   "ticker": "LOGG3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 19866297.81,
+     "venda_qtd": 659846
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 300350.0,
+     "venda_qtd": 10100
+    }
+   ],
+   "total_valor": 20166647.81,
+   "total_qtd": 669946
+  },
+  {
+   "cnpj": "92.690.783/0001-09",
+   "empresa": "METALURGICA GERDAU SA",
+   "mes_referencia": "2026-10",
+   "entrega": "2026-11-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587182&numSequencia=1111888&numVersao=1",
+   "compra_valor": 19999848.35,
+   "compra_qtd": 1806100,
+   "venda_valor": 7028.92,
+   "venda_qtd": 641,
+   "ticker": "GOAU4",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 19999848.35,
+     "compra_qtd": 1806100,
+     "venda_valor": 7028.92,
+     "venda_qtd": 641
+    }
+   ],
+   "total_valor": 20006877.27,
+   "total_qtd": 1806741
   }
  ]
 }
