@@ -1,6 +1,18 @@
 {
- "gerado": "2026-12-06T07:01-03:00",
+ "gerado": "2026-12-06T10:09-03:00",
  "noticias": [
+  {
+   "titulo": "No Peru, Porto de Chancay conecta a região com mercado asiático",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/no-peru-porto-de-chancay-conecta-regiao-com-mercado-asiatico",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-06T09:41-03:00"
+  },
+  {
+   "titulo": "Produtores de Rondônia defendem ferrovia para aumentar exportações",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-06T09:26-03:00"
+  },
   {
    "titulo": "Berço da futura Transoceânica, Ilhéus já sente impactos do projeto",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto",
@@ -50,12 +62,6 @@
    "data": "2026-12-04T10:47-03:00"
   },
   {
-   "titulo": "Nível de ocupação de idosos cresce e é o mais alto da série histórica",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nivel-de-ocupacao-de-idosos-cresce-e-o-mais-alto-da-serie-historica",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-04T10:05-03:00"
-  },
-  {
    "titulo": "Banco Central decreta liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
    "link": "https://www.bcb.gov.br//detalhenoticia/21343/nota",
    "fonte": "Banco Central",
@@ -66,12 +72,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21344/nota",
    "fonte": "Banco Central",
    "data": "2026-12-04T08:17-03:00"
-  },
-  {
-   "titulo": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-04T08:02-03:00"
   },
   {
    "titulo": "BC aprova aperfeiçoamentos nas regras do Sistema de Pagamentos Brasileiro",
