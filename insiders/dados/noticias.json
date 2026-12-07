@@ -1,6 +1,18 @@
 {
- "gerado": "2026-12-07T07:29-03:00",
+ "gerado": "2026-12-07T10:33-03:00",
  "noticias": [
+  {
+   "titulo": "Mercado eleva previsão da inflação para 5,18% em 2026",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-07T10:08-03:00"
+  },
+  {
+   "titulo": "Indústria precisará qualificar 20,3 milhões de trabalhadores até 2030",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/industria-precisara-qualificar-203-milhoes-de-trabalhadores-ate-2030",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-07T08:09-03:00"
+  },
   {
    "titulo": "No Peru, Porto de Chancay conecta a região com mercado asiático",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/no-peru-porto-de-chancay-conecta-regiao-com-mercado-asiatico",
@@ -48,18 +60,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/balanca-comercial-tem-segundo-maior-superavit-para-meses-de-novembro",
    "fonte": "Agência Brasil",
    "data": "2026-12-04T17:20-03:00"
-  },
-  {
-   "titulo": "Fim da escala 6x1: governo publica regras para jornadas especiais",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-04T15:50-03:00"
-  },
-  {
-   "titulo": "IBGE: pobreza atinge menor valor da série histórica",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-04T10:47-03:00"
   },
   {
    "titulo": "Banco Central decreta liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
@@ -164,22 +164,22 @@
    "data": "2026-11-26T09:00-03:00"
   },
   {
-   "titulo": "Em novembro IPCA-15 é de 0,22%",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48751-noticiaipca15novembro.html",
-   "fonte": "IBGE",
-   "data": "2026-11-26T09:00-03:00"
-  },
-  {
-   "titulo": "O IPCA-15 é de 0,22% em novembro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48750-ipca15novrelease.html",
-   "fonte": "IBGE",
-   "data": "2026-11-26T09:00-03:00"
-  },
-  {
    "titulo": "BC divulga Estatísticas do Setor Externo à imprensa",
    "link": "https://www.bcb.gov.br//detalhenoticia/21331/nota",
    "fonte": "Banco Central",
    "data": "2026-11-26T08:34-03:00"
+  },
+  {
+   "titulo": "Diretor de Regulação do BC dará entrevista coletiva às 11 horas de quinta-feira (26/11) sobre as medidas que tratam dos riscos associados ao endividamento de famílias e empresas",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21332/nota",
+   "fonte": "Banco Central",
+   "data": "2026-11-25T18:55-03:00"
+  },
+  {
+   "titulo": "CMN e BC aprimoram medidas para prevenir riscos associados ao endividamento",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21335/nota",
+   "fonte": "Banco Central",
+   "data": "2026-11-25T18:52-03:00"
   }
  ],
  "agenda": [
