@@ -1,6 +1,36 @@
 {
- "gerado": "2026-12-07T16:34-03:00",
+ "gerado": "2026-12-07T19:13-03:00",
  "noticias": [
+  {
+   "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-07T18:33-03:00"
+  },
+  {
+   "titulo": "BC anuncia leilões de swap cambial tradicional para fins de rolagem dos contratos vincendos em 1º de fevereiro de 2027",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21345/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-07T18:30-03:00"
+  },
+  {
+   "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-07T17:49-03:00"
+  },
+  {
+   "titulo": "Trabuco defende ajustes contínuos e prevê dívida mais barata",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-07T17:37-03:00"
+  },
+  {
+   "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-07T16:40-03:00"
+  },
   {
    "titulo": "Nova Indústria Brasil será política de Estado, diz ministro",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-industria-brasil-sera-politica-de-estado-diz-ministro",
@@ -36,30 +66,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes",
    "fonte": "Agência Brasil",
    "data": "2026-12-06T09:26-03:00"
-  },
-  {
-   "titulo": "Berço da futura Transoceânica, Ilhéus já sente impactos do projeto",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-05T09:57-03:00"
-  },
-  {
-   "titulo": "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-05T09:32-03:00"
-  },
-  {
-   "titulo": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-04T19:56-03:00"
-  },
-  {
-   "titulo": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-04T19:43-03:00"
   },
   {
    "titulo": "Banco Central decreta liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
@@ -168,12 +174,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21332/nota",
    "fonte": "Banco Central",
    "data": "2026-11-25T18:55-03:00"
-  },
-  {
-   "titulo": "CMN e BC aprimoram medidas para prevenir riscos associados ao endividamento",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21335/nota",
-   "fonte": "Banco Central",
-   "data": "2026-11-25T18:52-03:00"
   }
  ],
  "agenda": [
