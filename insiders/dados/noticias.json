@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-08T07:19-03:00",
+ "gerado": "2026-12-08T10:29-03:00",
  "noticias": [
+  {
+   "titulo": "Brasil emprega mais jovens inexperientes que países da América Latina",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-08T09:36-03:00"
+  },
+  {
+   "titulo": "Governo amplia renegociação de dívida rural; entenda",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-08T09:11-03:00"
+  },
+  {
+   "titulo": "Em outubro, comércio varejista registra variação de 0,1%",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1.html",
+   "fonte": "IBGE",
+   "data": "2026-12-08T09:00-03:00"
+  },
+  {
+   "titulo": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html",
+   "fonte": "IBGE",
+   "data": "2026-12-08T09:00-03:00"
+  },
   {
    "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
@@ -54,18 +78,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
    "fonte": "Agência Brasil",
    "data": "2026-12-07T16:40-03:00"
-  },
-  {
-   "titulo": "Nova Indústria Brasil será política de Estado, diz ministro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-industria-brasil-sera-politica-de-estado-diz-ministro",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-07T15:31-03:00"
-  },
-  {
-   "titulo": "Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-07T14:18-03:00"
   },
   {
    "titulo": "Banco Central decreta liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
@@ -142,12 +154,6 @@
   {
    "titulo": "Desocupação fica em 5,1% e iguala menor valor da série",
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48783-desocupacao-fica-em-5-1-e-iguala-menor-valor-da-serie.html",
-   "fonte": "IBGE",
-   "data": "2026-11-27T09:00-03:00"
-  },
-  {
-   "titulo": "Taxa de desocupação é de 5,1% e taxa de subutilização é de 12,7% no trimestre encerrado em outubro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48778-pnad-continua-taxa-de-desocupacao-e-de-5-1-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-outubro.html",
    "fonte": "IBGE",
    "data": "2026-11-27T09:00-03:00"
   },
