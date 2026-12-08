@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-07T19:13-03:00",
+ "gerado": "2026-12-07T22:27-03:00",
  "noticias": [
+  {
+   "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-07T20:52-03:00"
+  },
+  {
+   "titulo": "Big techs concentram poder e ameaçam democracia, diz relatório",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-07T19:49-03:00"
+  },
+  {
+   "titulo": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-07T19:34-03:00"
+  },
+  {
+   "titulo": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-07T19:30-03:00"
+  },
   {
    "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa",
@@ -42,30 +66,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao",
    "fonte": "Agência Brasil",
    "data": "2026-12-07T14:18-03:00"
-  },
-  {
-   "titulo": "Mercado eleva previsão da inflação para 5,18% em 2026",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-07T10:08-03:00"
-  },
-  {
-   "titulo": "Indústria precisará qualificar 20,3 milhões de trabalhadores até 2030",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/industria-precisara-qualificar-203-milhoes-de-trabalhadores-ate-2030",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-07T08:09-03:00"
-  },
-  {
-   "titulo": "No Peru, Porto de Chancay conecta a região com mercado asiático",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/no-peru-porto-de-chancay-conecta-regiao-com-mercado-asiatico",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-06T09:41-03:00"
-  },
-  {
-   "titulo": "Produtores de Rondônia defendem ferrovia para aumentar exportações",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-06T09:26-03:00"
   },
   {
    "titulo": "Banco Central decreta liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
@@ -156,12 +156,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21338/nota",
    "fonte": "Banco Central",
    "data": "2026-11-27T08:32-03:00"
-  },
-  {
-   "titulo": "Preços da indústria sobem 0,98% em outubro, puxados por alimentos e combustíveis",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48755-precos-da-industria-sobem-0-98-em-outubro-puxados-por-alimentos-e-combustiveis.html",
-   "fonte": "IBGE",
-   "data": "2026-11-26T09:00-03:00"
   },
   {
    "titulo": "BC divulga Estatísticas do Setor Externo à imprensa",
