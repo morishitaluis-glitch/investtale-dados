@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T22:27-03:00",
+ "gerado": "2026-12-08T01:17-03:00",
  "noticias": [
   {
    "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
@@ -258,6 +258,14 @@
    "titulo": "B3 fechada (Confraternização Universal)",
    "titulo_en": "B3 closed (New Year's Day)",
    "fonte": "B3"
+  },
+  {
+   "data": "2027-01-07",
+   "hora": "12:00",
+   "tipo": "ibge",
+   "titulo": "Produção industrial",
+   "titulo_en": "Industrial production",
+   "fonte": "IBGE"
   }
  ],
  "erros": []
