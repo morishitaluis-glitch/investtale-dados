@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-07T08:08-03:00",
- "desde": "2026-12-02",
- "ate": "2026-12-07",
+ "gerado": "2026-12-08T07:55-03:00",
+ "desde": "2026-12-03",
+ "ate": "2026-12-08",
  "dias": 5,
  "fonte": "CVM - Dados Abertos (Valores Mobiliários Negociados e Detidos, art. 11 da Resolução CVM 44)",
  "empresas": [
@@ -126,38 +126,6 @@
    "total_qtd": 272000
   },
   {
-   "cnpj": "82.643.537/0001-34",
-   "empresa": "ELECTRO AÇO ALTONA S/A",
-   "mes_referencia": "2026-08",
-   "entrega": "2026-12-04",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596927&numSequencia=1121633&numVersao=1",
-   "compra_valor": 3330.0,
-   "compra_qtd": 300,
-   "venda_valor": 762135.5,
-   "venda_qtd": 76285,
-   "ticker": "EALT4",
-   "cargos": [
-    {
-     "cargo": "Conselho de Administração",
-     "cargo_en": "Board of directors",
-     "compra_valor": 0.0,
-     "compra_qtd": 0,
-     "venda_valor": 761192.0,
-     "venda_qtd": 76200
-    },
-    {
-     "cargo": "Diretoria",
-     "cargo_en": "Executive officers",
-     "compra_valor": 3330.0,
-     "compra_qtd": 300,
-     "venda_valor": 943.5,
-     "venda_qtd": 85
-    }
-   ],
-   "total_valor": 765465.5,
-   "total_qtd": 76585
-  },
-  {
    "cnpj": "18.593.815/0001-97",
    "empresa": "PRINER SERVIÇOS INDUSTRIAIS S.A.",
    "mes_referencia": "2026-11",
@@ -236,6 +204,30 @@
    ],
    "total_valor": 149179.69,
    "total_qtd": 30900
+  },
+  {
+   "cnpj": "82.643.537/0001-34",
+   "empresa": "ELECTRO AÇO ALTONA S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-04",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596927&numSequencia=1121633&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 100750.0,
+   "venda_qtd": 10000,
+   "ticker": "EALT4",
+   "cargos": [
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 100750.0,
+     "venda_qtd": 10000
+    }
+   ],
+   "total_valor": 100750.0,
+   "total_qtd": 10000
   },
   {
    "cnpj": "61.585.865/0001-51",
