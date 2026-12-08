@@ -1,6 +1,24 @@
 {
- "gerado": "2026-12-08T16:12-03:00",
+ "gerado": "2026-12-08T19:05-03:00",
  "noticias": [
+  {
+   "titulo": "Governo do DF propõe federalização ou privatização do BRB",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-08T18:15-03:00"
+  },
+  {
+   "titulo": "Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-08T17:59-03:00"
+  },
+  {
+   "titulo": "BNDES e Ipea firmam convênio para monitorar ações do Fundo Rio Doce",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bndes-e-ipea-firmam-convenio-para-monitorar-acoes-do-fundo-rio-doce",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-08T17:31-03:00"
+  },
   {
    "titulo": "Comércio varia 0,1% em outubro e soma três meses de estabilidade",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/comercio-varia-01-em-outubro-e-soma-tres-meses-de-estabilidade",
@@ -56,28 +74,10 @@
    "data": "2026-12-07T19:34-03:00"
   },
   {
-   "titulo": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-07T19:30-03:00"
-  },
-  {
-   "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-07T18:33-03:00"
-  },
-  {
    "titulo": "BC anuncia leilões de swap cambial tradicional para fins de rolagem dos contratos vincendos em 1º de fevereiro de 2027",
    "link": "https://www.bcb.gov.br//detalhenoticia/21345/nota",
    "fonte": "Banco Central",
    "data": "2026-12-07T18:30-03:00"
-  },
-  {
-   "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-07T17:49-03:00"
   },
   {
    "titulo": "Banco Central decreta liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
