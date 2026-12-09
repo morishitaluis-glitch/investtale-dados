@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T22:30-03:00",
+ "gerado": "2026-12-09T01:41-03:00",
  "noticias": [
   {
    "titulo": "Governo conclui Portal Único para simplificar comércio exterior",
@@ -171,14 +171,6 @@
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-08",
-   "hora": "12:00",
-   "tipo": "ibge",
-   "titulo": "Vendas no varejo",
-   "titulo_en": "Retail sales",
-   "fonte": "IBGE"
-  },
   {
    "data": "2026-12-09",
    "hora": "18:30",
