@@ -1,6 +1,42 @@
 {
- "gerado": "2026-12-08T19:05-03:00",
+ "gerado": "2026-12-08T22:30-03:00",
  "noticias": [
+  {
+   "titulo": "Governo conclui Portal Único para simplificar comércio exterior",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-08T20:56-03:00"
+  },
+  {
+   "titulo": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-08T20:43-03:00"
+  },
+  {
+   "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-08T20:29-03:00"
+  },
+  {
+   "titulo": "INSS divulga calendário de pagamentos para 2027",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-08T19:30-03:00"
+  },
+  {
+   "titulo": "Ministério da Defesa aumenta efetivo de combate a incêndios no Pará",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-08T19:22-03:00"
+  },
+  {
+   "titulo": "Editora Globo faz demissões e anuncia encerramento do jornal Extra",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-08T19:07-03:00"
+  },
   {
    "titulo": "Governo do DF propõe federalização ou privatização do BRB",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb",
@@ -26,24 +62,6 @@
    "data": "2026-12-08T10:41-03:00"
   },
   {
-   "titulo": "Tesouro anuncia primeira oferta de títulos da dívida no mercado chinês",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-08T10:30-03:00"
-  },
-  {
-   "titulo": "Brasil emprega mais jovens inexperientes que países da América Latina",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-08T09:36-03:00"
-  },
-  {
-   "titulo": "Governo amplia renegociação de dívida rural; entenda",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-08T09:11-03:00"
-  },
-  {
    "titulo": "Em outubro, comércio varejista registra variação de 0,1%",
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1.html",
    "fonte": "IBGE",
@@ -54,24 +72,6 @@
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html",
    "fonte": "IBGE",
    "data": "2026-12-08T09:00-03:00"
-  },
-  {
-   "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-07T20:52-03:00"
-  },
-  {
-   "titulo": "Big techs concentram poder e ameaçam democracia, diz relatório",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-07T19:49-03:00"
-  },
-  {
-   "titulo": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-07T19:34-03:00"
   },
   {
    "titulo": "BC anuncia leilões de swap cambial tradicional para fins de rolagem dos contratos vincendos em 1º de fevereiro de 2027",
