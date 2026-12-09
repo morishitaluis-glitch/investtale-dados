@@ -1,6 +1,36 @@
 {
- "gerado": "2026-12-09T07:56-03:00",
+ "gerado": "2026-12-09T10:50-03:00",
  "noticias": [
+  {
+   "titulo": "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/medidas-atingem-andar-de-cima-diz-boulos-sobre-ajuste-fiscal",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-09T10:45-03:00"
+  },
+  {
+   "titulo": "Poupança tem maior retirada em novembro desde 1995",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/poupanca-tem-maior-retirada-em-novembro-desde-1995",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-09T10:41-03:00"
+  },
+  {
+   "titulo": "Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48969-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-09T09:00-03:00"
+  },
+  {
+   "titulo": "Em outubro, indústria recua em 9 dos 15 locais pesquisados",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48968-em-outubro-industria-recua-em-9-dos-15-locais-pesquisados.html",
+   "fonte": "IBGE",
+   "data": "2026-12-09T09:00-03:00"
+  },
+  {
+   "titulo": "BC divulga Relatório de Poupança de novembro",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21349/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-09T08:25-03:00"
+  },
   {
    "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
@@ -48,18 +78,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb",
    "fonte": "Agência Brasil",
    "data": "2026-12-08T18:15-03:00"
-  },
-  {
-   "titulo": "Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-08T17:59-03:00"
-  },
-  {
-   "titulo": "BNDES e Ipea firmam convênio para monitorar ações do Fundo Rio Doce",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bndes-e-ipea-firmam-convenio-para-monitorar-acoes-do-fundo-rio-doce",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-08T17:31-03:00"
   },
   {
    "titulo": "Em outubro, comércio varejista registra variação de 0,1%",
@@ -146,12 +164,6 @@
    "data": "2026-11-30T08:33-03:00"
   },
   {
-   "titulo": "Famílias de maior renda recebem, em média, 34 vezes mais que as de menor renda",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48780-familias-de-maior-renda-recebem-em-media-34-vezes-mais-que-as-de-menor-renda.html",
-   "fonte": "IBGE",
-   "data": "2026-11-27T10:00-03:00"
-  },
-  {
    "titulo": "BC divulga Estatísticas Monetárias e de Crédito à imprensa",
    "link": "https://www.bcb.gov.br//detalhenoticia/21338/nota",
    "fonte": "Banco Central",
@@ -162,12 +174,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21331/nota",
    "fonte": "Banco Central",
    "data": "2026-11-26T08:34-03:00"
-  },
-  {
-   "titulo": "Diretor de Regulação do BC dará entrevista coletiva às 11 horas de quinta-feira (26/11) sobre as medidas que tratam dos riscos associados ao endividamento de famílias e empresas",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21332/nota",
-   "fonte": "Banco Central",
-   "data": "2026-11-25T18:55-03:00"
   }
  ],
  "agenda": [
