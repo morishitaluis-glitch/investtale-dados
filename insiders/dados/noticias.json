@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-09T10:50-03:00",
+ "gerado": "2026-12-09T13:54-03:00",
  "noticias": [
+  {
+   "titulo": "Sul e Sudeste concentram data centers no país, mostra pesquisa",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-09T12:31-03:00"
+  },
   {
    "titulo": "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/medidas-atingem-andar-de-cima-diz-boulos-sobre-ajuste-fiscal",
@@ -72,12 +78,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra",
    "fonte": "Agência Brasil",
    "data": "2026-12-08T19:07-03:00"
-  },
-  {
-   "titulo": "Governo do DF propõe federalização ou privatização do BRB",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-08T18:15-03:00"
   },
   {
    "titulo": "Em outubro, comércio varejista registra variação de 0,1%",
