@@ -1,6 +1,24 @@
 {
- "gerado": "2026-12-10T16:38-03:00",
+ "gerado": "2026-12-10T19:25-03:00",
  "noticias": [
+  {
+   "titulo": "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-10T18:53-03:00"
+  },
+  {
+   "titulo": "BC publica metodologia do indicador de Liquidez de Curto Prazo Simplificado (LCRS) para instituições dos segmentos S3 e S4",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21355/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-10T18:01-03:00"
+  },
+  {
+   "titulo": "INSS alerta para golpes relacionados à prova de vida",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-10T17:54-03:00"
+  },
   {
    "titulo": "Câmara do DF aprova projetos que autorizam vender ou federalizar BRB",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb",
@@ -66,18 +84,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
    "fonte": "Agência Brasil",
    "data": "2026-12-09T21:28-03:00"
-  },
-  {
-   "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-09T20:48-03:00"
-  },
-  {
-   "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-09T19:58-03:00"
   },
   {
    "titulo": "Copom mantém a taxa Selic em 13,75% a.a.",
@@ -150,12 +156,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21342/nota",
    "fonte": "Banco Central",
    "data": "2026-12-03T18:04-03:00"
-  },
-  {
-   "titulo": "BC publica Pesquisa de Estabilidade Financeira (PEF)",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21341/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-03T15:56-03:00"
   },
   {
    "titulo": "Produção industrial varia -0,2% em outubro",
