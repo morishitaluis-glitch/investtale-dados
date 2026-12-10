@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-10T10:58-03:00",
+ "gerado": "2026-12-10T13:46-03:00",
  "noticias": [
+  {
+   "titulo": "Câmara do DF aprova projetos que autorizam vender ou federalizar BRB",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-10T11:55-03:00"
+  },
+  {
+   "titulo": "Trabalho temporário não implica perda do Bolsa Família, diz ministro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalho-temporario-nao-implica-perda-do-bolsa-familia-diz-ministro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-10T11:28-03:00"
+  },
+  {
+   "titulo": "Serviços caem 0,3% em outubro, afetados pelo fim de propaganda de bets",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-10T11:21-03:00"
+  },
+  {
+   "titulo": "Gabriel Galípolo e Paulo Picchetti participam da coletiva de imprensa do Relatório de Política Monetária no dia 17/12",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21353/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-10T11:00-03:00"
+  },
   {
    "titulo": "Abono salarial 2027 começa a ser pago dia 15 de fevereiro",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-2027-comeca-ser-pago-dia-15-de-fevereiro",
@@ -56,22 +80,10 @@
    "data": "2026-12-09T19:58-03:00"
   },
   {
-   "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-09T18:57-03:00"
-  },
-  {
    "titulo": "Copom mantém a taxa Selic em 13,75% a.a.",
    "link": "https://www.bcb.gov.br//detalhenoticia/21352/nota",
    "fonte": "Banco Central",
    "data": "2026-12-09T18:44-03:00"
-  },
-  {
-   "titulo": "Emprego na indústria cai 0,5% e atinge menor nível em dois anos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-09T17:58-03:00"
   },
   {
    "titulo": "BC moderniza Sistema de Séries Temporais e disponibiliza nova plataforma a partir de 15 de dezembro",
@@ -84,12 +96,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21350/nota",
    "fonte": "Banco Central",
    "data": "2026-12-09T14:31-03:00"
-  },
-  {
-   "titulo": "Sul e Sudeste concentram data centers no país, mostra pesquisa",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-09T12:31-03:00"
   },
   {
    "titulo": "Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
@@ -174,12 +180,6 @@
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026.html",
    "fonte": "IBGE",
    "data": "2026-12-02T09:00-03:00"
-  },
-  {
-   "titulo": "BC divulga Ata da 67ª reunião do Comef",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21340/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-02T08:02-03:00"
   }
  ],
  "agenda": [
