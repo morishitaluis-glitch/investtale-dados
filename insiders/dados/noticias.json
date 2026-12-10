@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T22:51-03:00",
+ "gerado": "2026-12-10T01:58-03:00",
  "noticias": [
   {
    "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
@@ -171,14 +171,6 @@
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-09",
-   "hora": "18:30",
-   "tipo": "copom",
-   "titulo": "Copom: decisão da taxa Selic",
-   "titulo_en": "Copom: Selic rate decision",
-   "fonte": "Banco Central"
-  },
   {
    "data": "2026-12-10",
    "hora": "12:00",
