@@ -1,10 +1,42 @@
 {
- "gerado": "2026-12-09T08:38-03:00",
- "desde": "2026-12-04",
- "ate": "2026-12-09",
- "dias": 5,
+ "gerado": "2026-12-10T08:38-03:00",
+ "desde": "2026-11-30",
+ "ate": "2026-12-10",
+ "dias": 10,
  "fonte": "CVM - Dados Abertos (Valores Mobiliários Negociados e Detidos, art. 11 da Resolução CVM 44)",
  "empresas": [
+  {
+   "cnpj": "08.170.849/0001-15",
+   "empresa": "DESKTOP S.A",
+   "mes_referencia": "2026-10",
+   "entrega": "2026-12-03",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596679&numSequencia=1121385&numVersao=2",
+   "compra_valor": 1747135751.94,
+   "compra_qtd": 84684273,
+   "venda_valor": 1670205480.5,
+   "venda_qtd": 80955324,
+   "ticker": "DESK3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 1747135751.94,
+     "compra_qtd": 84684273,
+     "venda_valor": 1268667201.94,
+     "venda_qtd": 61492652
+    },
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 401538278.56,
+     "venda_qtd": 19462672
+    }
+   ],
+   "total_valor": 3417341232.44,
+   "total_qtd": 165639597
+  },
   {
    "cnpj": "08.797.760/0001-83",
    "empresa": "CURY CONSTRUTORA E INCORPORADORA S.A.",
@@ -28,6 +60,102 @@
    ],
    "total_valor": 98154164.33,
    "total_qtd": 3445300
+  },
+  {
+   "cnpj": "12.049.631/0001-84",
+   "empresa": "MOURA DUBEUX ENGENHARIA S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-03",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596691&numSequencia=1121397&numVersao=1",
+   "compra_valor": 47540412.43,
+   "compra_qtd": 2635326,
+   "venda_valor": 897550.66,
+   "venda_qtd": 49325,
+   "ticker": "MDNE3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 47502345.06,
+     "compra_qtd": 2633326,
+     "venda_valor": 868725.66,
+     "venda_qtd": 46875
+    },
+    {
+     "cargo": "Conselho Fiscal",
+     "cargo_en": "Fiscal council",
+     "compra_valor": 38067.37,
+     "compra_qtd": 2000,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 28825.0,
+     "venda_qtd": 2450
+    }
+   ],
+   "total_valor": 48437963.09,
+   "total_qtd": 2684651
+  },
+  {
+   "cnpj": "09.041.168/0001-10",
+   "empresa": "LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-03",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596441&numSequencia=1121147&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 5997854.0,
+   "venda_qtd": 272000,
+   "ticker": "LOGG3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 5997854.0,
+     "venda_qtd": 272000
+    }
+   ],
+   "total_valor": 5997854.0,
+   "total_qtd": 272000
+  },
+  {
+   "cnpj": "82.643.537/0001-34",
+   "empresa": "ELECTRO AÇO ALTONA S/A",
+   "mes_referencia": "2026-08",
+   "entrega": "2026-12-04",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596927&numSequencia=1121633&numVersao=1",
+   "compra_valor": 3330.0,
+   "compra_qtd": 300,
+   "venda_valor": 762135.5,
+   "venda_qtd": 76285,
+   "ticker": "EALT4",
+   "cargos": [
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 761192.0,
+     "venda_qtd": 76200
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 3330.0,
+     "compra_qtd": 300,
+     "venda_valor": 943.5,
+     "venda_qtd": 85
+    }
+   ],
+   "total_valor": 765465.5,
+   "total_qtd": 76585
   },
   {
    "cnpj": "18.593.815/0001-97",
@@ -62,6 +190,30 @@
    "total_qtd": 37100
   },
   {
+   "cnpj": "02.800.026/0001-40",
+   "empresa": "COGNA EDUCAÇÃO S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-03",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596677&numSequencia=1121383&numVersao=1",
+   "compra_valor": 435000.0,
+   "compra_qtd": 300000,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "COGN3",
+   "cargos": [
+    {
+     "cargo": "Outros órgãos",
+     "cargo_en": "Other bodies",
+     "compra_valor": 435000.0,
+     "compra_qtd": 300000,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 435000.0,
+   "total_qtd": 300000
+  },
+  {
    "cnpj": "60.894.730/0001-05",
    "empresa": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
    "mes_referencia": "2026-11",
@@ -84,30 +236,6 @@
    ],
    "total_valor": 149179.69,
    "total_qtd": 30900
-  },
-  {
-   "cnpj": "82.643.537/0001-34",
-   "empresa": "ELECTRO AÇO ALTONA S/A",
-   "mes_referencia": "2026-11",
-   "entrega": "2026-12-04",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596927&numSequencia=1121633&numVersao=1",
-   "compra_valor": 0.0,
-   "compra_qtd": 0,
-   "venda_valor": 100750.0,
-   "venda_qtd": 10000,
-   "ticker": "EALT4",
-   "cargos": [
-    {
-     "cargo": "Conselho de Administração",
-     "cargo_en": "Board of directors",
-     "compra_valor": 0.0,
-     "compra_qtd": 0,
-     "venda_valor": 100750.0,
-     "venda_qtd": 10000
-    }
-   ],
-   "total_valor": 100750.0,
-   "total_qtd": 10000
   },
   {
    "cnpj": "61.585.865/0001-51",
@@ -156,78 +284,6 @@
    ],
    "total_valor": 34490.0,
    "total_qtd": 4200
-  },
-  {
-   "cnpj": "07.206.816/0001-15",
-   "empresa": "M. DIAS BRANCO SA IND E COM DE ALIMENTOS",
-   "mes_referencia": "2026-11",
-   "entrega": "2026-12-04",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597160&numSequencia=1121866&numVersao=1",
-   "compra_valor": 24582.0,
-   "compra_qtd": 1500,
-   "venda_valor": 0.0,
-   "venda_qtd": 0,
-   "ticker": "MDIA3",
-   "cargos": [
-    {
-     "cargo": "Conselho de Administração",
-     "cargo_en": "Board of directors",
-     "compra_valor": 24582.0,
-     "compra_qtd": 1500,
-     "venda_valor": 0.0,
-     "venda_qtd": 0
-    }
-   ],
-   "total_valor": 24582.0,
-   "total_qtd": 1500
-  },
-  {
-   "cnpj": "59.717.553/0001-02",
-   "empresa": "GRUPO MULTILASER S.A.",
-   "mes_referencia": "2026-11",
-   "entrega": "2026-12-04",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597186&numSequencia=1121892&numVersao=1",
-   "compra_valor": 10700.0,
-   "compra_qtd": 5000,
-   "venda_valor": 0.0,
-   "venda_qtd": 0,
-   "ticker": "MLAS3",
-   "cargos": [
-    {
-     "cargo": "Diretoria",
-     "cargo_en": "Executive officers",
-     "compra_valor": 10700.0,
-     "compra_qtd": 5000,
-     "venda_valor": 0.0,
-     "venda_qtd": 0
-    }
-   ],
-   "total_valor": 10700.0,
-   "total_qtd": 5000
-  },
-  {
-   "cnpj": "28.127.603/0001-78",
-   "empresa": "BANESTES SA BANCO DO ESTADO DO ESPIRITO SANTO",
-   "mes_referencia": "2026-11",
-   "entrega": "2026-12-04",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597041&numSequencia=1121747&numVersao=1",
-   "compra_valor": 1780.0,
-   "compra_qtd": 200,
-   "venda_valor": 0.0,
-   "venda_qtd": 0,
-   "ticker": "BEES3",
-   "cargos": [
-    {
-     "cargo": "Conselho Fiscal",
-     "cargo_en": "Fiscal council",
-     "compra_valor": 1780.0,
-     "compra_qtd": 200,
-     "venda_valor": 0.0,
-     "venda_qtd": 0
-    }
-   ],
-   "total_valor": 1780.0,
-   "total_qtd": 200
   }
  ]
 }
