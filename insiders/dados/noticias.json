@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T01:48-03:00",
+ "gerado": "2026-12-11T04:58-03:00",
  "noticias": [
   {
    "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
@@ -124,12 +124,28 @@
  ],
  "agenda": [
   {
+   "data": "2026-12-11",
+   "hora": "12:00",
+   "tipo": "ibge",
+   "titulo": "IPCA (inflação oficial)",
+   "titulo_en": "IPCA (official inflation)",
+   "fonte": "IBGE"
+  },
+  {
    "data": "2026-12-18",
    "hora": "",
    "tipo": "opcoes",
    "titulo": "Vencimento de opções sobre ações",
    "titulo_en": "Stock options expiration",
    "fonte": "B3"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "12:00",
+   "tipo": "ibge",
+   "titulo": "IPCA-15 (prévia da inflação)",
+   "titulo_en": "IPCA-15 (inflation preview)",
+   "fonte": "IBGE"
   },
   {
    "data": "2026-12-24",
@@ -148,6 +164,14 @@
    "fonte": "B3"
   },
   {
+   "data": "2026-12-29",
+   "hora": "12:00",
+   "tipo": "ibge",
+   "titulo": "Desemprego (PNAD Contínua)",
+   "titulo_en": "Unemployment (PNAD)",
+   "fonte": "IBGE"
+  },
+  {
    "data": "2026-12-31",
    "hora": "",
    "tipo": "feriado",
@@ -162,10 +186,17 @@
    "titulo": "B3 fechada (Confraternização Universal)",
    "titulo_en": "B3 closed (New Year's Day)",
    "fonte": "B3"
+  },
+  {
+   "data": "2027-01-07",
+   "hora": "12:00",
+   "tipo": "ibge",
+   "titulo": "Produção industrial",
+   "titulo_en": "Industrial production",
+   "fonte": "IBGE"
   }
  ],
  "erros": [
-  "IBGE: HTTP Error 520: <none>",
-  "IBGE calendário: HTTP Error 520: <none>"
+  "IBGE: HTTP Error 520: <none>"
  ]
 }
