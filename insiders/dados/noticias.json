@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-11T07:50-03:00",
+ "gerado": "2026-12-11T10:50-03:00",
  "noticias": [
+  {
+   "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-11T10:09-03:00"
+  },
+  {
+   "titulo": "BC divulga o IBC-Br de outubro de 2026",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21354/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-11T09:00-03:00"
+  },
+  {
+   "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-11T09:00-03:00"
+  },
+  {
+   "titulo": "IPCA fica em 0,36% em novembro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-11T09:00-03:00"
+  },
   {
    "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
@@ -80,12 +104,6 @@
    "data": "2026-12-10T09:00-03:00"
   },
   {
-   "titulo": "Gás do Povo libera vale-recarga para 4,6 milhões de famílias",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-10T07:00-03:00"
-  },
-  {
    "titulo": "Copom mantém a taxa Selic em 13,75% a.a.",
    "link": "https://www.bcb.gov.br//detalhenoticia/21352/nota",
    "fonte": "Banco Central",
@@ -152,12 +170,6 @@
    "data": "2026-12-04T08:17-03:00"
   },
   {
-   "titulo": "BC aprova aperfeiçoamentos nas regras do Sistema de Pagamentos Brasileiro",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21342/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-03T18:04-03:00"
-  },
-  {
    "titulo": "Produção industrial varia -0,2% em outubro",
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html",
    "fonte": "IBGE",
@@ -168,28 +180,24 @@
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026.html",
    "fonte": "IBGE",
    "data": "2026-12-03T09:00-03:00"
-  },
-  {
-   "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos.html",
-   "fonte": "IBGE",
-   "data": "2026-12-02T09:00-03:00"
-  },
-  {
-   "titulo": "PIB varia -0,4% no terceiro trimestre de 2026",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026.html",
-   "fonte": "IBGE",
-   "data": "2026-12-02T09:00-03:00"
   }
  ],
  "agenda": [
   {
    "data": "2026-12-11",
-   "hora": "12:00",
+   "hora": "09:00",
    "tipo": "ibge",
    "titulo": "IPCA (inflação oficial)",
    "titulo_en": "IPCA (official inflation)",
    "fonte": "IBGE"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "08:00",
+   "tipo": "copom",
+   "titulo": "Ata do Copom",
+   "titulo_en": "Copom minutes",
+   "fonte": "Banco Central"
   },
   {
    "data": "2026-12-18",
@@ -201,7 +209,7 @@
   },
   {
    "data": "2026-12-23",
-   "hora": "12:00",
+   "hora": "09:00",
    "tipo": "ibge",
    "titulo": "IPCA-15 (prévia da inflação)",
    "titulo_en": "IPCA-15 (inflation preview)",
@@ -225,7 +233,7 @@
   },
   {
    "data": "2026-12-29",
-   "hora": "12:00",
+   "hora": "09:00",
    "tipo": "ibge",
    "titulo": "Desemprego (PNAD Contínua)",
    "titulo_en": "Unemployment (PNAD)",
@@ -249,7 +257,7 @@
   },
   {
    "data": "2027-01-07",
-   "hora": "12:00",
+   "hora": "09:00",
    "tipo": "ibge",
    "titulo": "Produção industrial",
    "titulo_en": "Industrial production",
