@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T04:58-03:00",
+ "gerado": "2026-12-11T07:50-03:00",
  "noticias": [
   {
    "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
@@ -68,6 +68,18 @@
    "data": "2026-12-10T10:01-03:00"
   },
   {
+   "titulo": "Volume dos Serviços varia -0,3% em outubro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-10T09:00-03:00"
+  },
+  {
+   "titulo": "Serviços recuam 0,3% em outubro, puxados pelo setor de Informação e Comunicação",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48995-servicos-recuam-0-3-em-outubro-puxados-pelo-setor-de-informacao-e-comunicacao.html",
+   "fonte": "IBGE",
+   "data": "2026-12-10T09:00-03:00"
+  },
+  {
    "titulo": "Gás do Povo libera vale-recarga para 4,6 milhões de famílias",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias",
    "fonte": "Agência Brasil",
@@ -92,10 +104,34 @@
    "data": "2026-12-09T14:31-03:00"
   },
   {
+   "titulo": "Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48969-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-09T09:00-03:00"
+  },
+  {
+   "titulo": "Em outubro, indústria recua em 9 dos 15 locais pesquisados",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48968-em-outubro-industria-recua-em-9-dos-15-locais-pesquisados.html",
+   "fonte": "IBGE",
+   "data": "2026-12-09T09:00-03:00"
+  },
+  {
    "titulo": "BC divulga Relatório de Poupança de novembro",
    "link": "https://www.bcb.gov.br//detalhenoticia/21349/nota",
    "fonte": "Banco Central",
    "data": "2026-12-09T08:25-03:00"
+  },
+  {
+   "titulo": "Em outubro, comércio varejista registra variação de 0,1%",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1.html",
+   "fonte": "IBGE",
+   "data": "2026-12-08T09:00-03:00"
+  },
+  {
+   "titulo": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html",
+   "fonte": "IBGE",
+   "data": "2026-12-08T09:00-03:00"
   },
   {
    "titulo": "BC anuncia leilões de swap cambial tradicional para fins de rolagem dos contratos vincendos em 1º de fevereiro de 2027",
@@ -120,6 +156,30 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21342/nota",
    "fonte": "Banco Central",
    "data": "2026-12-03T18:04-03:00"
+  },
+  {
+   "titulo": "Produção industrial varia -0,2% em outubro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html",
+   "fonte": "IBGE",
+   "data": "2026-12-03T09:00-03:00"
+  },
+  {
+   "titulo": "Indústria nacional tem variação negativa de -0,2% em outubro e acumula 0,1% em 2026",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026.html",
+   "fonte": "IBGE",
+   "data": "2026-12-03T09:00-03:00"
+  },
+  {
+   "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos.html",
+   "fonte": "IBGE",
+   "data": "2026-12-02T09:00-03:00"
+  },
+  {
+   "titulo": "PIB varia -0,4% no terceiro trimestre de 2026",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026.html",
+   "fonte": "IBGE",
+   "data": "2026-12-02T09:00-03:00"
   }
  ],
  "agenda": [
@@ -196,7 +256,5 @@
    "fonte": "IBGE"
   }
  ],
- "erros": [
-  "IBGE: HTTP Error 520: <none>"
- ]
+ "erros": []
 }
