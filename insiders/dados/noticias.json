@@ -1,6 +1,18 @@
 {
- "gerado": "2026-12-10T19:25-03:00",
+ "gerado": "2026-12-10T22:50-03:00",
  "noticias": [
+  {
+   "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-10T20:15-03:00"
+  },
+  {
+   "titulo": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-10T19:56-03:00"
+  },
   {
    "titulo": "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
@@ -72,18 +84,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias",
    "fonte": "Agência Brasil",
    "data": "2026-12-10T07:00-03:00"
-  },
-  {
-   "titulo": "Caixa paga parcela do Bolsa Família de dezembro nesta quinta",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/caixa-paga-parcela-do-bolsa-familia-de-dezembro-nesta-quinta",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-10T06:45-03:00"
-  },
-  {
-   "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-09T21:28-03:00"
   },
   {
    "titulo": "Copom mantém a taxa Selic em 13,75% a.a.",
