@@ -136,7 +136,9 @@ def agenda_ibge(hoje):
                 chave = (quando.date(), pt)
                 if chave not in vistos:
                     vistos.add(chave)
-                    yield {'data': quando.date().isoformat(), 'hora': quando.strftime('%H:%M'), 'tipo': 'ibge',
+                    # a API do calendário traz 12:00 como hora genérica; o IBGE divulga às 9h
+                    hora = '09:00' if quando.strftime('%H:%M') == '12:00' else quando.strftime('%H:%M')
+                    yield {'data': quando.date().isoformat(), 'hora': hora, 'tipo': 'ibge',
                            'titulo': pt, 'titulo_en': en, 'fonte': 'IBGE'}
                 break
 
@@ -155,6 +157,11 @@ def agenda_fixa(hoje):
         if hoje.isoformat() <= d <= fim.isoformat():
             yield {'data': d, 'hora': '18:30', 'tipo': 'copom', 'titulo': 'Copom: decisão da taxa Selic',
                    'titulo_en': 'Copom: Selic rate decision', 'fonte': 'Banco Central'}
+        # Ata: terça-feira seguinte à decisão (6 dias depois), às 8h
+        ata = (date.fromisoformat(d) + timedelta(days=6)).isoformat()
+        if hoje.isoformat() <= ata <= fim.isoformat():
+            yield {'data': ata, 'hora': '08:00', 'tipo': 'copom', 'titulo': 'Ata do Copom',
+                   'titulo_en': 'Copom minutes', 'fonte': 'Banco Central'}
     for d, nome in FERIADOS_B3.items():
         if hoje.isoformat() <= d <= fim.isoformat():
             yield {'data': d, 'hora': '', 'tipo': 'feriado', 'titulo': f'B3 fechada ({nome})',
