@@ -1,6 +1,18 @@
 {
- "gerado": "2026-12-11T19:16-03:00",
+ "gerado": "2026-12-11T22:47-03:00",
  "noticias": [
+  {
+   "titulo": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-11T19:49-03:00"
+  },
+  {
+   "titulo": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-11T19:30-03:00"
+  },
   {
    "titulo": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
@@ -78,18 +90,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
    "fonte": "Agência Brasil",
    "data": "2026-12-10T20:15-03:00"
-  },
-  {
-   "titulo": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-10T19:56-03:00"
-  },
-  {
-   "titulo": "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-10T18:53-03:00"
   },
   {
    "titulo": "BC publica metodologia do indicador de Liquidez de Curto Prazo Simplificado (LCRS) para instituições dos segmentos S3 e S4",
