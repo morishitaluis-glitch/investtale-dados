@@ -1,6 +1,18 @@
 {
- "gerado": "2026-12-12T07:29-03:00",
+ "gerado": "2026-12-12T10:28-03:00",
  "noticias": [
+  {
+   "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-12T10:00-03:00"
+  },
+  {
+   "titulo": "Primeira fábrica de tratores da agricultura familiar ficará em Maricá",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-12T09:15-03:00"
+  },
   {
    "titulo": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
@@ -62,12 +74,6 @@
    "data": "2026-12-11T11:00-03:00"
   },
   {
-   "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T10:09-03:00"
-  },
-  {
    "titulo": "BC divulga o IBC-Br de outubro de 2026",
    "link": "https://www.bcb.gov.br//detalhenoticia/21354/nota",
    "fonte": "Banco Central",
@@ -84,12 +90,6 @@
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
    "fonte": "IBGE",
    "data": "2026-12-11T09:00-03:00"
-  },
-  {
-   "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-10T20:15-03:00"
   },
   {
    "titulo": "BC publica metodologia do indicador de Liquidez de Curto Prazo Simplificado (LCRS) para instituições dos segmentos S3 e S4",
