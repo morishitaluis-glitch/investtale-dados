@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T22:47-03:00",
+ "gerado": "2026-12-12T01:41-03:00",
  "noticias": [
   {
    "titulo": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
@@ -183,14 +183,6 @@
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-11",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "IPCA (inflação oficial)",
-   "titulo_en": "IPCA (official inflation)",
-   "fonte": "IBGE"
-  },
   {
    "data": "2026-12-15",
    "hora": "08:00",
