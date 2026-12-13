@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T22:54-03:00",
+ "gerado": "2026-12-13T01:59-03:00",
  "noticias": [
   {
    "titulo": "Compras de Natal de última hora exigem atenção contra golpes online",
@@ -253,6 +253,14 @@
    "tipo": "ibge",
    "titulo": "Produção industrial",
    "titulo_en": "Industrial production",
+   "fonte": "IBGE"
+  },
+  {
+   "data": "2027-01-12",
+   "hora": "09:00",
+   "tipo": "ibge",
+   "titulo": "IPCA (inflação oficial)",
+   "titulo_en": "IPCA (official inflation)",
    "fonte": "IBGE"
   }
  ],
