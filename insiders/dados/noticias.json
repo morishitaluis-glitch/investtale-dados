@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-13T16:21-03:00",
+ "gerado": "2026-12-13T19:20-03:00",
  "noticias": [
+  {
+   "titulo": "China habilita mais sete frigoríficos brasileiros para exportação",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-13T17:44-03:00"
+  },
   {
    "titulo": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
@@ -54,12 +60,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
    "fonte": "Agência Brasil",
    "data": "2026-12-11T18:16-03:00"
-  },
-  {
-   "titulo": "Confiança da indústria sobe 2 pontos em dezembro, mas segue baixa",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T17:31-03:00"
   },
   {
    "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
