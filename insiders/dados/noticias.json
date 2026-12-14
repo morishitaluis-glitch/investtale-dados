@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-14T11:00-03:00",
+ "gerado": "2026-12-14T13:48-03:00",
  "noticias": [
+  {
+   "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-14T12:05-03:00"
+  },
   {
    "titulo": "China habilita mais sete frigoríficos brasileiros para exportação",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
@@ -54,12 +60,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
    "fonte": "Agência Brasil",
    "data": "2026-12-11T18:32-03:00"
-  },
-  {
-   "titulo": "Aneel aprova tarifa por horário para unidades com alto consumo",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T18:16-03:00"
   },
   {
    "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
@@ -168,12 +168,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21345/nota",
    "fonte": "Banco Central",
    "data": "2026-12-07T18:30-03:00"
-  },
-  {
-   "titulo": "Produção industrial varia -0,2% em outubro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html",
-   "fonte": "IBGE",
-   "data": "2026-12-03T09:00-03:00"
   }
  ],
  "agenda": [
