@@ -1,6 +1,18 @@
 {
- "gerado": "2026-12-14T13:48-03:00",
+ "gerado": "2026-12-14T16:35-03:00",
  "noticias": [
+  {
+   "titulo": "Instituto Nacional de IA começa a funcionar em janeiro no Recife",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/instituto-nacional-de-ia-comeca-funcionar-em-janeiro-no-recife",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-14T15:01-03:00"
+  },
+  {
+   "titulo": "Dario Durigan descarta compra do BRB pela Caixa",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dario-durigan-descarta-compra-do-brb-pela-caixa",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-14T13:59-03:00"
+  },
   {
    "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
@@ -48,18 +60,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
    "fonte": "Agência Brasil",
    "data": "2026-12-11T19:49-03:00"
-  },
-  {
-   "titulo": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T19:30-03:00"
-  },
-  {
-   "titulo": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T18:32-03:00"
   },
   {
    "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
