@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-13T22:52-03:00",
+ "gerado": "2026-12-14T01:58-03:00",
  "noticias": [
   {
    "titulo": "China habilita mais sete frigoríficos brasileiros para exportação",
@@ -261,6 +261,14 @@
    "tipo": "ibge",
    "titulo": "IPCA (inflação oficial)",
    "titulo_en": "IPCA (official inflation)",
+   "fonte": "IBGE"
+  },
+  {
+   "data": "2027-01-13",
+   "hora": "09:00",
+   "tipo": "ibge",
+   "titulo": "Setor de serviços",
+   "titulo_en": "Services sector",
    "fonte": "IBGE"
   }
  ],
