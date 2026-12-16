@@ -1,65 +1,71 @@
 {
- "gerado": "2026-12-15T05:05-03:00",
+ "gerado": "2026-12-16T01:18-03:00",
  "noticias": [
+  {
+   "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T21:55-03:00"
+  },
+  {
+   "titulo": "Bolsa volta a cair e fecha no menor nível desde janeiro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T19:28-03:00"
+  },
+  {
+   "titulo": "Tempo médio de espera do INSS cai para 21 dias em dezembro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T18:50-03:00"
+  },
+  {
+   "titulo": "A um dia da mudança, mais da metade de acordos prevê escala 5x2",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T18:38-03:00"
+  },
+  {
+   "titulo": "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T17:27-03:00"
+  },
+  {
+   "titulo": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T16:20-03:00"
+  },
+  {
+   "titulo": "Fundo Amazônia destina R$ 96 milhões para projetos sustentáveis",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T15:53-03:00"
+  },
+  {
+   "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T11:53-03:00"
+  },
+  {
+   "titulo": "Mudanças do Clima: Casa Civil estuda auxílio para agricultura familiar",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-15T11:25-03:00"
+  },
+  {
+   "titulo": "BC divulga Ata da 283ª reunião do Copom",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21360/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-15T08:01-03:00"
+  },
   {
    "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
    "fonte": "Agência Brasil",
    "data": "2026-12-14T19:44-03:00"
-  },
-  {
-   "titulo": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-14T19:07-03:00"
-  },
-  {
-   "titulo": "Solução definitiva para BRB sai em poucos dias, diz governadora do DF",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/solucao-definitiva-para-brb-sai-em-poucos-dias-diz-governadora-do-df",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-14T18:28-03:00"
-  },
-  {
-   "titulo": "Trabalhador fica só com 15% do valor da indústria de superchip de IA",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalhador-fica-so-com-15-do-valor-da-industria-de-superchip-de-ia",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-14T18:05-03:00"
-  },
-  {
-   "titulo": "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-14T17:18-03:00"
-  },
-  {
-   "titulo": "Instituto Nacional de IA começa a funcionar em janeiro no Recife",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/instituto-nacional-de-ia-comeca-funcionar-em-janeiro-no-recife",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-14T15:01-03:00"
-  },
-  {
-   "titulo": "Dario Durigan descarta compra do BRB pela Caixa",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dario-durigan-descarta-compra-do-brb-pela-caixa",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-14T13:59-03:00"
-  },
-  {
-   "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-14T12:05-03:00"
-  },
-  {
-   "titulo": "China habilita mais sete frigoríficos brasileiros para exportação",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-13T17:44-03:00"
-  },
-  {
-   "titulo": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-13T09:40-03:00"
   },
   {
    "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
@@ -162,23 +168,9 @@
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html",
    "fonte": "IBGE",
    "data": "2026-12-08T09:00-03:00"
-  },
-  {
-   "titulo": "BC anuncia leilões de swap cambial tradicional para fins de rolagem dos contratos vincendos em 1º de fevereiro de 2027",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21345/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-07T18:30-03:00"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-15",
-   "hora": "08:00",
-   "tipo": "copom",
-   "titulo": "Ata do Copom",
-   "titulo_en": "Copom minutes",
-   "fonte": "Banco Central"
-  },
   {
    "data": "2026-12-18",
    "hora": "",
@@ -258,6 +250,22 @@
    "titulo": "Setor de serviços",
    "titulo_en": "Services sector",
    "fonte": "IBGE"
+  },
+  {
+   "data": "2027-01-15",
+   "hora": "09:00",
+   "tipo": "ibge",
+   "titulo": "Vendas no varejo",
+   "titulo_en": "Retail sales",
+   "fonte": "IBGE"
+  },
+  {
+   "data": "2027-01-15",
+   "hora": "",
+   "tipo": "opcoes",
+   "titulo": "Vencimento de opções sobre ações",
+   "titulo_en": "Stock options expiration",
+   "fonte": "B3"
   }
  ],
  "erros": []
