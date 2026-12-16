@@ -1,6 +1,24 @@
 {
- "gerado": "2026-12-16T01:18-03:00",
+ "gerado": "2026-12-16T14:12-03:00",
  "noticias": [
+  {
+   "titulo": "BC comunica ocorrência em entidade pública",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21362/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-16T11:02-03:00"
+  },
+  {
+   "titulo": "Alckmin sanciona lei que institui imposto para big techs",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T10:09-03:00"
+  },
+  {
+   "titulo": "Escala 5x2: veja o que muda a partir desta quarta-feira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T06:35-03:00"
+  },
   {
    "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
@@ -50,22 +68,10 @@
    "data": "2026-12-15T11:53-03:00"
   },
   {
-   "titulo": "Mudanças do Clima: Casa Civil estuda auxílio para agricultura familiar",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T11:25-03:00"
-  },
-  {
    "titulo": "BC divulga Ata da 283ª reunião do Copom",
    "link": "https://www.bcb.gov.br//detalhenoticia/21360/nota",
    "fonte": "Banco Central",
    "data": "2026-12-15T08:01-03:00"
-  },
-  {
-   "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-14T19:44-03:00"
   },
   {
    "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
@@ -86,18 +92,6 @@
    "data": "2026-12-11T09:00-03:00"
   },
   {
-   "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-11T09:00-03:00"
-  },
-  {
-   "titulo": "IPCA fica em 0,36% em novembro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-11T09:00-03:00"
-  },
-  {
    "titulo": "BC publica metodologia do indicador de Liquidez de Curto Prazo Simplificado (LCRS) para instituições dos segmentos S3 e S4",
    "link": "https://www.bcb.gov.br//detalhenoticia/21355/nota",
    "fonte": "Banco Central",
@@ -108,18 +102,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21353/nota",
    "fonte": "Banco Central",
    "data": "2026-12-10T11:00-03:00"
-  },
-  {
-   "titulo": "Volume dos Serviços varia -0,3% em outubro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-10T09:00-03:00"
-  },
-  {
-   "titulo": "Serviços recuam 0,3% em outubro, puxados pelo setor de Informação e Comunicação",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48995-servicos-recuam-0-3-em-outubro-puxados-pelo-setor-de-informacao-e-comunicacao.html",
-   "fonte": "IBGE",
-   "data": "2026-12-10T09:00-03:00"
   },
   {
    "titulo": "Copom mantém a taxa Selic em 13,75% a.a.",
@@ -138,36 +120,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21350/nota",
    "fonte": "Banco Central",
    "data": "2026-12-09T14:31-03:00"
-  },
-  {
-   "titulo": "Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48969-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-09T09:00-03:00"
-  },
-  {
-   "titulo": "Em outubro, indústria recua em 9 dos 15 locais pesquisados",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48968-em-outubro-industria-recua-em-9-dos-15-locais-pesquisados.html",
-   "fonte": "IBGE",
-   "data": "2026-12-09T09:00-03:00"
-  },
-  {
-   "titulo": "BC divulga Relatório de Poupança de novembro",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21349/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-09T08:25-03:00"
-  },
-  {
-   "titulo": "Em outubro, comércio varejista registra variação de 0,1%",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1.html",
-   "fonte": "IBGE",
-   "data": "2026-12-08T09:00-03:00"
-  },
-  {
-   "titulo": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html",
-   "fonte": "IBGE",
-   "data": "2026-12-08T09:00-03:00"
   }
  ],
  "agenda": [
@@ -178,14 +130,6 @@
    "titulo": "Vencimento de opções sobre ações",
    "titulo_en": "Stock options expiration",
    "fonte": "B3"
-  },
-  {
-   "data": "2026-12-23",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "IPCA-15 (prévia da inflação)",
-   "titulo_en": "IPCA-15 (inflation preview)",
-   "fonte": "IBGE"
   },
   {
    "data": "2026-12-24",
@@ -204,14 +148,6 @@
    "fonte": "B3"
   },
   {
-   "data": "2026-12-29",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Desemprego (PNAD Contínua)",
-   "titulo_en": "Unemployment (PNAD)",
-   "fonte": "IBGE"
-  },
-  {
    "data": "2026-12-31",
    "hora": "",
    "tipo": "feriado",
@@ -228,38 +164,6 @@
    "fonte": "B3"
   },
   {
-   "data": "2027-01-07",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Produção industrial",
-   "titulo_en": "Industrial production",
-   "fonte": "IBGE"
-  },
-  {
-   "data": "2027-01-12",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "IPCA (inflação oficial)",
-   "titulo_en": "IPCA (official inflation)",
-   "fonte": "IBGE"
-  },
-  {
-   "data": "2027-01-13",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Setor de serviços",
-   "titulo_en": "Services sector",
-   "fonte": "IBGE"
-  },
-  {
-   "data": "2027-01-15",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Vendas no varejo",
-   "titulo_en": "Retail sales",
-   "fonte": "IBGE"
-  },
-  {
    "data": "2027-01-15",
    "hora": "",
    "tipo": "opcoes",
@@ -268,5 +172,8 @@
    "fonte": "B3"
   }
  ],
- "erros": []
+ "erros": [
+  "IBGE: HTTP Error 403: Forbidden",
+  "IBGE calendário: HTTP Error 403: Forbidden"
+ ]
 }
