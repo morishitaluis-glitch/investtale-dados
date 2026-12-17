@@ -11,8 +11,11 @@ Uso:
 Saída:
     dados/resultados/indice.json      [[ticker, cd_cvm, nome], ...]  (para a busca da página)
     dados/resultados/<cd_cvm>.json    {n, t, fin, q: [...], a: [...]}
-Valores em R$ mil. Cada linha de q/a: [fim(AAAA-MM-DD), receita, lucro_bruto, ebit, lucro_liquido]
-(lucro líquido = parte dos acionistas da empresa controladora quando a CVM separa; senão o consolidado).
+Valores em R$ mil. Cada linha de q/a: [fim(AAAA-MM-DD), receita, lucro_bruto, ebit, lucro_liquido,
+patrimonio_liquido, acoes]
+(lucro líquido e patrimônio líquido = parte dos acionistas da empresa controladora quando a CVM separa;
+senão o consolidado. Patrimônio = saldo do balanço na data "fim". acoes = quantidade de ações em
+circulação (total menos tesouraria) na mesma data, em unidades; a CVM só publica isso desde 2020.)
 """
 import csv, io, json, os, re, sys, unicodedata, urllib.request, zipfile
 from collections import defaultdict
@@ -29,6 +32,7 @@ COMPLETO = '--completo' in sys.argv or not os.path.exists(os.path.join(SAIDA, 'i
 ANOS = list(range(ANO0 if COMPLETO else HOJE.year - 1, HOJE.year + 1))
 
 csv.field_size_limit(10**8)
+LPA = {}  # (cd, ini, fim) -> lucro básico por ação (R$), para conferir a escala da quantidade de ações
 
 # O cadastro da CVM (FCA) traz código de negociação errado para algumas empresas ("000000", o próprio
 # código CVM...). Quando a empresa não tem nenhum código válido lá, vale esta lista (por código CVM).
@@ -90,6 +94,12 @@ def ler_dre(zipf, tipo, ano):
                 continue
             cod = r['CD_CONTA']
             nivel = cod.count('.')
+            if cod.startswith('3.99.01.') and nivel == 3:  # lucro básico por ação: sempre em reais
+                v = num(r['VL_CONTA'])
+                if v:
+                    k = (int(r['CD_CVM']), r['DT_INI_EXERC'], r['DT_FIM_EXERC'])
+                    LPA[k] = max(LPA.get(k, 0), abs(v))
+                continue
             if nivel > 2 or not cod.startswith('3.'):
                 continue
             v = num(r['VL_CONTA'])
@@ -134,6 +144,55 @@ def extrair(contas):
     return [rec, bruto, ebit, ll]
 
 
+def ler_pl(zipf, tipo, ano):
+    """Patrimônio líquido da controladora no fim de cada documento: {cd: {fim: (dt_refer, valor)}}."""
+    # docs[(cd, ref)][bal][versao] = [(cod, desc, valor)]
+    docs = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
+    for bal in ('con', 'ind'):
+        for r in linhas(zipf, f'{tipo.lower()}_cia_aberta_BPP_{bal}_{ano}.csv'):
+            cod = r['CD_CONTA']
+            if r['ORDEM_EXERC'] != 'ÚLTIMO' or not cod.startswith('2.') or cod.count('.') > 2:
+                continue
+            v = num(r['VL_CONTA'])
+            if v is None:
+                continue
+            if r['ESCALA_MOEDA'].upper().startswith('UNID'):
+                v /= 1000.0
+            docs[(int(r['CD_CVM']), r['DT_REFER'])][bal][int(r['VERSAO'] or 0)].append((cod, sem_acento(r['DS_CONTA']), v))
+    out = defaultdict(dict)
+    for (cd, ref), bals in docs.items():
+        for bal in ('con', 'ind'):
+            if bal not in bals:
+                continue
+            contas = bals[bal][max(bals[bal])]
+            tot = [(c, v) for c, d, v in contas if c.count('.') == 1 and 'patrimonio liquido' in d]
+            if not tot:
+                continue
+            pc, pl = tot[0]
+            filhos = [(d, v) for c, d, v in contas if c.startswith(pc + '.') and c.count('.') == 2]
+            ctrl = [v for d, v in filhos if 'controlador' in d and 'nao controlador' not in d]
+            nao = [v for d, v in filhos if 'nao controlador' in d]
+            if bal == 'con' and ctrl:
+                pl = ctrl[0]
+            elif bal == 'con' and nao:
+                pl -= nao[0]
+            if pl:
+                out[cd][ref] = (ref, pl)
+                break
+    return out
+
+
+def ler_acoes(zipf, tipo, ano):
+    """Ações em circulação (total - tesouraria) por documento: {(cnpj, dt_refer): qtd}."""
+    out, ver = {}, {}
+    for r in linhas(zipf, f'{tipo.lower()}_cia_aberta_composicao_capital_{ano}.csv'):
+        tot, tes = num(r['QT_ACAO_TOTAL_CAP_INTEGR'] or ''), num(r['QT_ACAO_TOTAL_TESOURO'] or '0') or 0
+        k, v = (r['CNPJ_CIA'], r['DT_REFER']), int(r['VERSAO'] or 0)
+        if tot and tot > tes and v >= ver.get(k, -1):
+            out[k], ver[k] = int(tot - tes), v
+    return out
+
+
 def dias(ini, fim):
     a = date.fromisoformat(ini); b = date.fromisoformat(fim)
     return (b - a).days
@@ -155,12 +214,19 @@ def main():
     fonte_ref = defaultdict(dict)  # cd -> (ini,fim) -> dt_refer usada (prefere a mais recente)
     financeira = {}
     nomes = {}
+    patrimonio = defaultdict(dict)  # cd -> fim -> (dt_refer, PL)
+    acoes = {}                      # (cnpj, fim) -> ações em circulação
     for ano in ANOS:
         recente = ano >= HOJE.year - 1
         for tipo in ('ITR', 'DFP'):
             z = baixar(tipo, ano, forcar and recente)
             if not z:
                 continue
+            for cd, pf in ler_pl(z, tipo, ano).items():
+                for fim, (ref, v) in pf.items():
+                    if fim not in patrimonio[cd] or ref >= patrimonio[cd][fim][0]:
+                        patrimonio[cd][fim] = (ref, v)
+            acoes.update(ler_acoes(z, tipo, ano))
             dados, meta = ler_dre(z, tipo, ano)
             for cd, (nome, cnpj) in meta.items():
                 nomes[cd] = (nome, cnpj)
@@ -240,8 +306,35 @@ def main():
             continue
         q = {l[0]: l for l in (antigo or {}).get('q', [])}
         a = {l[0]: l for l in (antigo or {}).get('a', [])}
-        q.update({f: [f] + r(tri[f]) for f in tri})
-        a.update({f: [f] + r(anual[f][1]) for f in anual})
+        pls = patrimonio.get(cd, {})
+        # Muitas empresas informam a quantidade de ações em milhares. Lucro ÷ LPA dá a quantidade
+        # aproximada; ela decide se o número da CVM vale x1 ou x1000 (na dúvida, fica sem ações).
+        escala = {}
+        for (ini, fim), v in pers.items():
+            lpa, qt = LPA.get((cd, ini, fim)), acoes.get((cnpj, fim))
+            if not lpa or not qt or not v[3] or abs(v[3]) < 1000:
+                continue
+            est = abs(v[3]) * 1000 / lpa
+            for fat in (1, 1000):
+                if 0.5 <= qt * fat / est <= 2:
+                    escala[fim] = fat
+        def qt_ok(f):
+            qt = acoes.get((cnpj, f))
+            if not qt:
+                return None
+            fat = escala.get(f)
+            if fat is None:  # vale a escala da data conferida mais próxima
+                perto = sorted(escala, key=lambda g: abs(dias(g, f)))
+                fat = escala[perto[0]] if perto else None
+            if not fat:
+                return None
+            # algumas informam ações E lucro por ação em milhares: VP por ação implausível fica sem ações
+            if f in pls and not 0.01 <= abs(pls[f][1] * 1000 / (qt * fat)) <= 1000:
+                return None
+            return qt * fat
+        bal = lambda f: [round(pls[f][1]) if f in pls else None, qt_ok(f)]
+        q.update({f: [f] + r(tri[f]) + bal(f) for f in tri})
+        a.update({f: [f] + r(anual[f][1]) + bal(f) for f in anual})
         dados = {
             'n': nome.strip(), 'cd': cd, 't': tk, 'fin': bool(financeira.get(cd) or (antigo or {}).get('fin')),
             'q': [q[f] for f in sorted(q)], 'a': [a[f] for f in sorted(a)],
