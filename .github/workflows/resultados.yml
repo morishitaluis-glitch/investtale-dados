@@ -1,0 +1,46 @@
+name: Atualizar lucro ou prejuizo das empresas
+
+on:
+  schedule:
+    - cron: '20 11 * * *'   # todo dia às 8h20 (Brasília); a CVM atualiza os arquivos de ITR/DFP 1x por dia
+  workflow_dispatch:         # botão "Run workflow"
+    inputs:
+      completo:
+        description: 'Refazer todo o histórico desde 2011 (demora alguns minutos)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dados-investtale
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: insiders
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Gerar dados/resultados
+        env:
+          CVM_CACHE: ${{ runner.temp }}/cvm-cache
+        run: python resultados.py dados ${{ inputs.completo && '--completo' || '' }}
+
+      - name: Salvar no repositório (se mudou)
+        run: |
+          git config user.name "investtale-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add dados/resultados
+          git diff --cached --quiet || git commit -m "Atualiza resultados das empresas $(date -u '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
