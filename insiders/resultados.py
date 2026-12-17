@@ -30,6 +30,17 @@ ANOS = list(range(ANO0 if COMPLETO else HOJE.year - 1, HOJE.year + 1))
 
 csv.field_size_limit(10**8)
 
+# O cadastro da CVM (FCA) traz código de negociação errado para algumas empresas ("000000", o próprio
+# código CVM...). Quando a empresa não tem nenhum código válido lá, vale esta lista (por código CVM).
+CORRECOES = {
+    22616: ['BPAC11', 'BPAC3', 'BPAC5'],  # BTG Pactual
+    25585: ['CMIN3'],                     # CSN Mineração
+    22055: ['AMAR3'],                     # Marisa
+    13471: ['PLAS3'],                     # Plascar
+    13854: ['MAPT3', 'MAPT4'],            # Cemepe
+}
+TICKER = re.compile(r'[A-Z][A-Z0-9]{2}[A-Z]\d{1,2}')
+
 
 def sem_acento(s):
     return ''.join(c for c in unicodedata.normalize('NFD', s) if unicodedata.category(c) != 'Mn').lower()
@@ -180,7 +191,7 @@ def main():
         por_cnpj = defaultdict(set)
         for r in linhas(z, f'fca_cia_aberta_valor_mobiliario_{ano}.csv'):
             cod = (r.get('Codigo_Negociacao') or '').strip().upper()
-            if r.get('Mercado') != 'Bolsa' or not re.fullmatch(r'[A-Z0-9]{4}\d{1,2}', cod):
+            if r.get('Mercado') not in ('Bolsa', '') or not TICKER.fullmatch(cod):
                 continue
             if r.get('Valor_Mobiliario') not in ('Ações Ordinárias', 'Ações Preferenciais', 'Units'):
                 continue
@@ -204,7 +215,7 @@ def main():
         if os.path.exists(arq):
             with open(arq, encoding='utf-8') as f:
                 antigo = json.load(f)
-        tk = tickers.get(cnpj) or (antigo or {}).get('t')
+        tk = tickers.get(cnpj) or CORRECOES.get(cd) or [t for t in (antigo or {}).get('t', []) if TICKER.fullmatch(t)]
         if not tk:
             continue
         tri, anual = {}, {}
@@ -248,9 +259,15 @@ def main():
         with open(os.path.join(SAIDA, f), encoding='utf-8') as fh:
             d = json.load(fh)
         total += 1
+        ult = max([l[0] for l in d['q'] + d['a']] or [''])
         for t in d['t']:
-            indice.append([t, d['cd'], d['n']])
-    indice.sort()
+            indice.append([t, d['cd'], d['n'], ult])
+    # o mesmo código em duas empresas (ex.: holding e controlada): fica a de balanço mais recente
+    melhor = {}
+    for i in indice:
+        if i[0] not in melhor or i[3] > melhor[i[0]][3]:
+            melhor[i[0]] = i
+    indice = sorted(i[:3] for i in melhor.values())
     arq = os.path.join(SAIDA, 'indice.json')
     antes = None
     if os.path.exists(arq):
