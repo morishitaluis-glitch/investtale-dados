@@ -1,6 +1,54 @@
 {
- "gerado": "2026-12-16T14:12-03:00",
+ "gerado": "2026-12-16T21:02-03:00",
  "noticias": [
+  {
+   "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T20:47-03:00"
+  },
+  {
+   "titulo": "Tarifas de preservativos femininos e simuladores médicos são zeradas",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T20:45-03:00"
+  },
+  {
+   "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T19:52-03:00"
+  },
+  {
+   "titulo": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T17:16-03:00"
+  },
+  {
+   "titulo": "ViaMobilidade tem sete dias para se pronunciar sobre processos",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T17:05-03:00"
+  },
+  {
+   "titulo": "Brasil criou 5,6 milhões de empregos com carteira desde 2023, diz MTE",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T15:01-03:00"
+  },
+  {
+   "titulo": "Luiz Marinho critica resistência empresarial à redução da jornada",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16T14:49-03:00"
+  },
+  {
+   "titulo": "BC divulga Fluxo cambial mensal e IBCR de outubro",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21361/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-16T14:32-03:00"
+  },
   {
    "titulo": "BC comunica ocorrência em entidade pública",
    "link": "https://www.bcb.gov.br//detalhenoticia/21362/nota",
@@ -24,48 +72,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
    "fonte": "Agência Brasil",
    "data": "2026-12-15T21:55-03:00"
-  },
-  {
-   "titulo": "Bolsa volta a cair e fecha no menor nível desde janeiro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T19:28-03:00"
-  },
-  {
-   "titulo": "Tempo médio de espera do INSS cai para 21 dias em dezembro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T18:50-03:00"
-  },
-  {
-   "titulo": "A um dia da mudança, mais da metade de acordos prevê escala 5x2",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T18:38-03:00"
-  },
-  {
-   "titulo": "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T17:27-03:00"
-  },
-  {
-   "titulo": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T16:20-03:00"
-  },
-  {
-   "titulo": "Fundo Amazônia destina R$ 96 milhões para projetos sustentáveis",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T15:53-03:00"
-  },
-  {
-   "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T11:53-03:00"
   },
   {
    "titulo": "BC divulga Ata da 283ª reunião do Copom",
@@ -114,12 +120,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21351/nota",
    "fonte": "Banco Central",
    "data": "2026-12-09T15:23-03:00"
-  },
-  {
-   "titulo": "​BC divulga IC-Br de novembro",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21350/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-09T14:31-03:00"
   }
  ],
  "agenda": [
