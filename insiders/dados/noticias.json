@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T21:02-03:00",
+ "gerado": "2026-12-17T02:49-03:00",
  "noticias": [
   {
    "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
@@ -98,6 +98,18 @@
    "data": "2026-12-11T09:00-03:00"
   },
   {
+   "titulo": "IPCA fica em 0,36% em novembro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-11T09:00-03:00"
+  },
+  {
+   "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-11T09:00-03:00"
+  },
+  {
    "titulo": "BC publica metodologia do indicador de Liquidez de Curto Prazo Simplificado (LCRS) para instituições dos segmentos S3 e S4",
    "link": "https://www.bcb.gov.br//detalhenoticia/21355/nota",
    "fonte": "Banco Central",
@@ -110,6 +122,18 @@
    "data": "2026-12-10T11:00-03:00"
   },
   {
+   "titulo": "Volume dos Serviços varia -0,3% em outubro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-10T09:00-03:00"
+  },
+  {
+   "titulo": "Serviços recuam 0,3% em outubro, puxados pelo setor de Informação e Comunicação",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48995-servicos-recuam-0-3-em-outubro-puxados-pelo-setor-de-informacao-e-comunicacao.html",
+   "fonte": "IBGE",
+   "data": "2026-12-10T09:00-03:00"
+  },
+  {
    "titulo": "Copom mantém a taxa Selic em 13,75% a.a.",
    "link": "https://www.bcb.gov.br//detalhenoticia/21352/nota",
    "fonte": "Banco Central",
@@ -120,6 +144,30 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21351/nota",
    "fonte": "Banco Central",
    "data": "2026-12-09T15:23-03:00"
+  },
+  {
+   "titulo": "Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48969-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-09T09:00-03:00"
+  },
+  {
+   "titulo": "Em outubro, indústria recua em 9 dos 15 locais pesquisados",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48968-em-outubro-industria-recua-em-9-dos-15-locais-pesquisados.html",
+   "fonte": "IBGE",
+   "data": "2026-12-09T09:00-03:00"
+  },
+  {
+   "titulo": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html",
+   "fonte": "IBGE",
+   "data": "2026-12-08T09:00-03:00"
+  },
+  {
+   "titulo": "Em outubro, comércio varejista registra variação de 0,1%",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1.html",
+   "fonte": "IBGE",
+   "data": "2026-12-08T09:00-03:00"
   }
  ],
  "agenda": [
@@ -130,6 +178,14 @@
    "titulo": "Vencimento de opções sobre ações",
    "titulo_en": "Stock options expiration",
    "fonte": "B3"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "09:00",
+   "tipo": "ibge",
+   "titulo": "IPCA-15 (prévia da inflação)",
+   "titulo_en": "IPCA-15 (inflation preview)",
+   "fonte": "IBGE"
   },
   {
    "data": "2026-12-24",
@@ -148,6 +204,14 @@
    "fonte": "B3"
   },
   {
+   "data": "2026-12-29",
+   "hora": "09:00",
+   "tipo": "ibge",
+   "titulo": "Desemprego (PNAD Contínua)",
+   "titulo_en": "Unemployment (PNAD)",
+   "fonte": "IBGE"
+  },
+  {
    "data": "2026-12-31",
    "hora": "",
    "tipo": "feriado",
@@ -164,6 +228,38 @@
    "fonte": "B3"
   },
   {
+   "data": "2027-01-07",
+   "hora": "09:00",
+   "tipo": "ibge",
+   "titulo": "Produção industrial",
+   "titulo_en": "Industrial production",
+   "fonte": "IBGE"
+  },
+  {
+   "data": "2027-01-12",
+   "hora": "09:00",
+   "tipo": "ibge",
+   "titulo": "IPCA (inflação oficial)",
+   "titulo_en": "IPCA (official inflation)",
+   "fonte": "IBGE"
+  },
+  {
+   "data": "2027-01-13",
+   "hora": "09:00",
+   "tipo": "ibge",
+   "titulo": "Setor de serviços",
+   "titulo_en": "Services sector",
+   "fonte": "IBGE"
+  },
+  {
+   "data": "2027-01-15",
+   "hora": "09:00",
+   "tipo": "ibge",
+   "titulo": "Vendas no varejo",
+   "titulo_en": "Retail sales",
+   "fonte": "IBGE"
+  },
+  {
    "data": "2027-01-15",
    "hora": "",
    "tipo": "opcoes",
@@ -172,8 +268,5 @@
    "fonte": "B3"
   }
  ],
- "erros": [
-  "IBGE: HTTP Error 403: Forbidden",
-  "IBGE calendário: HTTP Error 403: Forbidden"
- ]
+ "erros": []
 }
