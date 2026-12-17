@@ -1,6 +1,24 @@
 {
- "gerado": "2026-12-17T02:49-03:00",
+ "gerado": "2026-12-17T09:59-03:00",
  "noticias": [
+  {
+   "titulo": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A.",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21364/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-17T08:23-03:00"
+  },
+  {
+   "titulo": "Marcio Pochmann defende criação de big tech pública brasileira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-17T08:02-03:00"
+  },
+  {
+   "titulo": "BC divulga o Relatório de Política Monetária",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21363/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-17T08:01-03:00"
+  },
   {
    "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
@@ -68,12 +86,6 @@
    "data": "2026-12-16T06:35-03:00"
   },
   {
-   "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T21:55-03:00"
-  },
-  {
    "titulo": "BC divulga Ata da 283ª reunião do Copom",
    "link": "https://www.bcb.gov.br//detalhenoticia/21360/nota",
    "fonte": "Banco Central",
@@ -132,18 +144,6 @@
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48995-servicos-recuam-0-3-em-outubro-puxados-pelo-setor-de-informacao-e-comunicacao.html",
    "fonte": "IBGE",
    "data": "2026-12-10T09:00-03:00"
-  },
-  {
-   "titulo": "Copom mantém a taxa Selic em 13,75% a.a.",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21352/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-09T18:44-03:00"
-  },
-  {
-   "titulo": "BC moderniza Sistema de Séries Temporais e disponibiliza nova plataforma a partir de 15 de dezembro",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21351/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-09T15:23-03:00"
   },
   {
    "titulo": "Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
