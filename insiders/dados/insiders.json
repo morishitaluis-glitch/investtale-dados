@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-17T13:20-03:00",
- "desde": "2026-12-07",
- "ate": "2026-12-17",
+ "gerado": "2026-12-18T13:06-03:00",
+ "desde": "2026-12-08",
+ "ate": "2026-12-18",
  "dias": 10,
  "fonte": "CVM - Dados Abertos (Valores Mobiliários Negociados e Detidos, art. 11 da Resolução CVM 44)",
  "empresas": [
@@ -36,54 +36,6 @@
    ],
    "total_valor": 114435456.28,
    "total_qtd": 13252590
-  },
-  {
-   "cnpj": "08.312.229/0001-73",
-   "empresa": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
-   "mes_referencia": "2026-11",
-   "entrega": "2026-12-07",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597731&numSequencia=1122437&numVersao=1",
-   "compra_valor": 80661759.0,
-   "compra_qtd": 8486600,
-   "venda_valor": 491000.0,
-   "venda_qtd": 50000,
-   "ticker": "EZTC3",
-   "cargos": [
-    {
-     "cargo": "Controlador",
-     "cargo_en": "Controlling shareholder",
-     "compra_valor": 80661759.0,
-     "compra_qtd": 8486600,
-     "venda_valor": 491000.0,
-     "venda_qtd": 50000
-    }
-   ],
-   "total_valor": 81152759.0,
-   "total_qtd": 8536600
-  },
-  {
-   "cnpj": "08.343.492/0001-20",
-   "empresa": "MRV ENGENHARIA E PARTICIPAÇÕES S/A",
-   "mes_referencia": "2026-11",
-   "entrega": "2026-12-07",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597595&numSequencia=1122301&numVersao=1",
-   "compra_valor": 38030776.38,
-   "compra_qtd": 6795800,
-   "venda_valor": 35250260.0,
-   "venda_qtd": 6795800,
-   "ticker": "MRVE3",
-   "cargos": [
-    {
-     "cargo": "Controlador",
-     "cargo_en": "Controlling shareholder",
-     "compra_valor": 38030776.38,
-     "compra_qtd": 6795800,
-     "venda_valor": 35250260.0,
-     "venda_qtd": 6795800
-    }
-   ],
-   "total_valor": 73281036.38,
-   "total_qtd": 13591600
   },
   {
    "cnpj": "07.526.557/0001-00",
@@ -300,6 +252,62 @@
    ],
    "total_valor": 19368511.87,
    "total_qtd": 7575600
+  },
+  {
+   "cnpj": "60.872.504/0001-23",
+   "empresa": "ITAÚ UNIBANCO HOLDING S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-09",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598423&numSequencia=1123129&numVersao=1",
+   "compra_valor": 13391483.8,
+   "compra_qtd": 332460,
+   "venda_valor": 3037125.3,
+   "venda_qtd": 73204,
+   "ticker": "ITUB4",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 13391483.8,
+     "compra_qtd": 332460,
+     "venda_valor": 3017144.8,
+     "venda_qtd": 72755
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 19980.5,
+     "venda_qtd": 449
+    }
+   ],
+   "total_valor": 16428609.1,
+   "total_qtd": 405664
+  },
+  {
+   "cnpj": "42.150.391/0001-70",
+   "empresa": "BRASKEM S.A.",
+   "mes_referencia": "2026-10",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599827&numSequencia=1124533&numVersao=2",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 16065211.83,
+   "venda_qtd": 6796400,
+   "ticker": "BRKM6",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 16065211.83,
+     "venda_qtd": 6796400
+    }
+   ],
+   "total_valor": 16065211.83,
+   "total_qtd": 6796400
   }
  ]
 }
