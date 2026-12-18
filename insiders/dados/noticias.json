@@ -1,6 +1,36 @@
 {
- "gerado": "2026-12-18T06:32-03:00",
+ "gerado": "2026-12-18T14:42-03:00",
  "noticias": [
+  {
+   "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-18T12:43-03:00"
+  },
+  {
+   "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-18T11:52-03:00"
+  },
+  {
+   "titulo": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-18T10:27-03:00"
+  },
+  {
+   "titulo": "BC divulga Estatísticas do Setor Externo à imprensa",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21367/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-18T08:33-03:00"
+  },
+  {
+   "titulo": "Empresas têm até esta sexta para pagar segunda parcela do 13º",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-18T07:02-03:00"
+  },
   {
    "titulo": "CMN aprova aperfeiçoamentos nas regras de autorização para instituições do Sistema Financeiro Nacional",
    "link": "https://www.bcb.gov.br//detalhenoticia/21366/nota",
@@ -42,30 +72,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
    "fonte": "Agência Brasil",
    "data": "2026-12-17T15:07-03:00"
-  },
-  {
-   "titulo": "Galípolo vê risco em punir bancos por recusarem serviços a políticos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusarem-servicos-politicos",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T15:04-03:00"
-  },
-  {
-   "titulo": "Governo pode devolver outorgas para facilitar fim das bets",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-pode-devolver-outorgas-para-facilitar-fim-das-bets",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T14:31-03:00"
-  },
-  {
-   "titulo": "Durigan estima impacto de R$ 100 bi de aumento do teto do Simples",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-estima-impacto-de-r-100-bi-de-aumento-do-teto-do-simples",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T14:21-03:00"
-  },
-  {
-   "titulo": "Plano para BRB prevê repasse de dívida de R$ 24 bi ao Distrito Federal",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T12:51-03:00"
   },
   {
    "titulo": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A.",
@@ -128,12 +134,6 @@
    "data": "2026-12-11T09:00-03:00"
   },
   {
-   "titulo": "BC publica metodologia do indicador de Liquidez de Curto Prazo Simplificado (LCRS) para instituições dos segmentos S3 e S4",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21355/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-10T18:01-03:00"
-  },
-  {
    "titulo": "Volume dos Serviços varia -0,3% em outubro",
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro.html",
    "fonte": "IBGE",
@@ -144,18 +144,6 @@
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48995-servicos-recuam-0-3-em-outubro-puxados-pelo-setor-de-informacao-e-comunicacao.html",
    "fonte": "IBGE",
    "data": "2026-12-10T09:00-03:00"
-  },
-  {
-   "titulo": "Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48969-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-09T09:00-03:00"
-  },
-  {
-   "titulo": "Em outubro, indústria recua em 9 dos 15 locais pesquisados",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48968-em-outubro-industria-recua-em-9-dos-15-locais-pesquisados.html",
-   "fonte": "IBGE",
-   "data": "2026-12-09T09:00-03:00"
   }
  ],
  "agenda": [
