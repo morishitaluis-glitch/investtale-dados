@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-17T16:44-03:00",
+ "gerado": "2026-12-17T21:32-03:00",
  "noticias": [
+  {
+   "titulo": "CMN aprova aperfeiçoamentos nas regras de autorização para instituições do Sistema Financeiro Nacional",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21366/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-17T18:19-03:00"
+  },
+  {
+   "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-17T18:11-03:00"
+  },
+  {
+   "titulo": "Inframerica mantém Aeroporto de Brasília em leilão sem concorrentes",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-17T17:00-03:00"
+  },
+  {
+   "titulo": "BRB continuará público após acordo para enfrentar crise, diz Celina",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-17T16:48-03:00"
+  },
   {
    "titulo": "Fazenda defende limitar verbas indenizatórias a 20% acima do teto",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
@@ -20,8 +44,8 @@
    "data": "2026-12-17T15:07-03:00"
   },
   {
-   "titulo": "Galípolo vê risco em punir bancos por recusar serviços a políticos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusar-servicos-politicos",
+   "titulo": "Galípolo vê risco em punir bancos por recusarem serviços a políticos",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusarem-servicos-politicos",
    "fonte": "Agência Brasil",
    "data": "2026-12-17T15:04-03:00"
   },
@@ -44,34 +68,16 @@
    "data": "2026-12-17T12:51-03:00"
   },
   {
-   "titulo": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T10:44-03:00"
-  },
-  {
    "titulo": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A.",
    "link": "https://www.bcb.gov.br//detalhenoticia/21364/nota",
    "fonte": "Banco Central",
    "data": "2026-12-17T08:23-03:00"
   },
   {
-   "titulo": "Marcio Pochmann defende criação de big tech pública brasileira",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T08:02-03:00"
-  },
-  {
    "titulo": "BC divulga o Relatório de Política Monetária",
    "link": "https://www.bcb.gov.br//detalhenoticia/21363/nota",
    "fonte": "Banco Central",
    "data": "2026-12-17T08:01-03:00"
-  },
-  {
-   "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-16T20:47-03:00"
   },
   {
    "titulo": "BC divulga Fluxo cambial mensal e IBCR de outubro",
@@ -126,12 +132,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21355/nota",
    "fonte": "Banco Central",
    "data": "2026-12-10T18:01-03:00"
-  },
-  {
-   "titulo": "Gabriel Galípolo e Paulo Picchetti participam da coletiva de imprensa do Relatório de Política Monetária no dia 17/12",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21353/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-10T11:00-03:00"
   },
   {
    "titulo": "Volume dos Serviços varia -0,3% em outubro",
