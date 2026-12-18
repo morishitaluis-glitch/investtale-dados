@@ -1,6 +1,18 @@
 {
- "gerado": "2026-12-18T14:42-03:00",
+ "gerado": "2026-12-18T18:57-03:00",
  "noticias": [
+  {
+   "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21369/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-18T18:11-03:00"
+  },
+  {
+   "titulo": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-18T16:05-03:00"
+  },
   {
    "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
@@ -68,12 +80,6 @@
    "data": "2026-12-17T15:17-03:00"
   },
   {
-   "titulo": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T15:07-03:00"
-  },
-  {
    "titulo": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A.",
    "link": "https://www.bcb.gov.br//detalhenoticia/21364/nota",
    "fonte": "Banco Central",
@@ -114,12 +120,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21357/nota",
    "fonte": "Banco Central",
    "data": "2026-12-11T11:00-03:00"
-  },
-  {
-   "titulo": "BC divulga o IBC-Br de outubro de 2026",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21354/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-11T09:00-03:00"
   },
   {
    "titulo": "IPCA fica em 0,36% em novembro",
