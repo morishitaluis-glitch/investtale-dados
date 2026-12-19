@@ -1,6 +1,24 @@
 {
- "gerado": "2026-12-19T02:08-03:00",
+ "gerado": "2026-12-19T09:00-03:00",
  "noticias": [
+  {
+   "titulo": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-19T08:42-03:00"
+  },
+  {
+   "titulo": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-19T08:32-03:00"
+  },
+  {
+   "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-19T08:09-03:00"
+  },
   {
    "titulo": "Governo lança projeto para ampliar cidadania digital em favelas",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
@@ -56,28 +74,10 @@
    "data": "2026-12-18T08:33-03:00"
   },
   {
-   "titulo": "Empresas têm até esta sexta para pagar segunda parcela do 13º",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-18T07:02-03:00"
-  },
-  {
    "titulo": "CMN aprova aperfeiçoamentos nas regras de autorização para instituições do Sistema Financeiro Nacional",
    "link": "https://www.bcb.gov.br//detalhenoticia/21366/nota",
    "fonte": "Banco Central",
    "data": "2026-12-17T18:19-03:00"
-  },
-  {
-   "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T18:11-03:00"
-  },
-  {
-   "titulo": "Inframerica mantém Aeroporto de Brasília em leilão sem concorrentes",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T17:00-03:00"
   },
   {
    "titulo": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A.",
