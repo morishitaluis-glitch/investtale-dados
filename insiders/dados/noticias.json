@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-19T09:00-03:00",
+ "gerado": "2026-12-19T14:01-03:00",
  "noticias": [
+  {
+   "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-19T12:05-03:00"
+  },
   {
    "titulo": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
@@ -60,12 +66,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
    "fonte": "Agência Brasil",
    "data": "2026-12-18T11:52-03:00"
-  },
-  {
-   "titulo": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-18T10:27-03:00"
   },
   {
    "titulo": "BC divulga Estatísticas do Setor Externo à imprensa",
