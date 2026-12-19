@@ -1,6 +1,24 @@
 {
- "gerado": "2026-12-18T18:57-03:00",
+ "gerado": "2026-12-19T02:08-03:00",
  "noticias": [
+  {
+   "titulo": "Governo lança projeto para ampliar cidadania digital em favelas",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-18T20:23-03:00"
+  },
+  {
+   "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-18T19:46-03:00"
+  },
+  {
+   "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-18T19:20-03:00"
+  },
   {
    "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
    "link": "https://www.bcb.gov.br//detalhenoticia/21369/nota",
@@ -60,24 +78,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes",
    "fonte": "Agência Brasil",
    "data": "2026-12-17T17:00-03:00"
-  },
-  {
-   "titulo": "BRB continuará público após acordo para enfrentar crise, diz Celina",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T16:48-03:00"
-  },
-  {
-   "titulo": "Fazenda defende limitar verbas indenizatórias a 20% acima do teto",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T16:07-03:00"
-  },
-  {
-   "titulo": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-17T15:17-03:00"
   },
   {
    "titulo": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A.",
@@ -147,14 +147,6 @@
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-18",
-   "hora": "",
-   "tipo": "opcoes",
-   "titulo": "Vencimento de opções sobre ações",
-   "titulo_en": "Stock options expiration",
-   "fonte": "B3"
-  },
   {
    "data": "2026-12-23",
    "hora": "09:00",
@@ -242,6 +234,14 @@
    "titulo": "Vencimento de opções sobre ações",
    "titulo_en": "Stock options expiration",
    "fonte": "B3"
+  },
+  {
+   "data": "2027-01-18",
+   "hora": "",
+   "tipo": "eua",
+   "titulo": "EUA: bolsa fechada (Martin Luther King Jr.) – menor liquidez",
+   "titulo_en": "US markets closed (Martin Luther King Jr. Day) – lower liquidity",
+   "fonte": "NYSE"
   }
  ],
  "erros": []
