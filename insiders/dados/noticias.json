@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-19T18:15-03:00",
+ "gerado": "2026-12-20T01:56-03:00",
  "noticias": [
+  {
+   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-19T18:20-03:00"
+  },
   {
    "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
@@ -8,7 +14,7 @@
    "data": "2026-12-19T17:54-03:00"
   },
   {
-   "titulo": "Governo aceita aumentar período de testes da Reforma Tributária",
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
    "fonte": "Agência Brasil",
    "data": "2026-12-19T17:26-03:00"
@@ -60,12 +66,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21369/nota",
    "fonte": "Banco Central",
    "data": "2026-12-18T18:11-03:00"
-  },
-  {
-   "titulo": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-18T16:05-03:00"
   },
   {
    "titulo": "BC divulga Estatísticas do Setor Externo à imprensa",
