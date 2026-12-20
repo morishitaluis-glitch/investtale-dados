@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-20T09:10-03:00",
+ "gerado": "2026-12-20T14:20-03:00",
  "noticias": [
+  {
+   "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-20T14:16-03:00"
+  },
   {
    "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
@@ -54,12 +60,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
    "fonte": "Agência Brasil",
    "data": "2026-12-18T19:46-03:00"
-  },
-  {
-   "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-18T19:20-03:00"
   },
   {
    "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
