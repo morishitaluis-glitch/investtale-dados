@@ -1,6 +1,24 @@
 {
- "gerado": "2026-12-21T12:13-03:00",
+ "gerado": "2026-12-21T19:39-03:00",
  "noticias": [
+  {
+   "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-21T19:34-03:00"
+  },
+  {
+   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-21T14:46-03:00"
+  },
+  {
+   "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-21T13:41-03:00"
+  },
   {
    "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
@@ -42,119 +60,9 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
    "fonte": "Agência Brasil",
    "data": "2026-12-19T08:42-03:00"
-  },
-  {
-   "titulo": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-19T08:32-03:00"
-  },
-  {
-   "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-19T08:09-03:00"
-  },
-  {
-   "titulo": "Governo lança projeto para ampliar cidadania digital em favelas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-18T20:23-03:00"
-  },
-  {
-   "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21369/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-18T18:11-03:00"
-  },
-  {
-   "titulo": "BC divulga Estatísticas do Setor Externo à imprensa",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21367/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-18T08:33-03:00"
-  },
-  {
-   "titulo": "CMN aprova aperfeiçoamentos nas regras de autorização para instituições do Sistema Financeiro Nacional",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21366/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-17T18:19-03:00"
-  },
-  {
-   "titulo": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A.",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21364/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-17T08:23-03:00"
-  },
-  {
-   "titulo": "BC divulga o Relatório de Política Monetária",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21363/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-17T08:01-03:00"
-  },
-  {
-   "titulo": "BC divulga Fluxo cambial mensal e IBCR de outubro",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21361/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-16T14:32-03:00"
-  },
-  {
-   "titulo": "BC comunica ocorrência em entidade pública",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21362/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-16T11:02-03:00"
-  },
-  {
-   "titulo": "BC divulga Ata da 283ª reunião do Copom",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21360/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-15T08:01-03:00"
-  },
-  {
-   "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21356/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-11T15:00-03:00"
-  },
-  {
-   "titulo": "BC divulgará a Pesquisa Firmus do 4º trimestre de 2026 em 14 de dezembro",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21357/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-11T11:00-03:00"
-  },
-  {
-   "titulo": "IPCA fica em 0,36% em novembro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-11T09:00-03:00"
-  },
-  {
-   "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-11T09:00-03:00"
-  },
-  {
-   "titulo": "Volume dos Serviços varia -0,3% em outubro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-10T09:00-03:00"
-  },
-  {
-   "titulo": "Serviços recuam 0,3% em outubro, puxados pelo setor de Informação e Comunicação",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48995-servicos-recuam-0-3-em-outubro-puxados-pelo-setor-de-informacao-e-comunicacao.html",
-   "fonte": "IBGE",
-   "data": "2026-12-10T09:00-03:00"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-23",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "IPCA-15 (prévia da inflação)",
-   "titulo_en": "IPCA-15 (inflation preview)",
-   "fonte": "IBGE"
-  },
   {
    "data": "2026-12-24",
    "hora": "",
@@ -170,14 +78,6 @@
    "titulo": "B3 fechada (Natal)",
    "titulo_en": "B3 closed (Christmas)",
    "fonte": "B3"
-  },
-  {
-   "data": "2026-12-29",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Desemprego (PNAD Contínua)",
-   "titulo_en": "Unemployment (PNAD)",
-   "fonte": "IBGE"
   },
   {
    "data": "2026-12-31",
@@ -196,38 +96,6 @@
    "fonte": "B3"
   },
   {
-   "data": "2027-01-07",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Produção industrial",
-   "titulo_en": "Industrial production",
-   "fonte": "IBGE"
-  },
-  {
-   "data": "2027-01-12",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "IPCA (inflação oficial)",
-   "titulo_en": "IPCA (official inflation)",
-   "fonte": "IBGE"
-  },
-  {
-   "data": "2027-01-13",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Setor de serviços",
-   "titulo_en": "Services sector",
-   "fonte": "IBGE"
-  },
-  {
-   "data": "2027-01-15",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Vendas no varejo",
-   "titulo_en": "Retail sales",
-   "fonte": "IBGE"
-  },
-  {
    "data": "2027-01-15",
    "hora": "",
    "tipo": "opcoes",
@@ -244,5 +112,9 @@
    "fonte": "NYSE"
   }
  ],
- "erros": []
+ "erros": [
+  "Banco Central: HTTP Error 403: Forbidden",
+  "IBGE: HTTP Error 403: Forbidden",
+  "IBGE calendário: HTTP Error 403: Forbidden"
+ ]
 }
