@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-20T12:35-03:00",
- "desde": "2026-12-10",
- "ate": "2026-12-20",
- "dias": 10,
+ "gerado": "2026-12-21T16:42-03:00",
+ "desde": "2026-12-06",
+ "ate": "2026-12-21",
+ "dias": 15,
  "fonte": "CVM - Dados Abertos (Valores Mobiliários Negociados e Detidos, art. 11 da Resolução CVM 44)",
  "empresas": [
   {
@@ -36,6 +36,54 @@
    ],
    "total_valor": 114435456.28,
    "total_qtd": 13252590
+  },
+  {
+   "cnpj": "08.312.229/0001-73",
+   "empresa": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-07",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597731&numSequencia=1122437&numVersao=1",
+   "compra_valor": 80661759.0,
+   "compra_qtd": 8486600,
+   "venda_valor": 491000.0,
+   "venda_qtd": 50000,
+   "ticker": "EZTC3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 80661759.0,
+     "compra_qtd": 8486600,
+     "venda_valor": 491000.0,
+     "venda_qtd": 50000
+    }
+   ],
+   "total_valor": 81152759.0,
+   "total_qtd": 8536600
+  },
+  {
+   "cnpj": "08.343.492/0001-20",
+   "empresa": "MRV ENGENHARIA E PARTICIPAÇÕES S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-07",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597595&numSequencia=1122301&numVersao=1",
+   "compra_valor": 38030776.38,
+   "compra_qtd": 6795800,
+   "venda_valor": 35250260.0,
+   "venda_qtd": 6795800,
+   "ticker": "MRVE3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 38030776.38,
+     "compra_qtd": 6795800,
+     "venda_valor": 35250260.0,
+     "venda_qtd": 6795800
+    }
+   ],
+   "total_valor": 73281036.38,
+   "total_qtd": 13591600
   },
   {
    "cnpj": "07.526.557/0001-00",
@@ -252,62 +300,6 @@
    ],
    "total_valor": 19368511.87,
    "total_qtd": 7575600
-  },
-  {
-   "cnpj": "42.150.391/0001-70",
-   "empresa": "BRASKEM S.A.",
-   "mes_referencia": "2026-10",
-   "entrega": "2026-12-10",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599827&numSequencia=1124533&numVersao=2",
-   "compra_valor": 0.0,
-   "compra_qtd": 0,
-   "venda_valor": 16065211.83,
-   "venda_qtd": 6796400,
-   "ticker": "BRKM6",
-   "cargos": [
-    {
-     "cargo": "Controlador",
-     "cargo_en": "Controlling shareholder",
-     "compra_valor": 0.0,
-     "compra_qtd": 0,
-     "venda_valor": 16065211.83,
-     "venda_qtd": 6796400
-    }
-   ],
-   "total_valor": 16065211.83,
-   "total_qtd": 6796400
-  },
-  {
-   "cnpj": "21.389.501/0001-81",
-   "empresa": "COMPASS GÁS E ENERGIA S.A.",
-   "mes_referencia": "2026-08",
-   "entrega": "2026-12-10",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599068&numSequencia=1123774&numVersao=2",
-   "compra_valor": 15624195.76,
-   "compra_qtd": 560359,
-   "venda_valor": 224195.76,
-   "venda_qtd": 10359,
-   "ticker": "PASS3",
-   "cargos": [
-    {
-     "cargo": "Conselho de Administração",
-     "cargo_en": "Board of directors",
-     "compra_valor": 15624195.76,
-     "compra_qtd": 560359,
-     "venda_valor": 0.0,
-     "venda_qtd": 0
-    },
-    {
-     "cargo": "Diretoria",
-     "cargo_en": "Executive officers",
-     "compra_valor": 0.0,
-     "compra_qtd": 0,
-     "venda_valor": 224195.76,
-     "venda_qtd": 10359
-    }
-   ],
-   "total_valor": 15848391.52,
-   "total_qtd": 570718
   }
  ]
 }
