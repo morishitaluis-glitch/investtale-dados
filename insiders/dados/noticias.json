@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-21T02:36-03:00",
+ "gerado": "2026-12-21T12:13-03:00",
  "noticias": [
+  {
+   "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-21T10:45-03:00"
+  },
   {
    "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
@@ -54,12 +60,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
    "fonte": "Agência Brasil",
    "data": "2026-12-18T20:23-03:00"
-  },
-  {
-   "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-18T19:46-03:00"
   },
   {
    "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
