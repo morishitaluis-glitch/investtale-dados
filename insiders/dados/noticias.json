@@ -1,6 +1,36 @@
 {
- "gerado": "2026-12-22T13:44-03:00",
+ "gerado": "2026-12-22T20:03-03:00",
  "noticias": [
+  {
+   "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-22T19:49-03:00"
+  },
+  {
+   "titulo": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-22T18:47-03:00"
+  },
+  {
+   "titulo": "BC comunica ocorrência em instituição",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21372/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-22T18:29-03:00"
+  },
+  {
+   "titulo": "Celina envia à Câmara projeto para executar reestruturação do BRB",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-22T18:01-03:00"
+  },
+  {
+   "titulo": "BC e CVM atuarão em conjunto na supervisão de ativos tokenizados",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21371/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-22T17:47-03:00"
+  },
   {
    "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
@@ -42,24 +72,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
    "fonte": "Agência Brasil",
    "data": "2026-12-19T18:20-03:00"
-  },
-  {
-   "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-19T17:54-03:00"
-  },
-  {
-   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-19T17:26-03:00"
-  },
-  {
-   "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-19T12:05-03:00"
   },
   {
    "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
@@ -108,18 +120,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21360/nota",
    "fonte": "Banco Central",
    "data": "2026-12-15T08:01-03:00"
-  },
-  {
-   "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21356/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-11T15:00-03:00"
-  },
-  {
-   "titulo": "BC divulgará a Pesquisa Firmus do 4º trimestre de 2026 em 14 de dezembro",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21357/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-11T11:00-03:00"
   },
   {
    "titulo": "IPCA fica em 0,36% em novembro",
