@@ -1,6 +1,12 @@
 {
- "gerado": "2026-12-22T20:03-03:00",
+ "gerado": "2026-12-23T02:57-03:00",
  "noticias": [
+  {
+   "titulo": "Anac amplia presença de fiscais em 19 aeroportos do país",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-22T20:12-03:00"
+  },
   {
    "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
@@ -66,12 +72,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
    "fonte": "Agência Brasil",
    "data": "2026-12-20T14:16-03:00"
-  },
-  {
-   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-19T18:20-03:00"
   },
   {
    "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
