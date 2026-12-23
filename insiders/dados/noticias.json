@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-23T02:57-03:00",
+ "gerado": "2026-12-23T10:44-03:00",
  "noticias": [
+  {
+   "titulo": "IBGE: prévia da inflação sobe 0,67 em dezembro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T10:36-03:00"
+  },
+  {
+   "titulo": "Prévia da inflação foi de 0,67% em dezembro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49167-previa-da-inflacao-foi-de-0-67-em-dezembro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-23T09:00-03:00"
+  },
+  {
+   "titulo": "O IPCA-15 é de 0,67% em dezembro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-23T09:00-03:00"
+  },
+  {
+   "titulo": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T07:27-03:00"
+  },
   {
    "titulo": "Anac amplia presença de fiscais em 19 aeroportos do país",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
@@ -60,18 +84,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
    "fonte": "Agência Brasil",
    "data": "2026-12-21T13:41-03:00"
-  },
-  {
-   "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-21T10:45-03:00"
-  },
-  {
-   "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-20T14:16-03:00"
   },
   {
    "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
@@ -136,12 +148,6 @@
   {
    "titulo": "Volume dos Serviços varia -0,3% em outubro",
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-10T09:00-03:00"
-  },
-  {
-   "titulo": "Serviços recuam 0,3% em outubro, puxados pelo setor de Informação e Comunicação",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48995-servicos-recuam-0-3-em-outubro-puxados-pelo-setor-de-informacao-e-comunicacao.html",
    "fonte": "IBGE",
    "data": "2026-12-10T09:00-03:00"
   }
