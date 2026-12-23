@@ -1,8 +1,26 @@
 {
- "gerado": "2026-12-23T10:44-03:00",
+ "gerado": "2026-12-23T17:40-03:00",
  "noticias": [
   {
-   "titulo": "IBGE: prévia da inflação sobe 0,67 em dezembro",
+   "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T15:22-03:00"
+  },
+  {
+   "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T11:40-03:00"
+  },
+  {
+   "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T11:34-03:00"
+  },
+  {
+   "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
    "fonte": "Agência Brasil",
    "data": "2026-12-23T10:36-03:00"
@@ -66,24 +84,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
    "fonte": "Agência Brasil",
    "data": "2026-12-22T06:54-03:00"
-  },
-  {
-   "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-21T19:34-03:00"
-  },
-  {
-   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-21T14:46-03:00"
-  },
-  {
-   "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-21T13:41-03:00"
   },
   {
    "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
