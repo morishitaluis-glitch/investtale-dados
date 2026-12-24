@@ -1,6 +1,18 @@
 {
- "gerado": "2026-12-24T07:18-03:00",
+ "gerado": "2026-12-24T15:42-03:00",
  "noticias": [
+  {
+   "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-24T14:28-03:00"
+  },
+  {
+   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-24T12:06-03:00"
+  },
   {
    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
@@ -60,18 +72,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
    "fonte": "Agência Brasil",
    "data": "2026-12-23T07:27-03:00"
-  },
-  {
-   "titulo": "Anac amplia presença de fiscais em 19 aeroportos do país",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-22T20:12-03:00"
-  },
-  {
-   "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-22T19:49-03:00"
   },
   {
    "titulo": "BC comunica ocorrência em instituição",
@@ -144,12 +144,6 @@
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
    "fonte": "IBGE",
    "data": "2026-12-11T09:00-03:00"
-  },
-  {
-   "titulo": "Volume dos Serviços varia -0,3% em outubro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-10T09:00-03:00"
   }
  ],
  "agenda": [
