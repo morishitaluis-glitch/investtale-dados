@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T22:28-03:00",
+ "gerado": "2026-12-24T07:18-03:00",
  "noticias": [
   {
    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
@@ -153,14 +153,6 @@
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-23",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "IPCA-15 (prévia da inflação)",
-   "titulo_en": "IPCA-15 (inflation preview)",
-   "fonte": "IBGE"
-  },
   {
    "data": "2026-12-24",
    "hora": "",
