@@ -1,6 +1,24 @@
 {
- "gerado": "2026-12-23T17:40-03:00",
+ "gerado": "2026-12-23T22:28-03:00",
  "noticias": [
+  {
+   "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T21:56-03:00"
+  },
+  {
+   "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T20:13-03:00"
+  },
+  {
+   "titulo": "Receita apreende produtos com indícios de irregularidades no Rio",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T18:06-03:00"
+  },
   {
    "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
@@ -56,34 +74,16 @@
    "data": "2026-12-22T19:49-03:00"
   },
   {
-   "titulo": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-22T18:47-03:00"
-  },
-  {
    "titulo": "BC comunica ocorrência em instituição",
    "link": "https://www.bcb.gov.br//detalhenoticia/21372/nota",
    "fonte": "Banco Central",
    "data": "2026-12-22T18:29-03:00"
   },
   {
-   "titulo": "Celina envia à Câmara projeto para executar reestruturação do BRB",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-22T18:01-03:00"
-  },
-  {
    "titulo": "BC e CVM atuarão em conjunto na supervisão de ativos tokenizados",
    "link": "https://www.bcb.gov.br//detalhenoticia/21371/nota",
    "fonte": "Banco Central",
    "data": "2026-12-22T17:47-03:00"
-  },
-  {
-   "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-22T06:54-03:00"
   },
   {
    "titulo": "BC reforça regras de prevenção a fraudes em transações de pagamento",
