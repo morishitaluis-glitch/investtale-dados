@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-24T14:05-03:00",
- "desde": "2026-12-09",
- "ate": "2026-12-24",
+ "gerado": "2026-12-25T14:07-03:00",
+ "desde": "2026-12-10",
+ "ate": "2026-12-25",
  "dias": 15,
  "fonte": "CVM - Dados Abertos (Valores Mobiliários Negociados e Detidos, art. 11 da Resolução CVM 44)",
  "empresas": [
@@ -254,38 +254,6 @@
    "total_qtd": 7575600
   },
   {
-   "cnpj": "60.872.504/0001-23",
-   "empresa": "ITAÚ UNIBANCO HOLDING S.A.",
-   "mes_referencia": "2026-11",
-   "entrega": "2026-12-09",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598423&numSequencia=1123129&numVersao=1",
-   "compra_valor": 13391483.8,
-   "compra_qtd": 332460,
-   "venda_valor": 3037125.3,
-   "venda_qtd": 73204,
-   "ticker": "ITUB4",
-   "cargos": [
-    {
-     "cargo": "Controlador",
-     "cargo_en": "Controlling shareholder",
-     "compra_valor": 13391483.8,
-     "compra_qtd": 332460,
-     "venda_valor": 3017144.8,
-     "venda_qtd": 72755
-    },
-    {
-     "cargo": "Diretoria",
-     "cargo_en": "Executive officers",
-     "compra_valor": 0.0,
-     "compra_qtd": 0,
-     "venda_valor": 19980.5,
-     "venda_qtd": 449
-    }
-   ],
-   "total_valor": 16428609.1,
-   "total_qtd": 405664
-  },
-  {
    "cnpj": "42.150.391/0001-70",
    "empresa": "BRASKEM S.A.",
    "mes_referencia": "2026-10",
@@ -308,6 +276,38 @@
    ],
    "total_valor": 16065211.83,
    "total_qtd": 6796400
+  },
+  {
+   "cnpj": "21.389.501/0001-81",
+   "empresa": "COMPASS GÁS E ENERGIA S.A.",
+   "mes_referencia": "2026-08",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599068&numSequencia=1123774&numVersao=2",
+   "compra_valor": 15624195.76,
+   "compra_qtd": 560359,
+   "venda_valor": 224195.76,
+   "venda_qtd": 10359,
+   "ticker": "PASS3",
+   "cargos": [
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 15624195.76,
+     "compra_qtd": 560359,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 224195.76,
+     "venda_qtd": 10359
+    }
+   ],
+   "total_valor": 15848391.52,
+   "total_qtd": 570718
   }
  ]
 }
