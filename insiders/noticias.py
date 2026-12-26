@@ -157,8 +157,12 @@ def agenda_fixa(hoje):
         if hoje.isoformat() <= d <= fim.isoformat():
             yield {'data': d, 'hora': '18:30', 'tipo': 'copom', 'titulo': 'Copom: decisão da taxa Selic',
                    'titulo_en': 'Copom: Selic rate decision', 'fonte': 'Banco Central'}
-        # Ata: terça-feira seguinte à decisão (6 dias depois), às 8h
-        ata = (date.fromisoformat(d) + timedelta(days=6)).isoformat()
+        # Ata: terça-feira seguinte à decisão (6 dias depois), às 8h; se for feriado, no dia seguinte
+        # (ex.: a ata da reunião de 26–27/10/2027 sai na quarta, 03/11, por causa de Finados)
+        dia_ata = date.fromisoformat(d) + timedelta(days=6)
+        while dia_ata.isoformat() in FERIADOS_B3:
+            dia_ata += timedelta(days=1)
+        ata = dia_ata.isoformat()
         if hoje.isoformat() <= ata <= fim.isoformat():
             yield {'data': ata, 'hora': '08:00', 'tipo': 'copom', 'titulo': 'Ata do Copom',
                    'titulo_en': 'Copom minutes', 'fonte': 'Banco Central'}
