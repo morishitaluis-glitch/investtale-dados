@@ -1,0 +1,38 @@
+name: Atualizar pozinhos que mais renderam
+
+on:
+  schedule:
+    - cron: '30 9 * * 2-6'   # 6h30 (Brasília), de terça a sábado: a B3 publica o arquivo do ano à noite, depois de cada pregão
+  workflow_dispatch:          # permite rodar na hora pelo botão "Run workflow"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dados-investtale
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: insiders
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Gerar dados/pozinhos.json (refaz o ano anterior e o atual)
+        run: python pozinhos.py dados
+
+      - name: Salvar no repositório (se mudou)
+        run: |
+          git config user.name "investtale-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add dados/pozinhos.json
+          git diff --cached --quiet || git commit -m "Atualiza pozinhos $(date -u '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
