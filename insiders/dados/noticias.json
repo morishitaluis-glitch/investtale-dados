@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-27T22:03-03:00",
+ "gerado": "2026-12-28T08:25-03:00",
  "noticias": [
   {
    "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
@@ -218,6 +218,14 @@
    "titulo": "EUA: bolsa fechada (Martin Luther King Jr.) – menor liquidez",
    "titulo_en": "US markets closed (Martin Luther King Jr. Day) – lower liquidity",
    "fonte": "NYSE"
+  },
+  {
+   "data": "2027-01-27",
+   "hora": "18:30",
+   "tipo": "copom",
+   "titulo": "Copom: decisão da taxa Selic",
+   "titulo_en": "Copom: Selic rate decision",
+   "fonte": "Banco Central"
   }
  ],
  "erros": []
