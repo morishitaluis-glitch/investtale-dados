@@ -1,6 +1,42 @@
 {
- "gerado": "2026-12-28T08:25-03:00",
+ "gerado": "2026-12-28T19:25-03:00",
  "noticias": [
+  {
+   "titulo": "Aeroporto Campo de Marte retoma voos comerciais após 90 anos",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-28T18:44-03:00"
+  },
+  {
+   "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-28T18:08-03:00"
+  },
+  {
+   "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-28T15:13-03:00"
+  },
+  {
+   "titulo": "BC estabelece novas regras para ampliar a transparência e a proteção dos usuários do Pix",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21377/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-28T14:57-03:00"
+  },
+  {
+   "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-28T12:27-03:00"
+  },
+  {
+   "titulo": "BC divulga Estatísticas Monetárias e de Crédito à imprensa",
+   "link": "https://www.bcb.gov.br//detalhenoticia/21376/nota",
+   "fonte": "Banco Central",
+   "data": "2026-12-28T08:34-03:00"
+  },
   {
    "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
@@ -36,42 +72,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
    "fonte": "Agência Brasil",
    "data": "2026-12-24T17:17-03:00"
-  },
-  {
-   "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-24T14:28-03:00"
-  },
-  {
-   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-24T12:06-03:00"
-  },
-  {
-   "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-23T21:56-03:00"
-  },
-  {
-   "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-23T20:13-03:00"
-  },
-  {
-   "titulo": "Prévia da inflação foi de 0,67% em dezembro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49167-previa-da-inflacao-foi-de-0-67-em-dezembro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-23T09:00-03:00"
-  },
-  {
-   "titulo": "O IPCA-15 é de 0,67% em dezembro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-23T09:00-03:00"
   },
   {
    "titulo": "BC comunica ocorrência em instituição",
@@ -120,41 +120,9 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21361/nota",
    "fonte": "Banco Central",
    "data": "2026-12-16T14:32-03:00"
-  },
-  {
-   "titulo": "BC comunica ocorrência em entidade pública",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21362/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-16T11:02-03:00"
-  },
-  {
-   "titulo": "BC divulga Ata da 283ª reunião do Copom",
-   "link": "https://www.bcb.gov.br//detalhenoticia/21360/nota",
-   "fonte": "Banco Central",
-   "data": "2026-12-15T08:01-03:00"
-  },
-  {
-   "titulo": "IPCA fica em 0,36% em novembro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-11T09:00-03:00"
-  },
-  {
-   "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-11T09:00-03:00"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-29",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Desemprego (PNAD Contínua)",
-   "titulo_en": "Unemployment (PNAD)",
-   "fonte": "IBGE"
-  },
   {
    "data": "2026-12-31",
    "hora": "",
@@ -170,38 +138,6 @@
    "titulo": "B3 fechada (Confraternização Universal)",
    "titulo_en": "B3 closed (New Year's Day)",
    "fonte": "B3"
-  },
-  {
-   "data": "2027-01-07",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Produção industrial",
-   "titulo_en": "Industrial production",
-   "fonte": "IBGE"
-  },
-  {
-   "data": "2027-01-12",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "IPCA (inflação oficial)",
-   "titulo_en": "IPCA (official inflation)",
-   "fonte": "IBGE"
-  },
-  {
-   "data": "2027-01-13",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Setor de serviços",
-   "titulo_en": "Services sector",
-   "fonte": "IBGE"
-  },
-  {
-   "data": "2027-01-15",
-   "hora": "09:00",
-   "tipo": "ibge",
-   "titulo": "Vendas no varejo",
-   "titulo_en": "Retail sales",
-   "fonte": "IBGE"
   },
   {
    "data": "2027-01-15",
@@ -228,5 +164,8 @@
    "fonte": "Banco Central"
   }
  ],
- "erros": []
+ "erros": [
+  "IBGE: HTTP Error 403: Forbidden",
+  "IBGE calendário: HTTP Error 403: Forbidden"
+ ]
 }
