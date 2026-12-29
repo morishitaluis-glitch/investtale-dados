@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-29T14:14-03:00",
+ "gerado": "2026-12-29T20:35-03:00",
  "noticias": [
+  {
+   "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-29T19:58-03:00"
+  },
+  {
+   "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-29T17:33-03:00"
+  },
+  {
+   "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-29T16:56-03:00"
+  },
+  {
+   "titulo": "Déficit do Governo Central cai 55% em novembro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-29T16:00-03:00"
+  },
   {
    "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
@@ -56,34 +80,10 @@
    "data": "2026-12-28T14:57-03:00"
   },
   {
-   "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-28T12:27-03:00"
-  },
-  {
    "titulo": "BC divulga Estatísticas Monetárias e de Crédito à imprensa",
    "link": "https://www.bcb.gov.br//detalhenoticia/21376/nota",
    "fonte": "Banco Central",
    "data": "2026-12-28T08:34-03:00"
-  },
-  {
-   "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até 28/2",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-27T15:24-03:00"
-  },
-  {
-   "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-27T11:00-03:00"
-  },
-  {
-   "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-25T17:05-03:00"
   },
   {
    "titulo": "Prévia da inflação foi de 0,67% em dezembro",
