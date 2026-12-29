@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-29T04:01-03:00",
+ "gerado": "2026-12-29T14:14-03:00",
  "noticias": [
+  {
+   "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-29T13:25-03:00"
+  },
+  {
+   "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-29T10:17-03:00"
+  },
+  {
+   "titulo": "Desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49192-desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-taxa-da-serie-historica.html",
+   "fonte": "IBGE",
+   "data": "2026-12-29T09:00-03:00"
+  },
+  {
+   "titulo": "Taxa de desocupação é de 5,0% e taxa de subutilização é de 12,7% no trimestre encerrado em novembro",
+   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49191-taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-novembro.html",
+   "fonte": "IBGE",
+   "data": "2026-12-29T09:00-03:00"
+  },
   {
    "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
@@ -60,18 +84,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
    "fonte": "Agência Brasil",
    "data": "2026-12-25T17:05-03:00"
-  },
-  {
-   "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-25T10:19-03:00"
-  },
-  {
-   "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-24T17:38-03:00"
   },
   {
    "titulo": "Prévia da inflação foi de 0,67% em dezembro",
@@ -136,12 +148,6 @@
   {
    "titulo": "IPCA fica em 0,36% em novembro",
    "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-11T09:00-03:00"
-  },
-  {
-   "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
    "fonte": "IBGE",
    "data": "2026-12-11T09:00-03:00"
   }
