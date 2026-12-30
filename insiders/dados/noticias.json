@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-30T13:59-03:00",
+ "gerado": "2026-12-30T20:37-03:00",
  "noticias": [
+  {
+   "titulo": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T19:51-03:00"
+  },
+  {
+   "titulo": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T17:25-03:00"
+  },
+  {
+   "titulo": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T16:51-03:00"
+  },
+  {
+   "titulo": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-30T14:04-03:00"
+  },
   {
    "titulo": "BC abre concurso e adota medida que amplia participação feminina",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
@@ -42,30 +66,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
    "fonte": "Agência Brasil",
    "data": "2026-12-30T07:14-03:00"
-  },
-  {
-   "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-29T19:58-03:00"
-  },
-  {
-   "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-29T17:33-03:00"
-  },
-  {
-   "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-29T16:56-03:00"
-  },
-  {
-   "titulo": "Déficit do Governo Central cai 55% em novembro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-29T16:00-03:00"
   },
   {
    "titulo": "Desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica",
@@ -144,12 +144,6 @@
    "link": "https://www.bcb.gov.br//detalhenoticia/21363/nota",
    "fonte": "Banco Central",
    "data": "2026-12-17T08:01-03:00"
-  },
-  {
-   "titulo": "IPCA fica em 0,36% em novembro",
-   "link": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
-   "fonte": "IBGE",
-   "data": "2026-12-11T09:00-03:00"
   }
  ],
  "agenda": [
@@ -216,6 +210,14 @@
    "titulo": "EUA: bolsa fechada (Martin Luther King Jr.) – menor liquidez",
    "titulo_en": "US markets closed (Martin Luther King Jr. Day) – lower liquidity",
    "fonte": "NYSE"
+  },
+  {
+   "data": "2027-01-27",
+   "hora": "09:00",
+   "tipo": "ibge",
+   "titulo": "IPCA-15 (prévia da inflação)",
+   "titulo_en": "IPCA-15 (inflation preview)",
+   "fonte": "IBGE"
   },
   {
    "data": "2027-01-27",
