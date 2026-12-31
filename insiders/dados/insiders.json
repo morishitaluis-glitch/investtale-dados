@@ -1,41 +1,84 @@
 {
- "gerado": "2026-12-30T14:30-03:00",
- "desde": "2026-12-10",
- "ate": "2026-12-30",
- "dias": 20,
+ "gerado": "2026-12-30T22:27-03:00",
+ "mes": "2026-11",
+ "informaram": 296,
+ "com_negocio": 99,
+ "desde": "2026-12-01",
+ "ate": "2026-12-11",
+ "dias": 29,
  "fonte": "CVM - Dados Abertos (Valores Mobiliários Negociados e Detidos, art. 11 da Resolução CVM 44)",
  "empresas": [
   {
-   "cnpj": "04.149.454/0001-80",
-   "empresa": "ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A.",
-   "mes_referencia": "2026-10",
-   "entrega": "2026-12-10",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599076&numSequencia=1123782&numVersao=2",
-   "compra_valor": 48672672.5,
-   "compra_qtd": 8402590,
-   "venda_valor": 65762783.78,
-   "venda_qtd": 4850000,
-   "ticker": "ECOR3",
+   "cnpj": "08.797.760/0001-83",
+   "empresa": "CURY CONSTRUTORA E INCORPORADORA S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-04",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596990&numSequencia=1121696&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 98154164.33,
+   "venda_qtd": 3445300,
+   "ticker": "CURY3",
    "cargos": [
-    {
-     "cargo": "Conselho de Administração",
-     "cargo_en": "Board of directors",
-     "compra_valor": 24764572.0,
-     "compra_qtd": 4150000,
-     "venda_valor": 65762783.78,
-     "venda_qtd": 4850000
-    },
     {
      "cargo": "Controlador",
      "cargo_en": "Controlling shareholder",
-     "compra_valor": 23908100.5,
-     "compra_qtd": 4252590,
-     "venda_valor": 0.0,
-     "venda_qtd": 0
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 98154164.33,
+     "venda_qtd": 3445300
     }
    ],
-   "total_valor": 114435456.28,
-   "total_qtd": 13252590
+   "total_valor": 98154164.33,
+   "total_qtd": 3445300
+  },
+  {
+   "cnpj": "08.312.229/0001-73",
+   "empresa": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-07",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597731&numSequencia=1122437&numVersao=1",
+   "compra_valor": 80661759.0,
+   "compra_qtd": 8486600,
+   "venda_valor": 491000.0,
+   "venda_qtd": 50000,
+   "ticker": "EZTC3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 80661759.0,
+     "compra_qtd": 8486600,
+     "venda_valor": 491000.0,
+     "venda_qtd": 50000
+    }
+   ],
+   "total_valor": 81152759.0,
+   "total_qtd": 8536600
+  },
+  {
+   "cnpj": "08.343.492/0001-20",
+   "empresa": "MRV ENGENHARIA E PARTICIPAÇÕES S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-07",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597595&numSequencia=1122301&numVersao=1",
+   "compra_valor": 38030776.38,
+   "compra_qtd": 6795800,
+   "venda_valor": 35250260.0,
+   "venda_qtd": 6795800,
+   "ticker": "MRVE3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 38030776.38,
+     "compra_qtd": 6795800,
+     "venda_valor": 35250260.0,
+     "venda_qtd": 6795800
+    }
+   ],
+   "total_valor": 73281036.38,
+   "total_qtd": 13591600
   },
   {
    "cnpj": "07.526.557/0001-00",
@@ -72,11 +115,11 @@
   {
    "cnpj": "00.001.180/0001-26",
    "empresa": "AXIA ENERGIA S.A.",
-   "mes_referencia": "2026-10",
+   "mes_referencia": "2026-11",
    "entrega": "2026-12-10",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599518&numSequencia=1124224&numVersao=3",
-   "compra_valor": 48446568.88,
-   "compra_qtd": 1006903,
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599536&numSequencia=1124242&numVersao=1",
+   "compra_valor": 48311837.58,
+   "compra_qtd": 1004592,
    "venda_valor": 992370.0,
    "venda_qtd": 19500,
    "ticker": "AXIA3",
@@ -84,8 +127,8 @@
     {
      "cargo": "Conselho de Administração",
      "cargo_en": "Board of directors",
-     "compra_valor": 48444574.3,
-     "compra_qtd": 1006861,
+     "compra_valor": 48309843.0,
+     "compra_qtd": 1004550,
      "venda_valor": 0.0,
      "venda_qtd": 0
     },
@@ -106,40 +149,48 @@
      "venda_qtd": 0
     }
    ],
-   "total_valor": 49438938.88,
-   "total_qtd": 1026403
+   "total_valor": 49304207.58,
+   "total_qtd": 1024092
   },
   {
-   "cnpj": "02.387.241/0001-60",
-   "empresa": "RUMO S.A.",
-   "mes_referencia": "2026-10",
-   "entrega": "2026-12-10",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599375&numSequencia=1124081&numVersao=2",
-   "compra_valor": 7832629.0,
-   "compra_qtd": 474400,
-   "venda_valor": 35494826.26,
-   "venda_qtd": 2104505,
-   "ticker": "RAIL3",
+   "cnpj": "12.049.631/0001-84",
+   "empresa": "MOURA DUBEUX ENGENHARIA S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-03",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596691&numSequencia=1121397&numVersao=1",
+   "compra_valor": 47540412.43,
+   "compra_qtd": 2635326,
+   "venda_valor": 897550.66,
+   "venda_qtd": 49325,
+   "ticker": "MDNE3",
    "cargos": [
     {
-     "cargo": "Conselho de Administração",
-     "cargo_en": "Board of directors",
-     "compra_valor": 7832629.0,
-     "compra_qtd": 474400,
-     "venda_valor": 34961713.0,
-     "venda_qtd": 2075900
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 47502345.06,
+     "compra_qtd": 2633326,
+     "venda_valor": 868725.66,
+     "venda_qtd": 46875
+    },
+    {
+     "cargo": "Conselho Fiscal",
+     "cargo_en": "Fiscal council",
+     "compra_valor": 38067.37,
+     "compra_qtd": 2000,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
     },
     {
      "cargo": "Diretoria",
      "cargo_en": "Executive officers",
      "compra_valor": 0.0,
      "compra_qtd": 0,
-     "venda_valor": 533113.26,
-     "venda_qtd": 28605
+     "venda_valor": 28825.0,
+     "venda_qtd": 2450
     }
    ],
-   "total_valor": 43327455.26,
-   "total_qtd": 2578905
+   "total_valor": 48437963.09,
+   "total_qtd": 2684651
   },
   {
    "cnpj": "84.429.695/0001-11",
@@ -166,28 +217,68 @@
    "total_qtd": 795495
   },
   {
-   "cnpj": "50.746.577/0001-15",
-   "empresa": "COSAN S.A.",
-   "mes_referencia": "2026-10",
+   "cnpj": "02.387.241/0001-60",
+   "empresa": "RUMO S.A.",
+   "mes_referencia": "2026-11",
    "entrega": "2026-12-10",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599222&numSequencia=1123928&numVersao=2",
-   "compra_valor": 12335763.0,
-   "compra_qtd": 4300000,
-   "venda_valor": 14008500.0,
-   "venda_qtd": 4300000,
-   "ticker": "CSAN3",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599405&numSequencia=1124111&numVersao=1",
+   "compra_valor": 1034922.0,
+   "compra_qtd": 59400,
+   "venda_valor": 34825171.26,
+   "venda_qtd": 2068405,
+   "ticker": "RAIL3",
    "cargos": [
     {
      "cargo": "Conselho de Administração",
      "cargo_en": "Board of directors",
-     "compra_valor": 12335763.0,
-     "compra_qtd": 4300000,
-     "venda_valor": 14008500.0,
-     "venda_qtd": 4300000
+     "compra_valor": 1034922.0,
+     "compra_qtd": 59400,
+     "venda_valor": 34292058.0,
+     "venda_qtd": 2039800
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 533113.26,
+     "venda_qtd": 28605
     }
    ],
-   "total_valor": 26344263.0,
-   "total_qtd": 8600000
+   "total_valor": 35860093.26,
+   "total_qtd": 2127805
+  },
+  {
+   "cnpj": "04.149.454/0001-80",
+   "empresa": "ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599081&numSequencia=1123787&numVersao=1",
+   "compra_valor": 24739100.5,
+   "compra_qtd": 4402590,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "ECOR3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 23908100.5,
+     "compra_qtd": 4252590,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    },
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 831000.0,
+     "compra_qtd": 150000,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 24739100.5,
+   "total_qtd": 4402590
   },
   {
    "cnpj": "11.421.994/0001-36",
@@ -254,15 +345,111 @@
    "total_qtd": 7575600
   },
   {
-   "cnpj": "42.150.391/0001-70",
-   "empresa": "BRASKEM S.A.",
-   "mes_referencia": "2026-10",
-   "entrega": "2026-12-10",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599827&numSequencia=1124533&numVersao=2",
+   "cnpj": "50.926.955/0001-42",
+   "empresa": "VULCABRAS S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-07",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597811&numSequencia=1122517&numVersao=1",
    "compra_valor": 0.0,
    "compra_qtd": 0,
-   "venda_valor": 16065211.83,
-   "venda_qtd": 6796400,
+   "venda_valor": 18238319.0,
+   "venda_qtd": 1566200,
+   "ticker": "VULC3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 16844179.0,
+     "venda_qtd": 1452300
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 1394140.0,
+     "venda_qtd": 113900
+    }
+   ],
+   "total_valor": 18238319.0,
+   "total_qtd": 1566200
+  },
+  {
+   "cnpj": "16.670.085/0001-55",
+   "empresa": "LOCALIZA RENT A CAR SA",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-07",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597687&numSequencia=1122393&numVersao=1",
+   "compra_valor": 17577148.73,
+   "compra_qtd": 526663,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "RENT3",
+   "cargos": [
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 13924352.07,
+     "compra_qtd": 400000,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 3652796.66,
+     "compra_qtd": 126663,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 17577148.73,
+   "total_qtd": 526663
+  },
+  {
+   "cnpj": "60.872.504/0001-23",
+   "empresa": "ITAÚ UNIBANCO HOLDING S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-09",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598423&numSequencia=1123129&numVersao=1",
+   "compra_valor": 13391483.8,
+   "compra_qtd": 332460,
+   "venda_valor": 3037125.3,
+   "venda_qtd": 73204,
+   "ticker": "ITUB4",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 13391483.8,
+     "compra_qtd": 332460,
+     "venda_valor": 3017144.8,
+     "venda_qtd": 72755
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 19980.5,
+     "venda_qtd": 449
+    }
+   ],
+   "total_valor": 16428609.1,
+   "total_qtd": 405664
+  },
+  {
+   "cnpj": "42.150.391/0001-70",
+   "empresa": "BRASKEM S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599828&numSequencia=1124534&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 15505528.99,
+   "venda_qtd": 6650200,
    "ticker": "BRKM6",
    "cargos": [
     {
@@ -270,30 +457,246 @@
      "cargo_en": "Controlling shareholder",
      "compra_valor": 0.0,
      "compra_qtd": 0,
-     "venda_valor": 16065211.83,
-     "venda_qtd": 6796400
+     "venda_valor": 15505528.99,
+     "venda_qtd": 6650200
     }
    ],
-   "total_valor": 16065211.83,
-   "total_qtd": 6796400
+   "total_valor": 15505528.99,
+   "total_qtd": 6650200
   },
   {
-   "cnpj": "21.389.501/0001-81",
-   "empresa": "COMPASS GÁS E ENERGIA S.A.",
-   "mes_referencia": "2026-08",
+   "cnpj": "50.746.577/0001-15",
+   "empresa": "COSAN S.A.",
+   "mes_referencia": "2026-11",
    "entrega": "2026-12-10",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599068&numSequencia=1123774&numVersao=2",
-   "compra_valor": 15624195.76,
-   "compra_qtd": 560359,
-   "venda_valor": 224195.76,
-   "venda_qtd": 10359,
-   "ticker": "PASS3",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599458&numSequencia=1124164&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 14008500.0,
+   "venda_qtd": 4300000,
+   "ticker": "CSAN3",
    "cargos": [
     {
      "cargo": "Conselho de Administração",
      "cargo_en": "Board of directors",
-     "compra_valor": 15624195.76,
-     "compra_qtd": 560359,
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 14008500.0,
+     "venda_qtd": 4300000
+    }
+   ],
+   "total_valor": 14008500.0,
+   "total_qtd": 4300000
+  },
+  {
+   "cnpj": "24.230.275/0001-80",
+   "empresa": "PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-09",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598770&numSequencia=1123476&numVersao=1",
+   "compra_valor": 13103063.0,
+   "compra_qtd": 2800000,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "PLPL3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 13103063.0,
+     "compra_qtd": 2800000,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 13103063.0,
+   "total_qtd": 2800000
+  },
+  {
+   "cnpj": "43.470.988/0001-65",
+   "empresa": "EVEN CONSTRUTORA E INCORPORADORA S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-09",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598518&numSequencia=1123224&numVersao=2",
+   "compra_valor": 8393154.46,
+   "compra_qtd": 2335138,
+   "venda_valor": 3166758.0,
+   "venda_qtd": 903300,
+   "ticker": "EVEN3",
+   "cargos": [
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 8393154.46,
+     "compra_qtd": 2335138,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    },
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 3166758.0,
+     "venda_qtd": 903300
+    }
+   ],
+   "total_valor": 11559912.46,
+   "total_qtd": 3238438
+  },
+  {
+   "cnpj": "61.186.680/0001-74",
+   "empresa": "BANCO BMG S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599078&numSequencia=1123784&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 11434561.0,
+   "venda_qtd": 2233900,
+   "ticker": "BMGB4",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 11434561.0,
+     "venda_qtd": 2233900
+    }
+   ],
+   "total_valor": 11434561.0,
+   "total_qtd": 2233900
+  },
+  {
+   "cnpj": "62.144.175/0001-20",
+   "empresa": "BANCO PINE S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-08",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598058&numSequencia=1122764&numVersao=1",
+   "compra_valor": 2066179.0,
+   "compra_qtd": 201600,
+   "venda_valor": 7543430.39,
+   "venda_qtd": 758244,
+   "ticker": "PINE4",
+   "cargos": [
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 973615.0,
+     "compra_qtd": 90000,
+     "venda_valor": 7347630.39,
+     "venda_qtd": 738244
+    },
+    {
+     "cargo": "Conselho Fiscal",
+     "cargo_en": "Fiscal council",
+     "compra_valor": 1092564.0,
+     "compra_qtd": 111600,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    },
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 195800.0,
+     "venda_qtd": 20000
+    }
+   ],
+   "total_valor": 9609609.39,
+   "total_qtd": 959844
+  },
+  {
+   "cnpj": "03.378.521/0001-75",
+   "empresa": "LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599593&numSequencia=1124299&numVersao=1",
+   "compra_valor": 9090511.0,
+   "compra_qtd": 3200000,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "LIGT3",
+   "cargos": [
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 9090511.0,
+     "compra_qtd": 3200000,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 9090511.0,
+   "total_qtd": 3200000
+  },
+  {
+   "cnpj": "09.041.168/0001-10",
+   "empresa": "LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-03",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596441&numSequencia=1121147&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 5997854.0,
+   "venda_qtd": 272000,
+   "ticker": "LOGG3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 5997854.0,
+     "venda_qtd": 272000
+    }
+   ],
+   "total_valor": 5997854.0,
+   "total_qtd": 272000
+  },
+  {
+   "cnpj": "09.229.201/0001-30",
+   "empresa": "GPS PARTICIPAÇÕES E EMPREENDIMENTOS S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-07",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597601&numSequencia=1122307&numVersao=1",
+   "compra_valor": 5456729.0,
+   "compra_qtd": 522300,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "GGPS3",
+   "cargos": [
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 5456729.0,
+     "compra_qtd": 522300,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 5456729.0,
+   "total_qtd": 522300
+  },
+  {
+   "cnpj": "13.217.485/0001-11",
+   "empresa": "GRUPO SBF S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599454&numSequencia=1124160&numVersao=1",
+   "compra_valor": 4802820.0,
+   "compra_qtd": 1000000,
+   "venda_valor": 18175.16,
+   "venda_qtd": 3750,
+   "ticker": "SBFG3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 4802820.0,
+     "compra_qtd": 1000000,
      "venda_valor": 0.0,
      "venda_qtd": 0
     },
@@ -302,12 +705,428 @@
      "cargo_en": "Executive officers",
      "compra_valor": 0.0,
      "compra_qtd": 0,
-     "venda_valor": 224195.76,
-     "venda_qtd": 10359
+     "venda_valor": 18175.16,
+     "venda_qtd": 3750
     }
    ],
-   "total_valor": 15848391.52,
-   "total_qtd": 570718
+   "total_valor": 4820995.16,
+   "total_qtd": 1003750
+  },
+  {
+   "cnpj": "61.532.644/0001-15",
+   "empresa": "ITAUSA S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599500&numSequencia=1124206&numVersao=1",
+   "compra_valor": 3365380.18,
+   "compra_qtd": 254078,
+   "venda_valor": 662454.0,
+   "venda_qtd": 47000,
+   "ticker": "ITSA4",
+   "cargos": [
+    {
+     "cargo": "Outros órgãos",
+     "cargo_en": "Other bodies",
+     "compra_valor": 3365380.18,
+     "compra_qtd": 254078,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 662454.0,
+     "venda_qtd": 47000
+    }
+   ],
+   "total_valor": 4027834.18,
+   "total_qtd": 301078
+  },
+  {
+   "cnpj": "20.512.706/0001-40",
+   "empresa": "VITRU EDUCAÇÃO S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-08",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598200&numSequencia=1122906&numVersao=1",
+   "compra_valor": 3999288.0,
+   "compra_qtd": 272900,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "VTRU3",
+   "cargos": [
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 3999288.0,
+     "compra_qtd": 272900,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 3999288.0,
+   "total_qtd": 272900
+  },
+  {
+   "cnpj": "47.960.950/0001-21",
+   "empresa": "MAGAZINE LUIZA SA",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599704&numSequencia=1124410&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 3547800.0,
+   "venda_qtd": 294000,
+   "ticker": "MGLU3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 3547800.0,
+     "venda_qtd": 294000
+    }
+   ],
+   "total_valor": 3547800.0,
+   "total_qtd": 294000
+  },
+  {
+   "cnpj": "81.243.735/0001-48",
+   "empresa": "POSITIVO TECNOLOGIA S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-07",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597341&numSequencia=1122047&numVersao=1",
+   "compra_valor": 3315721.0,
+   "compra_qtd": 1041700,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "POSI3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 3315721.0,
+     "compra_qtd": 1041700,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 3315721.0,
+   "total_qtd": 1041700
+  },
+  {
+   "cnpj": "09.288.252/0001-32",
+   "empresa": "ANIMA HOLDING S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-09",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598930&numSequencia=1123636&numVersao=1",
+   "compra_valor": 3304030.0,
+   "compra_qtd": 1107000,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "ANIM3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 3304030.0,
+     "compra_qtd": 1107000,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 3304030.0,
+   "total_qtd": 1107000
+  },
+  {
+   "cnpj": "73.178.600/0001-18",
+   "empresa": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-08",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598168&numSequencia=1122874&numVersao=1",
+   "compra_valor": 3232343.0,
+   "compra_qtd": 169800,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "CYRE4",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 2317368.0,
+     "compra_qtd": 119800,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 914975.0,
+     "compra_qtd": 50000,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 3232343.0,
+   "total_qtd": 169800
+  },
+  {
+   "cnpj": "60.746.948/0001-12",
+   "empresa": "BANCO BRADESCO S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-09",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598634&numSequencia=1123340&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 3213430.98,
+   "venda_qtd": 214889,
+   "ticker": "BBDC4",
+   "cargos": [
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 1921430.98,
+     "venda_qtd": 129889
+    },
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 1292000.0,
+     "venda_qtd": 85000
+    }
+   ],
+   "total_valor": 3213430.98,
+   "total_qtd": 214889
+  },
+  {
+   "cnpj": "08.065.557/0001-12",
+   "empresa": "TECNISA S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-07",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597419&numSequencia=1122125&numVersao=1",
+   "compra_valor": 1871985.56,
+   "compra_qtd": 367130,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "TCSA3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 1871985.56,
+     "compra_qtd": 367130,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 1871985.56,
+   "total_qtd": 367130
+  },
+  {
+   "cnpj": "03.342.704/0001-30",
+   "empresa": "PETRORECÔNCAVO S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-09",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598752&numSequencia=1123458&numVersao=1",
+   "compra_valor": 1632270.0,
+   "compra_qtd": 160000,
+   "venda_valor": 0.0,
+   "venda_qtd": 0,
+   "ticker": "RECV3",
+   "cargos": [
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 1632270.0,
+     "compra_qtd": 160000,
+     "venda_valor": 0.0,
+     "venda_qtd": 0
+    }
+   ],
+   "total_valor": 1632270.0,
+   "total_qtd": 160000
+  },
+  {
+   "cnpj": "07.816.890/0001-53",
+   "empresa": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599523&numSequencia=1124229&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 1362974.31,
+   "venda_qtd": 45021,
+   "ticker": "MULT3",
+   "cargos": [
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 1362974.31,
+     "venda_qtd": 45021
+    }
+   ],
+   "total_valor": 1362974.31,
+   "total_qtd": 45021
+  },
+  {
+   "cnpj": "02.421.421/0001-11",
+   "empresa": "TIM S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599526&numSequencia=1124232&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 1165800.0,
+   "venda_qtd": 53000,
+   "ticker": "TIMS3",
+   "cargos": [
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 1165800.0,
+     "venda_qtd": 53000
+    }
+   ],
+   "total_valor": 1165800.0,
+   "total_qtd": 53000
+  },
+  {
+   "cnpj": "02.932.074/0001-91",
+   "empresa": "HYPERA S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599808&numSequencia=1124514&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 1138324.2,
+   "venda_qtd": 47000,
+   "ticker": "HYPE3",
+   "cargos": [
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 1138324.2,
+     "venda_qtd": 47000
+    }
+   ],
+   "total_valor": 1138324.2,
+   "total_qtd": 47000
+  },
+  {
+   "cnpj": "27.093.558/0001-15",
+   "empresa": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-07",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597432&numSequencia=1122138&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 835890.0,
+   "venda_qtd": 51000,
+   "ticker": "MILS3",
+   "cargos": [
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 835890.0,
+     "venda_qtd": 51000
+    }
+   ],
+   "total_valor": 835890.0,
+   "total_qtd": 51000
+  },
+  {
+   "cnpj": "02.351.877/0001-52",
+   "empresa": "LWSA S/A",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-07",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597728&numSequencia=1122434&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 762960.0,
+   "venda_qtd": 216000,
+   "ticker": "LWSA3",
+   "cargos": [
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 762960.0,
+     "venda_qtd": 216000
+    }
+   ],
+   "total_valor": 762960.0,
+   "total_qtd": 216000
+  },
+  {
+   "cnpj": "60.543.816/0001-93",
+   "empresa": "IGUATEMI S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-10",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599770&numSequencia=1124476&numVersao=1",
+   "compra_valor": 138048.0,
+   "compra_qtd": 6200,
+   "venda_valor": 620582.6,
+   "venda_qtd": 27285,
+   "ticker": "IGTI3",
+   "cargos": [
+    {
+     "cargo": "Conselho de Administração",
+     "cargo_en": "Board of directors",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 600675.0,
+     "venda_qtd": 26500
+    },
+    {
+     "cargo": "Diretoria",
+     "cargo_en": "Executive officers",
+     "compra_valor": 138048.0,
+     "compra_qtd": 6200,
+     "venda_valor": 19907.6,
+     "venda_qtd": 785
+    }
+   ],
+   "total_valor": 758630.6,
+   "total_qtd": 33485
+  },
+  {
+   "cnpj": "16.811.931/0001-00",
+   "empresa": "ALPHAVILLE S.A.",
+   "mes_referencia": "2026-11",
+   "entrega": "2026-12-09",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598932&numSequencia=1123638&numVersao=1",
+   "compra_valor": 0.0,
+   "compra_qtd": 0,
+   "venda_valor": 506242.49,
+   "venda_qtd": 249007,
+   "ticker": "AVLL3",
+   "cargos": [
+    {
+     "cargo": "Controlador",
+     "cargo_en": "Controlling shareholder",
+     "compra_valor": 0.0,
+     "compra_qtd": 0,
+     "venda_valor": 506242.49,
+     "venda_qtd": 249007
+    }
+   ],
+   "total_valor": 506242.49,
+   "total_qtd": 249007
   }
  ]
 }
