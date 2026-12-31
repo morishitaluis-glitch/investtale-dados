@@ -1,17 +1,16 @@
 {
- "gerado": "2026-12-30T14:57-03:00",
+ "gerado": "2026-12-31T00:00-03:00",
  "ultimo_dia": "2026-12-24",
- "desde": "2026-12-20",
+ "desde": "2026-12-21",
  "fonte": "CVM - Dados Abertos (Documentos IPE: fatos relevantes, comunicados e avisos aos acionistas)",
  "contagem": {
-  "fato": 24,
+  "fato": 22,
   "comunicado": 30,
-  "evento": 11,
+  "evento": 10,
   "dividendos": 12,
-  "resultado": 6,
+  "resultado": 5,
   "aviso": 2,
-  "participacao": 4,
-  "cvm": 1
+  "participacao": 4
  },
  "itens": [
   {
@@ -70,6 +69,20 @@
    "rotulo_en": "Material fact",
    "assunto": "Conclusão da Reorganização Interna de Empresas do Grupo",
    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604450&numSequencia=1129156&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-12-23",
+   "empresa": "CIA SIDERURGICA NACIONAL",
+   "ticker": "CSNA3",
+   "tickers": [
+    "CSNA3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Assinatura de Contrato de Compra e Venda de ações (SPA) da SWT",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604592&numSequencia=1129298&numVersao=1",
    "reapresentacao": false
   },
   {
@@ -697,6 +710,20 @@
   },
   {
    "data": "2026-12-21",
+   "empresa": "PLASCAR PARTICIPAÇÕES INDUSTRIAIS S.A",
+   "ticker": "PLAS3",
+   "tickers": [
+    "PLAS3"
+   ],
+   "tipo": "fato",
+   "rotulo": "Fato relevante",
+   "rotulo_en": "Material fact",
+   "assunto": "Renúncia e eleição de membro do conselho de administração",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1603292&numSequencia=1127998&numVersao=1",
+   "reapresentacao": false
+  },
+  {
+   "data": "2026-12-21",
    "empresa": "MAIS MU COMÉRCIO DE ALIMENTOS E BEBIDAS S/A.",
    "ticker": "MUUU4",
    "tickers": [
@@ -1211,107 +1238,6 @@
    "rotulo_en": "Major shareholding",
    "assunto": "Acionista informou compra ou venda de participação relevante (5%, 10%, 15%...)",
    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1603367&numSequencia=1128073&numVersao=1",
-   "reapresentacao": false
-  },
-  {
-   "data": "2026-12-20",
-   "empresa": "PBG S/A",
-   "ticker": "PTBL3",
-   "tickers": [
-    "PTBL3"
-   ],
-   "tipo": "fato",
-   "rotulo": "Fato relevante",
-   "rotulo_en": "Material fact",
-   "assunto": "(i) Aumento de Capital Social (ii) Convocação de AGE (iii) Reperfilamento de dívida bancária e (iv) Apresentação ao mercado",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602846&numSequencia=1127552&numVersao=2",
-   "reapresentacao": true
-  },
-  {
-   "data": "2026-12-20",
-   "empresa": "GAFISA SA",
-   "ticker": "GFSA3",
-   "tickers": [
-    "GFSA3"
-   ],
-   "tipo": "fato",
-   "rotulo": "Fato relevante",
-   "rotulo_en": "Material fact",
-   "assunto": "Renúncia de DRI e designação de novo DRI",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602851&numSequencia=1127557&numVersao=1",
-   "reapresentacao": false
-  },
-  {
-   "data": "2026-12-20",
-   "empresa": "BRB BANCO DE BRASILIA SA",
-   "ticker": "BSLI3",
-   "tickers": [
-    "BSLI3",
-    "BSLI4"
-   ],
-   "tipo": "fato",
-   "rotulo": "Fato relevante",
-   "rotulo_en": "Material fact",
-   "assunto": "Fato Relevante -  Homologação ACO 3755",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602856&numSequencia=1127562&numVersao=1",
-   "reapresentacao": false
-  },
-  {
-   "data": "2026-12-20",
-   "empresa": "BRB BANCO DE BRASILIA SA",
-   "ticker": "BSLI3",
-   "tickers": [
-    "BSLI3",
-    "BSLI4"
-   ],
-   "tipo": "fato",
-   "rotulo": "Fato relevante",
-   "rotulo_en": "Material fact",
-   "assunto": "Fato Relevante - Publicação Medida Provisória 1408.2026",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602858&numSequencia=1127564&numVersao=1",
-   "reapresentacao": false
-  },
-  {
-   "data": "2026-12-20",
-   "empresa": "PBG S/A",
-   "ticker": "PTBL3",
-   "tickers": [
-    "PTBL3"
-   ],
-   "tipo": "evento",
-   "rotulo": "Evento corporativo",
-   "rotulo_en": "Corporate event",
-   "assunto": "Aumento de capital por subscrição privada deliberado em RCA",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602847&numSequencia=1127553&numVersao=2",
-   "reapresentacao": true
-  },
-  {
-   "data": "2026-12-20",
-   "empresa": "GRUPO CASAS BAHIA S.A. - EM RECUPERAÇÃO JUDICIAL",
-   "ticker": "BHIA3",
-   "tickers": [
-    "BHIA3"
-   ],
-   "tipo": "resultado",
-   "rotulo": "Resultados",
-   "rotulo_en": "Earnings",
-   "assunto": "Apresentação de Resultado 3T26",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602860&numSequencia=1127566&numVersao=1",
-   "reapresentacao": false
-  },
-  {
-   "data": "2026-12-20",
-   "empresa": "BRB BANCO DE BRASILIA SA",
-   "ticker": "BSLI3",
-   "tickers": [
-    "BSLI3",
-    "BSLI4"
-   ],
-   "tipo": "cvm",
-   "rotulo": "Resposta à CVM/B3",
-   "rotulo_en": "Reply to CVM/B3",
-   "assunto": "Comunicado ao Mercado - Esclarecimentos sobre notícia - Band",
-   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602857&numSequencia=1127563&numVersao=1",
    "reapresentacao": false
   }
  ]
