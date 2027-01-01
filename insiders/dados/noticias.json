@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T20:34-03:00",
+ "gerado": "2027-01-01T03:50-03:00",
  "noticias": [
   {
    "titulo": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
@@ -147,14 +147,6 @@
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-31",
-   "hora": "",
-   "tipo": "feriado",
-   "titulo": "B3 fechada (Último dia do ano)",
-   "titulo_en": "B3 closed (New Year's Eve)",
-   "fonte": "B3"
-  },
   {
    "data": "2027-01-01",
    "hora": "",
