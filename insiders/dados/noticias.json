@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01T20:35-03:00",
+ "gerado": "2027-01-02T03:06-03:00",
  "noticias": [
   {
    "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
@@ -147,14 +147,6 @@
   }
  ],
  "agenda": [
-  {
-   "data": "2027-01-01",
-   "hora": "",
-   "tipo": "feriado",
-   "titulo": "B3 fechada (Confraternização Universal)",
-   "titulo_en": "B3 closed (New Year's Day)",
-   "fonte": "B3"
-  },
   {
    "data": "2027-01-07",
    "hora": "09:00",
