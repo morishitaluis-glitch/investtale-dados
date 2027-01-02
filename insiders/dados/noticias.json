@@ -1,6 +1,18 @@
 {
- "gerado": "2027-01-02T03:06-03:00",
+ "gerado": "2027-01-02T10:39-03:00",
  "noticias": [
+  {
+   "titulo": "Nova regra muda destinação da poupança para imóveis",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+   "fonte": "Agência Brasil",
+   "data": "2027-01-02T09:15-03:00"
+  },
+  {
+   "titulo": "Famílias reaproveitam material escolar para reduzir despesas",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/familias-reaproveitam-material-escolar-para-reduzir-despesas",
+   "fonte": "Agência Brasil",
+   "data": "2027-01-02T08:32-03:00"
+  },
   {
    "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
@@ -48,18 +60,6 @@
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
    "fonte": "Agência Brasil",
    "data": "2026-12-31T14:06-03:00"
-  },
-  {
-   "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-31T11:52-03:00"
-  },
-  {
-   "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-31T11:22-03:00"
   },
   {
    "titulo": "BC divulga Estatísticas Fiscais à imprensa",
